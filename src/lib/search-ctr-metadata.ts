@@ -1,7 +1,7 @@
 /**
  * High-CTR search titles and descriptions requested from Search Console data.
- * Removal wording stays "orientation and scheduling 24h" until the institution
- * confirms its own ambulance and immediate arrival.
+ * Institution confirmed (30/11/2026) a 24h specialized team for removal; never
+ * promise an ICU ambulance, since transport may be a therapeutic support vehicle.
  */
 export const titleMax = 60;
 export const descriptionMax = 155;
@@ -21,7 +21,7 @@ export const homeCtrMetadata: SearchText = {
 export function cityCtrMetadata(cityName: string): SearchText {
   return {
     title: firstWithin(titleMax, [
-      `Clínica de Recuperação em ${cityName} SP | Plantão 24h e Remoção`,
+      `Clínica de Recuperação em ${cityName} SP | Plantão e Remoção 24h`,
       `Clínica de Recuperação em ${cityName} SP | Plantão e Remoção`,
       `Clínica de Recuperação em ${cityName} SP | Plantão 24h`,
       `Clínica de Recuperação em ${cityName} | Plantão 24h`,
@@ -38,13 +38,13 @@ export function cityCtrMetadata(cityName: string): SearchText {
 export function rescueCtrMetadata(cityName: string): SearchText {
   return {
     title: firstWithin(titleMax, [
-      `Remoção e Resgate em ${cityName} SP | Plantão 24h`,
-      `Remoção e Resgate em ${cityName} | Plantão 24h`,
+      `Remoção e Resgate 24h em ${cityName} | Equipe Especializada`,
+      `Remoção e Resgate 24h em ${cityName} SP | Equipe`,
+      `Remoção e Resgate 24h em ${cityName} SP`,
     ]),
     description: firstWithin(descriptionMax, [
-      `Plantão 24h para orientar e agendar remoção voluntária ou involuntária, conforme a lei, em ${cityName} e região. Equipe especializada, sigilo e apoio à família.`,
-      `Plantão 24h para agendar remoção voluntária ou involuntária, conforme a lei, em ${cityName} e região. Equipe especializada, sigilo e apoio à família.`,
-      `Plantão 24h para agendar remoção conforme a lei em ${cityName} e região. Equipe especializada, sigilo e apoio à família.`,
+      `Remoção e resgate 24h com equipe especializada em ${cityName} e região, voluntária ou involuntária conforme a lei. Orientação imediata, sigilo e apoio à família.`,
+      `Remoção e resgate 24h com equipe especializada em ${cityName} e região, conforme a lei. Orientação imediata, sigilo e apoio à família.`,
     ]),
   };
 }

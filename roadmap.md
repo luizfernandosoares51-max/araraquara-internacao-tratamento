@@ -1,7 +1,7 @@
 # Roadmap
 
 - [x] prompt-30: títulos/descrições de alto CTR (Home, cidades, remoção), links ricos no menu/rodapé, bloco "Unidades Próximas na Região Central" em 5 cidades, página /internacao-psiquiatrica-araraquara e faixa de confiança com WhatsApp no celular; 311 testes e conferência 390/1280 OK; sem publicação.
-- [ ] Remoção: confirmar se há ambulância própria 24h e chegada rápida antes de usar esses termos — aguarda resposta do usuário.
+- [x] Remoção: títulos com "Remoção e Resgate 24h com Equipe Especializada", sem ambulância UTI.
 
 - [ ] Melhorar somente contraste, tipografia e áreas de toque dos cartões e links informativos em todas as páginas; preservar conteúdo, registros, imagens, URLs e WhatsApp, conferir celular e computador sem publicar.
 

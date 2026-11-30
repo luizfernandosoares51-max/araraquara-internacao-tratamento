@@ -16,12 +16,12 @@ test("every city title starts with the city keyword and stays within limits", ()
     assert.ok(description.includes(city) && description.length <= 155, description);
   }
 });
-test("rescue titles stay within limits and do not promise an ambulance or fast arrival", () => {
+test("rescue titles name 24h removal and never promise an ICU ambulance", () => {
   for (const city of cities) {
     const { title, description } = rescueCtrMetadata(city);
-    assert.ok(title.startsWith(`Remoção e Resgate em ${city}`) && title.length <= 60, title);
+    assert.ok(title.startsWith(`Remoção e Resgate 24h em ${city}`) && title.length <= 60, title);
     assert.ok(description.length <= 155, description);
-    assert.doesNotMatch(`${title} ${description}`, /ambulância|chegada rápida|imediat/i);
+    assert.doesNotMatch(`${title} ${description}`, /ambulância|UTI/i);
   }
 });
 test("search text replaces title and descriptions but keeps other tags", () => {
