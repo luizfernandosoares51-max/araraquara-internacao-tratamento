@@ -12,6 +12,11 @@ import scColetivo from "@/assets/facility/sao-carlos-quarto-coletivo.webp.asset.
 import scIndividual from "@/assets/facility/sao-carlos-quarto-individual.webp.asset.json";
 import scSala from "@/assets/facility/sao-carlos-sala-estar.webp.asset.json";
 import scQuadra from "@/assets/facility/sao-carlos-quadra-areia.webp.asset.json";
+import mt1 from "@/assets/facility/clinica-de-recuperacao-matao-sp-1.webp.asset.json";
+import mt2 from "@/assets/facility/clinica-de-recuperacao-matao-sp-2.webp.asset.json";
+import mt3 from "@/assets/facility/clinica-de-recuperacao-matao-sp-3.webp.asset.json";
+import mt4 from "@/assets/facility/clinica-de-recuperacao-matao-sp-4.webp.asset.json";
+import mt5 from "@/assets/facility/clinica-de-recuperacao-matao-sp-5.webp.asset.json";
 import { institutionalIdentity } from "./institutional";
 import { siteUrl } from "./site";
 
@@ -64,6 +69,28 @@ export const femalePhotos: FacilityPhoto[] = [
   fem("banheiro", "Banheiro Limpo e Organizado", "Banheiro revestido e bem cuidado, favorecendo higiene e conforto na rotina diária.", "Unidade feminina de acolhimento em São Carlos SP - banheiro limpo e organizado", scBanheiro.url),
   fem("cozinha", "Cozinha Ampla", "Cozinha revestida e equipada, onde a alimentação do dia a dia é preparada com cuidado.", "Clínica de recuperação feminina em São Carlos SP - cozinha ampla e equipada", scCozinha.url),
 ];
+
+export const mataoGalleryId = "estrutura-fisica-matao";
+
+/** Fotos da unidade de Matão; uso autorizado pela instituição (30/11/2026), recortadas sem a interface do Maps. Endereço não informado. */
+export const mataoPhotos: FacilityPhoto[] = [
+  { id: "mt-piscina-por-do-sol", title: "Piscina ao Pôr do Sol", caption: "Área de lazer com piscina e palmeiras, um espaço tranquilo para descanso e contemplação ao fim do dia.", alt: "Clínica de recuperação em Matão SP - piscina ao pôr do sol no Centro de Reabilitação Terapêutico Morada do Sol", src: mt1.url, width: 1080, height: 1342 },
+  { id: "mt-sala-estar", title: "Sala de Estar e Convivência", caption: "Ambiente com poltronas e sofás, pensado para conversas, acolhimento e convivência.", alt: "Centro de Reabilitação Terapêutico Morada do Sol em Matão SP - sala de estar e convivência", src: mt2.url, width: 1080, height: 800 },
+  { id: "mt-jardim", title: "Jardim e Quiosques", caption: "Jardim cuidado, com caminhos e quiosques cobertos, favorecendo momentos de reflexão ao ar livre.", alt: "Clínica de recuperação em Matão SP - jardim com estátua e quiosques do Morada do Sol", src: mt3.url, width: 1080, height: 1068 },
+  { id: "mt-piscina-quiosque", title: "Piscina com Quiosque", caption: "Piscina ao lado de um quiosque de madeira, em meio a árvores e área verde.", alt: "Acolhimento em Matão SP - piscina e quiosque do Centro de Reabilitação Terapêutico Morada do Sol", src: mt4.url, width: 1080, height: 980 },
+  { id: "mt-patio", title: "Pátio Arborizado", caption: "Pátio amplo com palmeiras, canteiros e quiosques, onde acontecem atividades e convivência ao ar livre.", alt: "Clínica de recuperação em Matão SP - pátio arborizado com palmeiras e quiosques do Morada do Sol", src: mt5.url, width: 1080, height: 800 },
+];
+
+export function mataoGallerySchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    name: "Estrutura física da unidade em Matão (SP)",
+    about: { "@id": `${siteUrl}/#organization` },
+    contentLocation: { "@type": "Place", name: "Unidade em Matão - SP", address: { "@type": "PostalAddress", addressLocality: "Matão", addressRegion: "SP", addressCountry: "BR" } },
+    associatedMedia: mataoPhotos.map((item) => ({ "@type": "ImageObject", contentUrl: new URL(item.src, siteUrl).toString(), name: item.title, caption: item.caption, description: item.alt, width: item.width, height: item.height })),
+  };
+}
 
 export function femaleGallerySchema() {
   return {

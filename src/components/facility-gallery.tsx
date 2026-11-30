@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight, Expand, MessageCircle, Phone } from "lucide-
 import { Building2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import { facilityGalleryId, facilityGallerySchema, facilityPhotos, femaleGalleryId, femaleGallerySchema, femalePhotos, maleGalleryId, type FacilityPhoto } from "@/lib/facility-gallery";
+import { facilityGalleryId, facilityGallerySchema, facilityPhotos, femaleGalleryId, femaleGallerySchema, femalePhotos, maleGalleryId, mataoGalleryId, mataoGallerySchema, mataoPhotos, type FacilityPhoto } from "@/lib/facility-gallery";
 import { cityWhatsappHref } from "@/lib/regional-city-access";
 import { phoneDisplay, phoneHref, whatsappHref } from "@/lib/site";
 
@@ -27,14 +27,16 @@ export function FacilityGalleryLink({ className = "" }: { className?: string }) 
 const units = {
   male: { id: maleGalleryId, photos: facilityPhotos, schema: facilityGallerySchema, title: "Unidade Masculina – Araraquara/SP", intro: "Fotos reais da unidade masculina em Araraquara SP, vinculada ao Centro de Reabilitação Terapêutico Morada do Sol, onde acontece o acolhimento voluntário para dependência química, alcoolismo e saúde mental. Casos de internação involuntária seguem avaliação médica e encaminhamento a unidades habilitadas (Lei 13.840/2019)." },
   female: { id: femaleGalleryId, photos: femalePhotos, schema: femaleGallerySchema, title: "Unidade Feminina – São Carlos/SP", intro: "Fotos reais da unidade feminina em São Carlos SP, vinculada ao Centro de Reabilitação Terapêutico Morada do Sol: um ambiente acolhedor, seguro e em meio à natureza para o acolhimento voluntário de mulheres." },
+  matao: { id: mataoGalleryId, photos: mataoPhotos, schema: mataoGallerySchema, title: "Unidade de Matão/SP", intro: "Fotos reais da unidade de Matão SP, vinculada ao Centro de Reabilitação Terapêutico Morada do Sol: áreas verdes, piscina, quiosques e espaços de convivência para o acolhimento voluntário." },
 } as const;
 
 export function FacilityGallerySection({ cityName }: { cityName?: string }) {
-  const order: Array<keyof typeof units> = cityName === "São Carlos" ? ["female", "male"] : ["male", "female"];
+  const isMatao = cityName === "Matão";
+  const order: Array<keyof typeof units> = isMatao ? ["matao", "male", "female"] : cityName === "São Carlos" ? ["female", "male"] : ["male", "female"];
   return (
     <div id={facilityGalleryId} className="scroll-mt-24 border-t border-border py-8 text-foreground sm:py-10">
       <h2 tabIndex={-1} className="font-display text-2xl font-semibold outline-none sm:text-3xl">Nossa Estrutura Física</h2>
-      <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">Duas unidades separadas: feminina em São Carlos/SP e masculina em Araraquara/SP.</p>
+      <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">{isMatao ? "Conheça a unidade de Matão/SP e também as unidades feminina em São Carlos/SP e masculina em Araraquara/SP." : "Duas unidades separadas: feminina em São Carlos/SP e masculina em Araraquara/SP."}</p>
       {order.map((key) => <UnitGallery key={key} unit={key} cityName={cityName} />)}
     </div>
   );

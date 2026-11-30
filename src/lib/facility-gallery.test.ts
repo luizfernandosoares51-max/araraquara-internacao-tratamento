@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { facilityGallerySchema, facilityPhotos, femaleGallerySchema, femalePhotos } from "./facility-gallery";
+import { facilityGallerySchema, facilityPhotos, femaleGallerySchema, femalePhotos, mataoGallerySchema, mataoPhotos } from "./facility-gallery";
 
 test("every facility photo has a unique alt naming Araraquara SP and Morada do Sol", () => {
   const alts = facilityPhotos.map((item) => item.alt);
@@ -19,5 +19,13 @@ test("female gallery has seven photos with unique alts naming São Carlos SP and
   assert.equal(new Set(femalePhotos.map((p) => p.alt)).size, 7);
   for (const p of femalePhotos) assert.ok(p.alt.includes("São Carlos SP"));
   const address = femaleGallerySchema().contentLocation.address as Record<string, string>;
+  assert.equal(address["streetAddress"], undefined);
+});
+
+test("Matão gallery has five SEO-named photos naming Matão SP and Morada do Sol, without an invented address", () => {
+  assert.equal(mataoPhotos.length, 5);
+  mataoPhotos.forEach((p, i) => assert.ok(p.src.endsWith(`clinica-de-recuperacao-matao-sp-${i + 1}.webp`)));
+  for (const p of mataoPhotos) assert.ok(p.alt.includes("Matão SP") && p.alt.includes("Morada do Sol"));
+  const address = mataoGallerySchema().contentLocation.address as Record<string, string>;
   assert.equal(address["streetAddress"], undefined);
 });
