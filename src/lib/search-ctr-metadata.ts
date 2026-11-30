@@ -39,7 +39,8 @@ export function rescueCtrMetadata(cityName: string): SearchText {
   return {
     title: firstWithin(titleMax, [
       `Remoção e Resgate 24h em ${cityName} | Equipe Especializada`,
-      `Remoção e Resgate 24h em ${cityName} SP | Equipe`,
+      `Remoção e Resgate 24h em ${cityName} SP | Plantão 24h`,
+      `Remoção e Resgate 24h em ${cityName} | Plantão 24h`,
       `Remoção e Resgate 24h em ${cityName} SP`,
     ]),
     description: firstWithin(descriptionMax, [
