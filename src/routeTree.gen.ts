@@ -17,6 +17,7 @@ import { Route as CidadesRouteImport } from './routes/cidades'
 import { Route as ClinicaDeReabilitacaoRouteImport } from './routes/clinica-de-reabilitacao'
 import { Route as ClinicaDeRecuperacaoEmAmericoBrasilienseSpRouteImport } from './routes/clinica-de-recuperacao-em-americo-brasiliense-sp'
 import { Route as ClinicaDeRecuperacaoEmAraraquaraRouteImport } from './routes/clinica-de-recuperacao-em-araraquara'
+import { Route as ClinicaDeRecuperacaoEmAraraquaraSpRouteImport } from './routes/clinica-de-recuperacao-em-araraquara-sp'
 import { Route as ClinicaDeRecuperacaoEmBauruSpRouteImport } from './routes/clinica-de-recuperacao-em-bauru-sp'
 import { Route as ClinicaDeRecuperacaoEmDescalvadoSpRouteImport } from './routes/clinica-de-recuperacao-em-descalvado-sp'
 import { Route as ClinicaDeRecuperacaoEmFrancaSpRouteImport } from './routes/clinica-de-recuperacao-em-franca-sp'
@@ -65,6 +66,7 @@ import { Route as InternacaoInvoluntariaSaoCarlosRouteImport } from './routes/in
 import { Route as InternacaoPsiquiatricaCriseSaudeMentalMataoRouteImport } from './routes/internacao-psiquiatrica-crise-saude-mental-matao'
 import { Route as InternacaoVoluntariaAmericoBrasilienseRouteImport } from './routes/internacao-voluntaria-americo-brasiliense'
 import { Route as InternacaoVoluntariaAraraquaraRouteImport } from './routes/internacao-voluntaria-araraquara'
+import { Route as InternacaoVoluntariaEInvoluntariaRouteImport } from './routes/internacao-voluntaria-e-involuntaria'
 import { Route as InternacaoVoluntariaFrancaRouteImport } from './routes/internacao-voluntaria-franca'
 import { Route as InternacaoVoluntariaMataoRouteImport } from './routes/internacao-voluntaria-matao'
 import { Route as InternacaoVoluntariaRibeiraoPretoRouteImport } from './routes/internacao-voluntaria-ribeirao-preto'
@@ -194,6 +196,12 @@ const ClinicaDeRecuperacaoEmAraraquaraRoute =
   ClinicaDeRecuperacaoEmAraraquaraRouteImport.update({
     id: '/clinica-de-recuperacao-em-araraquara',
     path: '/clinica-de-recuperacao-em-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaDeRecuperacaoEmAraraquaraSpRoute =
+  ClinicaDeRecuperacaoEmAraraquaraSpRouteImport.update({
+    id: '/clinica-de-recuperacao-em-araraquara-sp',
+    path: '/clinica-de-recuperacao-em-araraquara-sp',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaDeRecuperacaoEmBauruSpRoute =
@@ -480,6 +488,12 @@ const InternacaoVoluntariaAraraquaraRoute =
   InternacaoVoluntariaAraraquaraRouteImport.update({
     id: '/internacao-voluntaria-araraquara',
     path: '/internacao-voluntaria-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoVoluntariaEInvoluntariaRoute =
+  InternacaoVoluntariaEInvoluntariaRouteImport.update({
+    id: '/internacao-voluntaria-e-involuntaria',
+    path: '/internacao-voluntaria-e-involuntaria',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InternacaoVoluntariaFrancaRoute =
@@ -986,6 +1000,7 @@ export interface FileRoutesByFullPath {
   '/clinica-de-reabilitacao': typeof ClinicaDeReabilitacaoRoute
   '/clinica-de-recuperacao-em-americo-brasiliense-sp': typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
   '/clinica-de-recuperacao-em-araraquara': typeof ClinicaDeRecuperacaoEmAraraquaraRoute
+  '/clinica-de-recuperacao-em-araraquara-sp': typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   '/clinica-de-recuperacao-em-bauru-sp': typeof ClinicaDeRecuperacaoEmBauruSpRoute
   '/clinica-de-recuperacao-em-descalvado-sp': typeof ClinicaDeRecuperacaoEmDescalvadoSpRoute
   '/clinica-de-recuperacao-em-franca-sp': typeof ClinicaDeRecuperacaoEmFrancaSpRoute
@@ -1034,6 +1049,7 @@ export interface FileRoutesByFullPath {
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
+  '/internacao-voluntaria-e-involuntaria': typeof InternacaoVoluntariaEInvoluntariaRoute
   '/internacao-voluntaria-franca': typeof InternacaoVoluntariaFrancaRoute
   '/internacao-voluntaria-matao': typeof InternacaoVoluntariaMataoRoute
   '/internacao-voluntaria-ribeirao-preto': typeof InternacaoVoluntariaRibeiraoPretoRoute
@@ -1131,6 +1147,7 @@ export interface FileRoutesByTo {
   '/clinica-de-reabilitacao': typeof ClinicaDeReabilitacaoRoute
   '/clinica-de-recuperacao-em-americo-brasiliense-sp': typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
   '/clinica-de-recuperacao-em-araraquara': typeof ClinicaDeRecuperacaoEmAraraquaraRoute
+  '/clinica-de-recuperacao-em-araraquara-sp': typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   '/clinica-de-recuperacao-em-bauru-sp': typeof ClinicaDeRecuperacaoEmBauruSpRoute
   '/clinica-de-recuperacao-em-descalvado-sp': typeof ClinicaDeRecuperacaoEmDescalvadoSpRoute
   '/clinica-de-recuperacao-em-franca-sp': typeof ClinicaDeRecuperacaoEmFrancaSpRoute
@@ -1179,6 +1196,7 @@ export interface FileRoutesByTo {
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
+  '/internacao-voluntaria-e-involuntaria': typeof InternacaoVoluntariaEInvoluntariaRoute
   '/internacao-voluntaria-franca': typeof InternacaoVoluntariaFrancaRoute
   '/internacao-voluntaria-matao': typeof InternacaoVoluntariaMataoRoute
   '/internacao-voluntaria-ribeirao-preto': typeof InternacaoVoluntariaRibeiraoPretoRoute
@@ -1278,6 +1296,7 @@ export interface FileRoutesById {
   '/clinica-de-reabilitacao': typeof ClinicaDeReabilitacaoRoute
   '/clinica-de-recuperacao-em-americo-brasiliense-sp': typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
   '/clinica-de-recuperacao-em-araraquara': typeof ClinicaDeRecuperacaoEmAraraquaraRoute
+  '/clinica-de-recuperacao-em-araraquara-sp': typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   '/clinica-de-recuperacao-em-bauru-sp': typeof ClinicaDeRecuperacaoEmBauruSpRoute
   '/clinica-de-recuperacao-em-descalvado-sp': typeof ClinicaDeRecuperacaoEmDescalvadoSpRoute
   '/clinica-de-recuperacao-em-franca-sp': typeof ClinicaDeRecuperacaoEmFrancaSpRoute
@@ -1326,6 +1345,7 @@ export interface FileRoutesById {
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
+  '/internacao-voluntaria-e-involuntaria': typeof InternacaoVoluntariaEInvoluntariaRoute
   '/internacao-voluntaria-franca': typeof InternacaoVoluntariaFrancaRoute
   '/internacao-voluntaria-matao': typeof InternacaoVoluntariaMataoRoute
   '/internacao-voluntaria-ribeirao-preto': typeof InternacaoVoluntariaRibeiraoPretoRoute
@@ -1426,6 +1446,7 @@ export interface FileRouteTypes {
     | '/clinica-de-reabilitacao'
     | '/clinica-de-recuperacao-em-americo-brasiliense-sp'
     | '/clinica-de-recuperacao-em-araraquara'
+    | '/clinica-de-recuperacao-em-araraquara-sp'
     | '/clinica-de-recuperacao-em-bauru-sp'
     | '/clinica-de-recuperacao-em-descalvado-sp'
     | '/clinica-de-recuperacao-em-franca-sp'
@@ -1474,6 +1495,7 @@ export interface FileRouteTypes {
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
     | '/internacao-voluntaria-araraquara'
+    | '/internacao-voluntaria-e-involuntaria'
     | '/internacao-voluntaria-franca'
     | '/internacao-voluntaria-matao'
     | '/internacao-voluntaria-ribeirao-preto'
@@ -1571,6 +1593,7 @@ export interface FileRouteTypes {
     | '/clinica-de-reabilitacao'
     | '/clinica-de-recuperacao-em-americo-brasiliense-sp'
     | '/clinica-de-recuperacao-em-araraquara'
+    | '/clinica-de-recuperacao-em-araraquara-sp'
     | '/clinica-de-recuperacao-em-bauru-sp'
     | '/clinica-de-recuperacao-em-descalvado-sp'
     | '/clinica-de-recuperacao-em-franca-sp'
@@ -1619,6 +1642,7 @@ export interface FileRouteTypes {
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
     | '/internacao-voluntaria-araraquara'
+    | '/internacao-voluntaria-e-involuntaria'
     | '/internacao-voluntaria-franca'
     | '/internacao-voluntaria-matao'
     | '/internacao-voluntaria-ribeirao-preto'
@@ -1717,6 +1741,7 @@ export interface FileRouteTypes {
     | '/clinica-de-reabilitacao'
     | '/clinica-de-recuperacao-em-americo-brasiliense-sp'
     | '/clinica-de-recuperacao-em-araraquara'
+    | '/clinica-de-recuperacao-em-araraquara-sp'
     | '/clinica-de-recuperacao-em-bauru-sp'
     | '/clinica-de-recuperacao-em-descalvado-sp'
     | '/clinica-de-recuperacao-em-franca-sp'
@@ -1765,6 +1790,7 @@ export interface FileRouteTypes {
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
     | '/internacao-voluntaria-araraquara'
+    | '/internacao-voluntaria-e-involuntaria'
     | '/internacao-voluntaria-franca'
     | '/internacao-voluntaria-matao'
     | '/internacao-voluntaria-ribeirao-preto'
@@ -1864,6 +1890,7 @@ export interface RootRouteChildren {
   ClinicaDeReabilitacaoRoute: typeof ClinicaDeReabilitacaoRoute
   ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute: typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
   ClinicaDeRecuperacaoEmAraraquaraRoute: typeof ClinicaDeRecuperacaoEmAraraquaraRoute
+  ClinicaDeRecuperacaoEmAraraquaraSpRoute: typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   ClinicaDeRecuperacaoEmBauruSpRoute: typeof ClinicaDeRecuperacaoEmBauruSpRoute
   ClinicaDeRecuperacaoEmDescalvadoSpRoute: typeof ClinicaDeRecuperacaoEmDescalvadoSpRoute
   ClinicaDeRecuperacaoEmFrancaSpRoute: typeof ClinicaDeRecuperacaoEmFrancaSpRoute
@@ -1912,6 +1939,7 @@ export interface RootRouteChildren {
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute: typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   InternacaoVoluntariaAmericoBrasilienseRoute: typeof InternacaoVoluntariaAmericoBrasilienseRoute
   InternacaoVoluntariaAraraquaraRoute: typeof InternacaoVoluntariaAraraquaraRoute
+  InternacaoVoluntariaEInvoluntariaRoute: typeof InternacaoVoluntariaEInvoluntariaRoute
   InternacaoVoluntariaFrancaRoute: typeof InternacaoVoluntariaFrancaRoute
   InternacaoVoluntariaMataoRoute: typeof InternacaoVoluntariaMataoRoute
   InternacaoVoluntariaRibeiraoPretoRoute: typeof InternacaoVoluntariaRibeiraoPretoRoute
@@ -2043,6 +2071,13 @@ declare module '@tanstack/react-router' {
       path: '/clinica-de-recuperacao-em-araraquara'
       fullPath: '/clinica-de-recuperacao-em-araraquara'
       preLoaderRoute: typeof ClinicaDeRecuperacaoEmAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-de-recuperacao-em-araraquara-sp': {
+      id: '/clinica-de-recuperacao-em-araraquara-sp'
+      path: '/clinica-de-recuperacao-em-araraquara-sp'
+      fullPath: '/clinica-de-recuperacao-em-araraquara-sp'
+      preLoaderRoute: typeof ClinicaDeRecuperacaoEmAraraquaraSpRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-de-recuperacao-em-bauru-sp': {
@@ -2379,6 +2414,13 @@ declare module '@tanstack/react-router' {
       path: '/internacao-voluntaria-araraquara'
       fullPath: '/internacao-voluntaria-araraquara'
       preLoaderRoute: typeof InternacaoVoluntariaAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-voluntaria-e-involuntaria': {
+      id: '/internacao-voluntaria-e-involuntaria'
+      path: '/internacao-voluntaria-e-involuntaria'
+      fullPath: '/internacao-voluntaria-e-involuntaria'
+      preLoaderRoute: typeof InternacaoVoluntariaEInvoluntariaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/internacao-voluntaria-franca': {
@@ -3061,6 +3103,8 @@ const rootRouteChildren: RootRouteChildren = {
   ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute:
     ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute,
   ClinicaDeRecuperacaoEmAraraquaraRoute: ClinicaDeRecuperacaoEmAraraquaraRoute,
+  ClinicaDeRecuperacaoEmAraraquaraSpRoute:
+    ClinicaDeRecuperacaoEmAraraquaraSpRoute,
   ClinicaDeRecuperacaoEmBauruSpRoute: ClinicaDeRecuperacaoEmBauruSpRoute,
   ClinicaDeRecuperacaoEmDescalvadoSpRoute:
     ClinicaDeRecuperacaoEmDescalvadoSpRoute,
@@ -3138,6 +3182,8 @@ const rootRouteChildren: RootRouteChildren = {
   InternacaoVoluntariaAmericoBrasilienseRoute:
     InternacaoVoluntariaAmericoBrasilienseRoute,
   InternacaoVoluntariaAraraquaraRoute: InternacaoVoluntariaAraraquaraRoute,
+  InternacaoVoluntariaEInvoluntariaRoute:
+    InternacaoVoluntariaEInvoluntariaRoute,
   InternacaoVoluntariaFrancaRoute: InternacaoVoluntariaFrancaRoute,
   InternacaoVoluntariaMataoRoute: InternacaoVoluntariaMataoRoute,
   InternacaoVoluntariaRibeiraoPretoRoute:
