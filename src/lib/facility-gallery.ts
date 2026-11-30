@@ -17,6 +17,11 @@ import mt2 from "@/assets/facility/clinica-de-recuperacao-matao-sp-2.webp.asset.
 import mt3 from "@/assets/facility/clinica-de-recuperacao-matao-sp-3.webp.asset.json";
 import mt4 from "@/assets/facility/clinica-de-recuperacao-matao-sp-4.webp.asset.json";
 import mt5 from "@/assets/facility/clinica-de-recuperacao-matao-sp-5.webp.asset.json";
+import at1 from "@/assets/facility/atividades-terapeuticas-clinica-araraquara-sp-1.webp.asset.json";
+import at2 from "@/assets/facility/atividades-terapeuticas-clinica-araraquara-sp-2.webp.asset.json";
+import at3 from "@/assets/facility/atividades-terapeuticas-clinica-araraquara-sp-3.webp.asset.json";
+import at4 from "@/assets/facility/atividades-terapeuticas-clinica-araraquara-sp-4.webp.asset.json";
+import at5 from "@/assets/facility/atividades-terapeuticas-clinica-araraquara-sp-5.webp.asset.json";
 import { institutionalIdentity } from "./institutional";
 import { siteUrl } from "./site";
 
@@ -49,6 +54,11 @@ export const facilityPhotos: FacilityPhoto[] = [
   photo("quarto-banheiro", "Quarto com Banheiro", "Acomodação com acesso ao banheiro e armário, apoiando uma rotina de higiene e cuidado pessoal durante a reabilitação em saúde mental.", "Quarto com beliche e acesso ao banheiro", banheiro.url, 1080, 1572),
   photo("identificacao-morada-do-sol", "Identificação Institucional", "Placa do Centro de Reabilitação Terapêutico Morada do Sol, mantenedor vinculado da Central. Os documentos afixados foram desfocados por privacidade.", "Placa institucional do Centro de Reabilitação Terapêutico Morada do Sol", placa.url, 1080, 804),
   photo("horta-hidroponica", "Horta Hidropônica e Laborterapia", "Cultivo de hortaliças como parte da laborterapia, atividade que estimula responsabilidade, rotina e contato com a natureza.", "Horta hidropônica com alfaces usada na laborterapia", horta.url, 1080, 1920),
+  { id: "atividades-terapeuticas-1", title: "Oficina de Artesanato em Papel", caption: "Atividade em grupo com papéis coloridos, que estimula concentração, coordenação e convivência. Rostos desfocados por privacidade.", alt: "Atividades terapêuticas na Clínica de Recuperação em Araraquara SP - Centro de Reabilitação Terapêutico Morada do Sol - oficina de artesanato com papéis coloridos", src: at1.url, width: 1080, height: 1440 },
+  { id: "atividades-terapeuticas-2", title: "Trabalho Manual em Grupo", caption: "Montagem de peças decorativas em mesa coletiva, parte da rotina terapêutica da unidade masculina. Rostos desfocados por privacidade.", alt: "Atividades terapêuticas na Clínica de Recuperação em Araraquara SP - Centro de Reabilitação Terapêutico Morada do Sol - trabalho manual em grupo na mesa coletiva", src: at2.url, width: 1080, height: 1440 },
+  { id: "atividades-terapeuticas-3", title: "Oficina de Papel Crepom", caption: "Recorte e modelagem de papel crepom em grupo. Rostos desfocados por privacidade.", alt: "Atividades terapêuticas na Clínica de Recuperação em Araraquara SP - Centro de Reabilitação Terapêutico Morada do Sol - oficina de recorte de papel crepom", src: at3.url, width: 1080, height: 1440 },
+  { id: "atividades-terapeuticas-4", title: "Convivência na Oficina", caption: "Momento de integração entre os acolhidos durante a atividade manual. Rostos desfocados por privacidade.", alt: "Atividades terapêuticas na Clínica de Recuperação em Araraquara SP - Centro de Reabilitação Terapêutico Morada do Sol - convivência durante a oficina manual", src: at4.url, width: 1080, height: 1440 },
+  { id: "atividades-terapeuticas-5", title: "Lazer com Jogos Eletrônicos", caption: "Horário de lazer com máquinas de jogos no espaço de convivência. Pessoas desfocadas por privacidade.", alt: "Atividades terapêuticas na Clínica de Recuperação em Araraquara SP - Centro de Reabilitação Terapêutico Morada do Sol - momento de lazer com jogos eletrônicos", src: at5.url, width: 1080, height: 1440 },
 ];
 
 export const facilityGalleryId = "estrutura-fisica";

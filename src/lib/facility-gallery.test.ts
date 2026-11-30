@@ -5,7 +5,7 @@ import { facilityGallerySchema, facilityPhotos, femaleGallerySchema, femalePhoto
 test("every facility photo has a unique alt naming Araraquara SP and Morada do Sol", () => {
   const alts = facilityPhotos.map((item) => item.alt);
   assert.equal(new Set(alts).size, facilityPhotos.length);
-  for (const alt of alts) assert.ok(alt.endsWith("Clínica de recuperação em Araraquara SP - Morada do Sol"));
+  for (const alt of alts) assert.ok(alt.includes("Araraquara SP") && alt.includes("Morada do Sol"));
 });
 
 test("structured data lists one image object per photo at the confirmed Araraquara address", () => {
@@ -28,4 +28,14 @@ test("Matão gallery has five SEO-named photos naming Matão SP and Morada do So
   for (const p of mataoPhotos) assert.ok(p.alt.includes("Matão SP") && p.alt.includes("Morada do Sol"));
   const address = mataoGallerySchema().contentLocation.address as Record<string, string>;
   assert.equal(address["streetAddress"], undefined);
+});
+
+test("Araraquara keeps original photos and adds five therapeutic activity photos", () => {
+  assert.equal(facilityPhotos.length, 12);
+  const activities = facilityPhotos.filter((item) => item.id.startsWith("atividades-terapeuticas-"));
+  assert.equal(activities.length, 5);
+  activities.forEach((item, index) => {
+    assert.ok(item.src.endsWith(`atividades-terapeuticas-clinica-araraquara-sp-${index + 1}.webp`));
+    assert.ok(item.alt.startsWith("Atividades terapêuticas na Clínica de Recuperação em Araraquara SP"));
+  });
 });
