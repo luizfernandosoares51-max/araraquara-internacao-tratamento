@@ -32,11 +32,11 @@ const units = {
 
 export function FacilityGallerySection({ cityName }: { cityName?: string }) {
   const isMatao = cityName === "Matão";
-  const order: Array<keyof typeof units> = isMatao ? ["matao", "male", "female"] : cityName === "São Carlos" ? ["female", "male"] : ["male", "female"];
+  const order: Array<keyof typeof units> = isMatao ? ["matao", "male", "female"] : cityName === "São Carlos" ? ["female", "male", "matao"] : ["male", "female", "matao"];
   return (
     <div id={facilityGalleryId} className="scroll-mt-24 border-t border-border py-8 text-foreground sm:py-10">
       <h2 tabIndex={-1} className="font-display text-2xl font-semibold outline-none sm:text-3xl">Nossa Estrutura Física</h2>
-      <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">{isMatao ? "Conheça a unidade de Matão/SP e também as unidades feminina em São Carlos/SP e masculina em Araraquara/SP." : "Duas unidades separadas: feminina em São Carlos/SP e masculina em Araraquara/SP."}</p>
+      <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">{isMatao ? "Conheça a unidade de Matão/SP e também as unidades feminina em São Carlos/SP e masculina em Araraquara/SP." : "Três unidades: masculina em Araraquara/SP, feminina em São Carlos/SP e a unidade de Matão/SP."}</p>
       {order.map((key) => <UnitGallery key={key} unit={key} cityName={cityName} />)}
     </div>
   );
