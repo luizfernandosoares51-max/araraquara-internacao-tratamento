@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Hand } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { scheduleWidgetLoad } from "@/lib/deferred-widget";
 declare global {
   interface Window {
     VLibras?: { Widget: new (path: string) => unknown };
@@ -36,18 +37,26 @@ export function VLibrasWidget() {
     const observer = new MutationObserver(placeTrigger);
     observer.observe(document.body, { childList: true });
     mobile.addEventListener("change", placeTrigger);
-    const timer = window.setTimeout(() => {
+    const loadWidget = () => {
+      if (disposed) return;
       if (document.getElementById("central-vlibras-script")) { initialize(); return; }
       window.VLibrasWidget = { ...window.VLibrasWidget, position: "l" };
       const script = document.createElement("script");
       script.id = "central-vlibras-script";
       script.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
       script.async = true;
+      script.defer = true;
       script.referrerPolicy = "no-referrer";
       script.onload = initialize;
       document.body.appendChild(script);
-    }, 1200);
-    return () => { disposed = true; window.clearTimeout(timer); observer.disconnect(); mobile.removeEventListener("change", placeTrigger); };
+    };
+    const cancelLoad = scheduleWidgetLoad(loadWidget, window, document.readyState);
+    return () => {
+      disposed = true;
+      cancelLoad();
+      observer.disconnect();
+      mobile.removeEventListener("change", placeTrigger);
+    };
   }, []);
   return <div ref={slotRef} className="vlibras-dock-slot" data-ready={ready}>
     <Button size="icon" variant="outline" className="vlibras-loading-button rounded-full text-primary" disabled aria-label="Carregando VLibras" title="Carregando VLibras"><Hand aria-hidden="true" /></Button>

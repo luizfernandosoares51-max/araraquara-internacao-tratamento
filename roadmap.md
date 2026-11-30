@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] prompt-34: imagem responsiva e preload existentes preservados (33/46 KiB; recompressão sem ganho aceitável), loading eager explícito, rotas já separadas automaticamente, assistente sob demanda e VLibras após load/interação ou 3 s; 15 testes e telas 390/1280 sem erros, sem publicar. CSS global preservado para evitar alterações visuais; redução de 451 KiB e novo LCP não aferidos. Home tem somente 16 leituras de LCP (p75 3,81 s), insuficientes para conclusão de desempenho.
+
 - [x] prompt-30: títulos/descrições de alto CTR (Home, cidades, remoção), links ricos no menu/rodapé, bloco "Unidades Próximas na Região Central" em 5 cidades, página /internacao-psiquiatrica-araraquara e faixa de confiança com WhatsApp no celular; 311 testes e conferência 390/1280 OK; sem publicação.
 - [x] Remoção: títulos com "Remoção e Resgate 24h com Equipe Especializada", sem ambulância UTI.
 

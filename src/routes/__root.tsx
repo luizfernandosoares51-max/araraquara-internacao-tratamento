@@ -14,7 +14,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { AcolhimentoAssistant } from "../components/acolhimento-assistant";
+import { AssistantTrigger } from "../components/assistant-trigger";
 import { FloatingWhatsApp } from "../components/floating-whatsapp";
 import { InstitutionalFooter } from "../components/institutional-footer";
 import { GlobalSiteHeader } from "../components/global-site-header";
@@ -176,7 +176,7 @@ function RootComponent() {
        <div className={`floating-contact-bar home-serene ${campaignPage ? "campaign-global-dock" : ""}`} role="region" aria-label="Acessibilidade e contatos da Central">
          <AccessibilityMenu />
          <VLibrasWidget />
-        <AcolhimentoAssistant />
+        <AssistantTrigger />
         <Button asChild size="icon" variant="outline" className="mobile-contact-call size-12 shrink-0 rounded-full text-foreground">
           <a href={phoneHref} aria-label={`Ligar para a Central: ${phoneDisplay}`} title="Ligar para a Central">
             <Phone className="size-5" aria-hidden="true" />

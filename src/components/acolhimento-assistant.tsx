@@ -3,7 +3,7 @@
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport, type UIMessage } from "ai";
 import { Bot, House, MessageCircle, Phone, ShieldCheck } from "lucide-react";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef } from "react";
 
 import logoAsset from "@/assets/logo-central-optimized.webp.asset.json";
 import {
@@ -29,7 +29,6 @@ import {
   DialogContent,
   DialogDescription,
   DialogTitle,
-  DialogTrigger,
 } from "@/components/ui/dialog";
 import { phoneDisplay, phoneHref, whatsappHref } from "@/lib/site";
 
@@ -56,8 +55,7 @@ function textFromPart(part: UIMessage["parts"][number]) {
   return part.type === "text" || part.type === "reasoning" ? part.text : "";
 }
 
-export function AcolhimentoAssistant() {
-  const [open, setOpen] = useState(false);
+export function AcolhimentoAssistant({ open, setOpen, restoreFocus }: { open: boolean; setOpen: (open: boolean) => void; restoreFocus: () => void }) {
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const transport = useMemo(() => new DefaultChatTransport({ api: "/api/chat" }), []);
   const { messages, sendMessage, status, error, clearError, stop } = useChat({
@@ -83,18 +81,7 @@ export function AcolhimentoAssistant() {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger asChild>
-        <Button
-          className="floating-assistant h-12 w-[9.5rem] gap-1.5 rounded-full px-2.5 text-[11px] leading-tight shadow-lg sm:w-auto sm:px-3"
-          aria-label="Falar com nosso assistente"
-        >
-          <MessageCircle className="size-3.5" aria-hidden="true" />
-          <span className="assistant-mobile-label">Assistente</span>
-          <span className="assistant-desktop-label whitespace-normal text-center sm:whitespace-nowrap">Falar com nosso assistente</span>
-        </Button>
-      </DialogTrigger>
-
-      <DialogContent className="home-serene inset-x-2 bottom-2 top-auto h-[min(44rem,calc(100dvh-1rem))] w-auto max-w-none translate-x-0 translate-y-0 grid-rows-[auto_minmax(0,1fr)_auto] gap-0 overflow-hidden rounded-lg border-border bg-background p-0 text-foreground shadow-2xl [&>button:last-child]:right-1 [&>button:last-child]:top-1 [&>button:last-child]:grid [&>button:last-child]:size-12 [&>button:last-child]:place-items-center sm:left-auto sm:right-6 sm:bottom-6 sm:h-[min(44rem,calc(100dvh-3rem))] sm:w-[26rem] sm:max-w-[calc(100vw-3rem)]">
+      <DialogContent onCloseAutoFocus={(event) => { event.preventDefault(); restoreFocus(); }} className="home-serene inset-x-2 bottom-2 top-auto h-[min(44rem,calc(100dvh-1rem))] w-auto max-w-none translate-x-0 translate-y-0 grid-rows-[auto_minmax(0,1fr)_auto] gap-0 overflow-hidden rounded-lg border-border bg-background p-0 text-foreground shadow-2xl [&>button:last-child]:right-1 [&>button:last-child]:top-1 [&>button:last-child]:grid [&>button:last-child]:size-12 [&>button:last-child]:place-items-center sm:left-auto sm:right-6 sm:bottom-6 sm:h-[min(44rem,calc(100dvh-3rem))] sm:w-[26rem] sm:max-w-[calc(100vw-3rem)]">
         <header className="grid min-h-20 grid-cols-[auto_minmax(0,1fr)] items-center gap-3 border-b border-border bg-card px-4 py-3 pr-14">
           <img
             src={logoAsset.url}
