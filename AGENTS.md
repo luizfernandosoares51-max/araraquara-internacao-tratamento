@@ -39,3 +39,6 @@
 
 - Render the real Araraquara facility photos from one typed gallery catalog through a shared section placed before the team or FAQ, with opt-in hero anchor links; exclude or blur identifiable people, plates and documents to protect privacy under LGPD.
 - Keep public card legibility in shared CSS tokens with framed-item selectors and a distinct team surface; preserve page bands, media, content and accessibility theme overrides.
+- Keep search titles/descriptions for Home, city and rescue pages in `src/lib/search-ctr-metadata.ts` with tested 60/155-character fallbacks; rescue copy says orientation/scheduling 24h until the institution confirms its own ambulance, so metadata never promises unconfirmed transport.
+- Mount one mobile-only trust bar (seals + contextual WhatsApp) under the root header so every public page shows H1, seals and a prefilled WhatsApp CTA above the fold; page-specific messages live in `contextual-whatsapp.ts`.
+- Interlink central-region local pages through the `afterContent` slot of the local-city view and the typed `centralRegionNearby` catalog, marking own units explicitly so link blocks never imply branches in other cities.

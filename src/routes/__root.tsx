@@ -18,6 +18,7 @@ import { AcolhimentoAssistant } from "../components/acolhimento-assistant";
 import { FloatingWhatsApp } from "../components/floating-whatsapp";
 import { InstitutionalFooter } from "../components/institutional-footer";
 import { GlobalSiteHeader } from "../components/global-site-header";
+import { MobileTrustBar } from "../components/mobile-trust-bar";
 import { Button } from "../components/ui/button";
 import { Phone } from "lucide-react";
 import { phoneDisplay, phoneHref } from "../lib/site";
@@ -165,6 +166,7 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <div className="public-page-content">
         <GlobalSiteHeader />
+        <MobileTrustBar pathname={pathname} />
         <div id="conteudo-principal" tabIndex={-1}><Outlet /></div>
         {pathname !== "/" && showConversionFaq(pathname) && <ConversionFaq pathname={pathname} />}
         <InstitutionalFooter />

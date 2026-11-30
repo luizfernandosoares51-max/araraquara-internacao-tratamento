@@ -3,6 +3,7 @@ export const navigationGroups = [
     { label: "Dependência Química e Alcoolismo", to: "/clinica-de-reabilitacao" },
     { label: "Orientação sobre Jogos e Apostas", to: "/tratamento-jogos-compulsivos-apostas" },
     { label: "Medicamentos e Cuidados Especiais", to: "/dependencia-medicamentos-tarja-preta-ribeirao-preto" },
+    { label: "Internação Psiquiátrica em Araraquara", to: "/internacao-psiquiatrica-araraquara" },
   ] },
   { label: "Acolhimento", items: [
     { label: "Acolhimento Voluntário", to: "/internacao-voluntaria-araraquara" },
@@ -16,12 +17,12 @@ export const navigationGroups = [
     { label: "Transparência e Normas Legais", to: "/transparencia" },
   ] },
   { label: "Cidades", items: [
-    { label: "Araraquara", to: "/clinica-de-recuperacao-em-araraquara" },
-    { label: "São Carlos", to: "/clinica-de-recuperacao-em-sao-carlos-sp" },
+    { label: "Clínica de Recuperação em Araraquara SP", to: "/clinica-de-recuperacao-em-araraquara" },
+    { label: "Unidade Feminina São Carlos SP", to: "/clinica-de-recuperacao-em-sao-carlos-sp" },
     { label: "Ribeirão Preto", to: "/clinica-de-recuperacao-em-ribeirao-preto-sp" },
     { label: "Rio Claro", to: "/clinica-de-recuperacao-em-rio-claro-sp" },
     { label: "Franca", to: "/clinica-de-recuperacao-em-franca-sp" },
-    { label: "Matão", to: "/clinica-de-recuperacao-em-matao-sp" },
+    { label: "Unidade Matão SP", to: "/clinica-de-recuperacao-em-matao-sp" },
     { label: "Ver Todas as Cidades", to: "/cidades" },
   ] },
 ] as const;

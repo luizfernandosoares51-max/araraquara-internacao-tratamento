@@ -23,4 +23,8 @@ test("all fourteen cities and their treatments identify the page rather than vis
 test("retired Bauru is not restored or classified as an active city", () => {
   assert.equal(routeCityName("/clinica-de-recuperacao-em-bauru-sp"), undefined);
   assert.equal(showConversionFaq("/clinica-de-recuperacao-em-bauru-sp"), false);
+});test("psychiatric page WhatsApp carries its own prepared message", () => {
+  const url = new URL(contextualWhatsappHref("/internacao-psiquiatrica-araraquara"));
+  assert.equal(url.pathname, "/5516997654579");
+  assert.match(url.searchParams.get("text") ?? "", /Internação Psiquiátrica em Araraquara/);
 });

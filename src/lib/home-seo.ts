@@ -1,16 +1,18 @@
 import { whatsappHref } from "./site";
+import { homeCtrMetadata } from "./search-ctr-metadata";
 import { conversionFaqs, conversionFaqSchema } from "./conversion-faq";
 
-export const homeTitle = "Central de Acolhimento e Reabilitação no Interior de São Paulo";
-export const homeDescription = "Acolhimento e orientação 24h no Interior de São Paulo, com base em Araraquara e São Carlos. Vagas e encaminhamentos sujeitos à avaliação e disponibilidade.";
+export const homeTitle = homeCtrMetadata.title;
+export const homeDescription = homeCtrMetadata.description;
 export const vacancyConsultationHref = whatsappHref;
 
 export const homeRegionalLinks = [
-  { to: "/clinica-de-recuperacao-em-araraquara", label: "Clínica e acolhimento em Araraquara" },
+  { to: "/clinica-de-recuperacao-em-araraquara", label: "Clínica de Recuperação em Araraquara SP" },
   { to: "/clinica-de-recuperacao-em-ribeirao-preto-sp", label: "Orientação para famílias de Ribeirão Preto" },
-  { to: "/clinica-de-recuperacao-em-sao-carlos-sp", label: "Orientação para famílias de São Carlos" },
+  { to: "/clinica-de-recuperacao-em-sao-carlos-sp", label: "Unidade Feminina São Carlos SP" },
   { to: "/clinica-de-recuperacao-em-rio-claro-sp", label: "Orientação para famílias de Rio Claro" },
-  { to: "/clinica-de-recuperacao-em-matao-sp", label: "Orientação para famílias de Matão" },
+  { to: "/clinica-de-recuperacao-em-matao-sp", label: "Unidade Matão SP" },
+  { to: "/resgate-remocao-araraquara", label: "Remoção: Plantão de Orientação 24h" },
 ] as const;
 
 export const homeFaqs = conversionFaqs;

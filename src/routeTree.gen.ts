@@ -63,6 +63,7 @@ import { Route as InternacaoInvoluntariaMataoRouteImport } from './routes/intern
 import { Route as InternacaoInvoluntariaRibeiraoPretoRouteImport } from './routes/internacao-involuntaria-ribeirao-preto'
 import { Route as InternacaoInvoluntariaRioClaroRouteImport } from './routes/internacao-involuntaria-rio-claro'
 import { Route as InternacaoInvoluntariaSaoCarlosRouteImport } from './routes/internacao-involuntaria-sao-carlos'
+import { Route as InternacaoPsiquiatricaAraraquaraRouteImport } from './routes/internacao-psiquiatrica-araraquara'
 import { Route as InternacaoPsiquiatricaCriseSaudeMentalMataoRouteImport } from './routes/internacao-psiquiatrica-crise-saude-mental-matao'
 import { Route as InternacaoVoluntariaAmericoBrasilienseRouteImport } from './routes/internacao-voluntaria-americo-brasiliense'
 import { Route as InternacaoVoluntariaAraraquaraRouteImport } from './routes/internacao-voluntaria-araraquara'
@@ -470,6 +471,12 @@ const InternacaoInvoluntariaSaoCarlosRoute =
   InternacaoInvoluntariaSaoCarlosRouteImport.update({
     id: '/internacao-involuntaria-sao-carlos',
     path: '/internacao-involuntaria-sao-carlos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoPsiquiatricaAraraquaraRoute =
+  InternacaoPsiquiatricaAraraquaraRouteImport.update({
+    id: '/internacao-psiquiatrica-araraquara',
+    path: '/internacao-psiquiatrica-araraquara',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InternacaoPsiquiatricaCriseSaudeMentalMataoRoute =
@@ -1046,6 +1053,7 @@ export interface FileRoutesByFullPath {
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
@@ -1193,6 +1201,7 @@ export interface FileRoutesByTo {
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
@@ -1342,6 +1351,7 @@ export interface FileRoutesById {
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
@@ -1492,6 +1502,7 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
     | '/internacao-voluntaria-araraquara'
@@ -1639,6 +1650,7 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
     | '/internacao-voluntaria-araraquara'
@@ -1787,6 +1799,7 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
     | '/internacao-voluntaria-araraquara'
@@ -1936,6 +1949,7 @@ export interface RootRouteChildren {
   InternacaoInvoluntariaRibeiraoPretoRoute: typeof InternacaoInvoluntariaRibeiraoPretoRoute
   InternacaoInvoluntariaRioClaroRoute: typeof InternacaoInvoluntariaRioClaroRoute
   InternacaoInvoluntariaSaoCarlosRoute: typeof InternacaoInvoluntariaSaoCarlosRoute
+  InternacaoPsiquiatricaAraraquaraRoute: typeof InternacaoPsiquiatricaAraraquaraRoute
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute: typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   InternacaoVoluntariaAmericoBrasilienseRoute: typeof InternacaoVoluntariaAmericoBrasilienseRoute
   InternacaoVoluntariaAraraquaraRoute: typeof InternacaoVoluntariaAraraquaraRoute
@@ -2393,6 +2407,13 @@ declare module '@tanstack/react-router' {
       path: '/internacao-involuntaria-sao-carlos'
       fullPath: '/internacao-involuntaria-sao-carlos'
       preLoaderRoute: typeof InternacaoInvoluntariaSaoCarlosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-psiquiatrica-araraquara': {
+      id: '/internacao-psiquiatrica-araraquara'
+      path: '/internacao-psiquiatrica-araraquara'
+      fullPath: '/internacao-psiquiatrica-araraquara'
+      preLoaderRoute: typeof InternacaoPsiquiatricaAraraquaraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/internacao-psiquiatrica-crise-saude-mental-matao': {
@@ -3177,6 +3198,7 @@ const rootRouteChildren: RootRouteChildren = {
     InternacaoInvoluntariaRibeiraoPretoRoute,
   InternacaoInvoluntariaRioClaroRoute: InternacaoInvoluntariaRioClaroRoute,
   InternacaoInvoluntariaSaoCarlosRoute: InternacaoInvoluntariaSaoCarlosRoute,
+  InternacaoPsiquiatricaAraraquaraRoute: InternacaoPsiquiatricaAraraquaraRoute,
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute:
     InternacaoPsiquiatricaCriseSaudeMentalMataoRoute,
   InternacaoVoluntariaAmericoBrasilienseRoute:

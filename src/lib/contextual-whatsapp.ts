@@ -1,5 +1,8 @@
 import { regionalCityAccess } from "./regional-city-access";
 import { whatsappHref, whatsappNumber } from "./site";
+import { psychiatricPagePath, psychiatricWhatsappMessage } from "./psychiatric-care";
+
+const pageMessages: Record<string, string> = { [psychiatricPagePath]: psychiatricWhatsappMessage };
 
 export function routeCityName(pathname: string): string | undefined {
   const path = pathname.replace(/\/$/, "");
@@ -10,6 +13,8 @@ export function routeCityName(pathname: string): string | undefined {
 }
 
 export function contextualWhatsappHref(pathname: string): string {
+  const pageMessage = pageMessages[pathname.replace(/\/$/, "")];
+  if (pageMessage) return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(pageMessage)}`;
   const city = routeCityName(pathname);
   if (!city) return whatsappHref;
   return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(`Olá, vim pelo site (página de ${city}) e preciso de orientação sobre acolhimento.`)}`;

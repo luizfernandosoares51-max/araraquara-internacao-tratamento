@@ -14,7 +14,7 @@ import type { LocalCityPage } from "@/lib/local-city-pages";
 import type { ReactNode } from "react";
 import { phoneDisplay, phoneHref, whatsappHref } from "@/lib/site";
 
-export function LocalCityPageView({ city, beforeFaq, facilityLink = false }: { city: LocalCityPage; beforeFaq?: ReactNode; facilityLink?: boolean }) {
+export function LocalCityPageView({ city, beforeFaq, afterContent, facilityLink = false }: { city: LocalCityPage; beforeFaq?: ReactNode; afterContent?: ReactNode; facilityLink?: boolean }) {
   const faqs = [...cityEditorialFaqs(city.slug), ...city.faqs];
   return (
     <div className="site-editorial min-h-screen bg-deep font-body text-foreground">
@@ -120,6 +120,8 @@ export function LocalCityPageView({ city, beforeFaq, facilityLink = false }: { c
         </div>
 
         <CityStandardBlocks cityName={city.name} />
+
+        {afterContent}
 
         <section className="border-t border-border bg-primary text-primary-foreground">
           <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-12 lg:py-20">

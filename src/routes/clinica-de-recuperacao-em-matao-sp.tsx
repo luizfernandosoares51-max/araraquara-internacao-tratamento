@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { CentralRegionNearbyUnits } from "@/components/central-region-units";
 
 import { FacilityGallerySection } from "@/components/facility-gallery";
 import { LocalCityPageView } from "@/components/local-city-page";
@@ -16,5 +17,5 @@ export const Route = createFileRoute("/clinica-de-recuperacao-em-matao-sp")({
 });
 
 function MataoPage() {
-  return <LocalCityPageView city={city} facilityLink beforeFaq={<><MataoSpecialties /><FacilityGallerySection cityName={city.name} /><MultidisciplinaryTeamSection /></>} />;
+  return <LocalCityPageView city={city} facilityLink afterContent={<CentralRegionNearbyUnits currentPath={Route.fullPath} />} beforeFaq={<><MataoSpecialties /><FacilityGallerySection cityName={city.name} /><MultidisciplinaryTeamSection /></>} />;
 }

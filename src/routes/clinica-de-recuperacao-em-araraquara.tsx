@@ -47,9 +47,7 @@ import { araraquaraOrientationFaqs } from "@/lib/araraquara-orientation";
 import { institutionalIdentity } from "@/lib/institutional";
 import { Button } from "@/components/ui/button";
 
-void cityEditorialMetadata;
-const title = "Clínica de Recuperação em Araraquara SP | Atendimento 24h";
-const description = "Acolhimento voluntário em Araraquara SP e orientação sobre internação. Apoio em dependência química, álcool e apostas, orientação 24h e sigilo. Fale agora.";
+const { title, description } = cityEditorialMetadata("araraquara");
 
 const pageUrl = `${siteUrl}/clinica-de-recuperacao-em-araraquara`;
 const cityHealthNetworkUrl =

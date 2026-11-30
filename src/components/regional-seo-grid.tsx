@@ -5,10 +5,13 @@ import { regionalNavigation } from "@/lib/regional-navigation";
 import { institutionalNetwork } from "@/lib/institutional";
 
 const featuredCityLinks = [
+  { to: "/clinica-de-recuperacao-em-araraquara", label: "Clínica de Recuperação em Araraquara SP" },
+  { to: "/clinica-de-recuperacao-em-sao-carlos-sp", label: "Unidade Feminina São Carlos SP" },
+  { to: "/clinica-de-recuperacao-em-matao-sp", label: "Unidade Matão SP" },
+  { to: "/resgate-remocao-araraquara", label: "Remoção: Plantão de Orientação 24h" },
+  { to: "/internacao-psiquiatrica-araraquara", label: "Internação Psiquiátrica em Araraquara" },
   { to: "/clinica-de-recuperacao-em-itapolis-sp", label: "Clínica de Recuperação em Itápolis - SP" },
   { to: "/clinica-de-recuperacao-em-ibate-sp", label: "Clínica de Recuperação em Ibaté - SP" },
-  { to: "/clinica-de-recuperacao-em-matao-sp", label: "Clínica de Recuperação em Matão - SP" },
-  { to: "/clinica-de-recuperacao-em-araraquara", label: "Clínica de Recuperação em Araraquara SP" },
 ] as const;
 
 export function RegionalSeoGrid() {
@@ -25,7 +28,7 @@ export function RegionalSeoGrid() {
         </p>
       </div>
       <nav aria-label="Cidades vizinhas em destaque" className="mt-6">
-        <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {featuredCityLinks.map((item) => (
             <li key={item.to}>
               <Link to={item.to} className="flex min-h-12 items-center rounded-md border border-border px-4 py-2 text-sm font-semibold text-primary underline-offset-4 hover:underline">{item.label}</Link>

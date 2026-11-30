@@ -1,30 +1,3 @@
-export const regionalCtrMetadata: Record<string, { title: string; description: string }> = {
-  "sao-carlos-sp": {
-    title: "Clínica de Recuperação em São Carlos SP | Atendimento 24h",
-    description: "São Carlos SP: orientação 24h para dependência química e álcool. Acolhimento voluntário em Araraquara e encaminhamento médico quando indicado. Fale agora.",
-  },
-  "itapolis-sp": {
-    title: "Clínica de Recuperação em Itápolis SP | Plantão 24h",
-    description: "Orientação 24h para famílias de Itápolis, com privacidade. Acolhimento voluntário em Araraquara e apoio para agendar remoção. Fale pelo WhatsApp.",
-  },
-  "ibate-sp": {
-    title: "Clínica de Recuperação em Ibaté SP | Atendimento 24h",
-    description: "Famílias de Ibaté: orientação 24h para dependência química e alcoolismo. Acolhimento em Araraquara e transporte sob agendamento. Fale no WhatsApp.",
-  },
-  "ibitinga-sp": {
-    title: "Clínica de Recuperação em Ibitinga SP | Plantão 24h",
-    description: "Orientação 24h para famílias de Ibitinga. Acolhimento voluntário em Araraquara e encaminhamento médico conforme a Lei 13.840/2019. Consulte a equipe.",
-  },
-  "americo-brasiliense-sp": {
-    title: "Clínica de Recuperação em Américo Brasiliense | Plantão 24h",
-    description: "Orientação 24h para Américo Brasiliense, com privacidade e apoio familiar. Sede em Araraquara; acolhimento e transporte conforme avaliação e agenda.",
-  },
-  "matao-sp": {
-    title: "Clínica de Recuperação em Matão SP | Acolhimento 24h",
-    description: "Famílias de Matão: plantão de orientação 24h, acolhimento voluntário em Araraquara e agendamento de remoção. Encaminhamento médico quando indicado.",
-  },
-};
-
 export const priorityRegionalLinks = [
   { to: "/clinica-de-recuperacao-em-araraquara", label: "Clínica de Recuperação em Araraquara SP" },
   { to: "/clinica-de-recuperacao-em-sao-carlos-sp", label: "Clínica de Recuperação em São Carlos SP" },
