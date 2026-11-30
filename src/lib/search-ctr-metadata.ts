@@ -43,8 +43,8 @@ export function rescueCtrMetadata(cityName: string): SearchText {
       `Remoção e Resgate 24h em ${cityName} SP`,
     ]),
     description: firstWithin(descriptionMax, [
-      `Remoção e resgate 24h com equipe especializada em ${cityName} e região, voluntária ou involuntária conforme a lei. Orientação imediata, sigilo e apoio à família.`,
-      `Remoção e resgate 24h com equipe especializada em ${cityName} e região, conforme a lei. Orientação imediata, sigilo e apoio à família.`,
+      `Orientação, agendamento e remoção segura 24h em ${cityName} e região, com equipe especializada, voluntária ou involuntária conforme a lei. Sigilo à família.`,
+      `Orientação, agendamento e remoção segura 24h em ${cityName} e região, com equipe especializada, conforme a lei. Sigilo e apoio à família.`,
     ]),
   };
 }
