@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { RegionalCareLinks } from "@/components/blog/regional-care-links";
 import { ArrowLeft, ArrowRight, Camera, MessageCircle, Phone } from "lucide-react";
 
 import articleImage from "@/assets/blog-dependencia-quimica-sao-carlos.webp";
@@ -182,6 +183,7 @@ function ArticlePage() {
             <ArrowRight className="size-5 shrink-0 text-muted-foreground" aria-hidden="true" />
           </a>
 
+          <RegionalCareLinks position="middle" />
           <h2 className="pt-4 font-display text-2xl font-bold leading-tight text-foreground">
             Quando a família procura uma clínica de recuperação em São Carlos?
           </h2>
@@ -251,6 +253,7 @@ function ArticlePage() {
             </a>
           </div>
         </div>
+        <RegionalCareLinks position="end" />
       </article>
     </main>
   );

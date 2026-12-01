@@ -241,3 +241,5 @@
 - [ ] prompt-12: unidade feminina em São Carlos e masculina em Araraquara — aguarda resposta do usuário
 
 - [ ] Galeria de estrutura física em Rincão, Santa Lúcia, Boa Esperança do Sul e Jaú — essas páginas não existem; aguarda decisão do usuário.
+
+- [ ] prompt-36: Bauru excluído das novas páginas e links até resposta do usuário (retirada anterior).

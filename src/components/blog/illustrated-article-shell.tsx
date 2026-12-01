@@ -1,5 +1,7 @@
 import { Link } from "@tanstack/react-router";
+import { Fragment } from "react";
 import type { ArticleSection } from "./article-shell";
+import { RegionalCareLinks } from "./regional-care-links";
 
 export type IllustratedSection = ArticleSection & {
   image?: { src: string; alt: string };
@@ -9,9 +11,9 @@ export type IllustratedSection = ArticleSection & {
 export function IllustratedSections({ sections }: { sections: IllustratedSection[] }) {
   let imageIndex = 0;
   return <div className="mt-12 space-y-12 text-base leading-8 text-muted-foreground">
-    {sections.map((section) => {
+    {sections.map((section, index) => {
       const reversed = section.image ? imageIndex++ % 2 === 1 : false;
-      return <section key={section.title} className="border-t border-border pt-10">
+      return <Fragment key={section.title}>{index === Math.floor(sections.length / 2) && index > 0 ? <RegionalCareLinks position="middle" /> : null}<section className="border-t border-border pt-10">
         <h2 className="font-display text-2xl font-bold leading-tight text-foreground sm:text-3xl">{section.title}</h2>
         <div className={section.image ? "mt-6 grid items-start gap-7 lg:grid-cols-2 lg:gap-10" : "mt-5 max-w-3xl space-y-4"}>
           <div className={reversed ? "space-y-4 lg:order-2" : "space-y-4"}>
@@ -28,8 +30,9 @@ export function IllustratedSections({ sections }: { sections: IllustratedSection
             {section.caption && <figcaption className="mt-3 text-xs leading-5">{section.caption}</figcaption>}
           </figure>}
         </div>
-      </section>;
+      </section></Fragment>;
     })}
+    <RegionalCareLinks position="end" />
   </div>;
 }
 

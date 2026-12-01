@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { RegionalCareLinks } from "@/components/blog/regional-care-links";
 import { ArrowLeft, Camera, MessageCircle } from "lucide-react";
 import type { ReactNode } from "react";
 
@@ -322,6 +323,7 @@ function AraraquaraArticlePage() {
             caption="Antes de escolher uma instituição, a família deve buscar informações claras sobre o serviço oferecido."
           />
 
+          <RegionalCareLinks position="middle" />
           <h2 className="pt-4 font-display text-2xl font-bold leading-tight text-foreground">
             O que a família deve verificar antes de escolher uma instituição?
           </h2>
@@ -519,6 +521,7 @@ function AraraquaraArticlePage() {
             <MessageCircle className="size-5 shrink-0" aria-hidden="true" /> Quero receber orientações
           </a>
         </div>
+        <RegionalCareLinks position="end" />
       </article>
     </main>
   );

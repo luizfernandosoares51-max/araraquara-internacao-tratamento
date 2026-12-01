@@ -3,10 +3,10 @@ import { institutionalIdentity, institutionalLocalBusiness, legalSources } from 
 import { siteUrl } from "./site";
 
 export type SpecialtyKey = "alcohol" | "cocaine" | "involuntary" | "voluntary" | "transport";
-export type AraraquaraSpecialtyKey = SpecialtyKey | "women" | "gambling" | "insurance";
+export type AraraquaraSpecialtyKey = SpecialtyKey | "women" | "gambling" | "insurance" | "elderly" | "medication";
 type Specialty = {
   key: AraraquaraSpecialtyKey;
-  path: "/tratamento-alcoolismo-araraquara" | "/tratamento-cocaina-crack-araraquara" | "/internacao-involuntaria-araraquara" | "/internacao-voluntaria-araraquara" | "/resgate-remocao-araraquara" | "/clinica-recuperacao-feminina-araraquara" | "/tratamento-jogos-compulsivos-apostas-araraquara" | "/clinica-recuperacao-convenio-araraquara";
+  path: "/tratamento-alcoolismo-araraquara" | "/tratamento-cocaina-crack-araraquara" | "/internacao-involuntaria-araraquara" | "/internacao-voluntaria-araraquara" | "/resgate-remocao-araraquara" | "/clinica-recuperacao-feminina-araraquara" | "/tratamento-jogos-compulsivos-apostas-araraquara" | "/clinica-recuperacao-convenio-araraquara" | "/clinica-recuperacao-idosos-araraquara" | "/dependencia-medicamentos-tarja-preta-araraquara";
   label: string;
   summary: string;
   title: string;
@@ -304,6 +304,56 @@ export const araraquaraSpecialties: Record<AraraquaraSpecialtyKey, Specialty> = 
       { question: "O plano de saúde é obrigado a pagar a clínica?", answer: "Não automaticamente. A cobertura depende do contrato, da rede credenciada e da indicação médica; o reembolso de serviço particular segue as regras de cada plano. Somente a operadora pode confirmar." },
       { question: "A Central aceita convênio?", answer: "Não. O atendimento é particular. A Central orienta a família sobre documentos para consultar a operadora sobre eventual reembolso." },
       { question: "Quem emite o laudo médico?", answer: "Um médico responsável externo à Central, após avaliação. A Central não emite laudos médicos." },
+    ],
+  },
+  elderly: {
+    key: "elderly", path: "/clinica-recuperacao-idosos-araraquara", label: "Idosos: Álcool e Medicamentos",
+    summary: "Acolhimento atento à terceira idade, com cuidado de enfermagem e avaliação médica.",
+    title: "Clínica de Recuperação para Idosos em Araraquara SP | Plantão 24h",
+    description: "Acolhimento para idosos com dependência de álcool ou medicamentos em Araraquara, com psiquiatra e coordenação de enfermagem 24h. Orientação à família.",
+    heading: "Dependência de álcool e medicamentos na terceira idade",
+    intro: "Na idade avançada, o álcool e o uso excessivo de remédios podem se confundir com sinais do envelhecimento. Na sede de Araraquara, a pessoa idosa é acolhida com atenção à saúde, à autonomia e à participação da família.",
+    notice: "Confusão súbita, quedas com batida na cabeça ou alteração de consciência exigem urgência: SAMU 192. Desintoxicação médica e internação hospitalar acontecem em unidades habilitadas.",
+    condition: "Dependência de álcool e medicamentos em idosos",
+    sections: [
+      { title: "Sinais que merecem atenção na terceira idade", paragraphs: ["Quedas, esquecimentos, sonolência, isolamento e mudanças no apetite podem ter relação com o álcool ou com remédios para dormir e para dor. Também podem ter outras causas, por isso precisam de avaliação.", "Leve a lista de todos os medicamentos em uso, inclusive os comprados sem receita. Nunca suspenda ou reduza remédios por conta própria."] },
+      { title: "Cuidado de enfermagem e avaliação médica", paragraphs: ["A instituição declara coordenação de enfermagem 24 horas, com Isabelly Letícia Rosa (COREN-SP 788016), incluindo acompanhamento de sinais vitais e assistência humanizada. O médico psiquiatra Dr. Mayrton Mascaro Junior (CRM-SP 119.473) participa da avaliação e do acompanhamento.", "O acolhimento é voluntário e depende de avaliação de compatibilidade: mobilidade, doenças em tratamento e necessidade de cuidados contínuos são discutidas antes do ingresso. Não se anuncia unidade geriátrica hospitalar nem cuidado de longa permanência."] },
+      { title: "Respeito à autonomia e participação da família", paragraphs: ["A pessoa idosa participa das decisões sobre o próprio cuidado. A família ajuda com informações, documentos e visitas agendadas, sem decidir sozinha por ela.", "A rotina inclui apoio psicológico, convivência terapêutica e prevenção à recaída, adaptados ao ritmo de cada pessoa."] },
+    ],
+    steps: [
+      { title: "Reunir informações", text: "Liste remédios, doenças e mudanças recentes." },
+      { title: "Conversar com o plantão", text: "Explique a situação pelo telefone ou WhatsApp." },
+      { title: "Avaliar a compatibilidade", text: "A equipe verifica necessidades de saúde antes do ingresso." },
+    ],
+    faqs: [
+      { question: "A Central tem enfermagem 24 horas para idosos?", answer: "A instituição declara coordenação de enfermagem 24 horas pela enfermeira Isabelly Letícia Rosa (COREN-SP 788016). Necessidades hospitalares seguem para unidades habilitadas." },
+      { question: "A família pode suspender os remédios de um idoso que bebe?", answer: "Não. Mudanças em medicamentos devem ser feitas pelo médico responsável. Suspender por conta própria pode trazer riscos." },
+      { question: "Idosos com demência podem ser acolhidos?", answer: "Não há programa confirmado para demência. A avaliação verifica se o acolhimento é compatível com as necessidades de cada pessoa." },
+    ],
+  },
+  medication: {
+    key: "medication", path: "/dependencia-medicamentos-tarja-preta-araraquara", label: "Dependência de Tarja Preta",
+    summary: "Benzodiazepínicos, ansiolíticos e analgésicos: redução segura com médico.",
+    title: "Dependência de Remédio Tarja Preta em Araraquara SP | Plantão 24h",
+    description: "Tratamento seguro para dependência de benzodiazepínicos, ansiolíticos e analgésicos em Araraquara. Desintoxicação com acompanhamento médico. Plantão 24h.",
+    heading: "Tratamento seguro para dependência de medicamentos controlados",
+    intro: "Remédios para dormir, para ansiedade ou para dor podem causar dependência mesmo quando começaram com receita. Em Araraquara, a família recebe orientação 24h para organizar uma redução segura, sempre com acompanhamento médico.",
+    notice: "Parar de uma vez benzodiazepínicos ou analgésicos opioides pode causar convulsões e outros riscos. Não interrompa por conta própria. Em convulsão ou alteração de consciência, ligue SAMU 192.",
+    condition: "Dependência de medicamentos controlados",
+    sections: [
+      { title: "Quais remédios costumam causar dependência", paragraphs: ["Benzodiazepínicos (como clonazepam, diazepam e alprazolam), outros ansiolíticos, remédios para dormir e analgésicos opioides estão entre os mais comuns. Sinais incluem aumentar a dose sem orientação, buscar várias receitas e sentir mal-estar ao ficar sem o remédio.", "A dependência não é falta de caráter. Ela pode surgir com o uso prolongado, mesmo seguindo uma receita."] },
+      { title: "Desintoxicação assistida com médico", paragraphs: ["A redução deve ser gradual e planejada por médico. O psiquiatra declarado pela instituição, Dr. Mayrton Mascaro Junior (CRM-SP 119.473), participa da avaliação e do acompanhamento.", "Quando a retirada exige ambiente hospitalar, ela acontece em estabelecimento habilitado. A sede de Araraquara oferece acolhimento voluntário, apoio psicológico e prevenção à recaída antes, durante e depois dessa etapa, conforme indicação."] },
+      { title: "Cuidar do motivo que levou ao uso", paragraphs: ["Ansiedade, insônia e dor continuam precisando de cuidado. O plano inclui apoio psicológico e novas rotinas para lidar com esses problemas sem depender do remédio.", "A família pode ajudar guardando receitas e embalagens para a avaliação, sem controlar doses por conta própria."] },
+    ],
+    steps: [
+      { title: "Não parar de repente", text: "Mantenha o uso até falar com um médico." },
+      { title: "Levar receitas e embalagens", text: "Elas ajudam a entender doses e tempo de uso." },
+      { title: "Planejar a redução", text: "O médico define o ritmo e o local mais seguro." },
+    ],
+    faqs: [
+      { question: "Posso parar o clonazepam sozinho?", answer: "Não é recomendado. A retirada brusca de benzodiazepínicos pode causar convulsões e outros riscos. A redução deve ser feita com acompanhamento médico." },
+      { question: "A Central faz desintoxicação de remédios na sede?", answer: "A desintoxicação médica, quando precisa de ambiente hospitalar, acontece em estabelecimento habilitado. A sede oferece acolhimento voluntário e apoio psicossocial, com acompanhamento do psiquiatra da equipe." },
+      { question: "Quem usa remédio com receita pode ter dependência?", answer: "Sim. A dependência pode surgir com uso prolongado, mesmo com receita. Isso merece avaliação, sem culpa." },
     ],
   },
 };

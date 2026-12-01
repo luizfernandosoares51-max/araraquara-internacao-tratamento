@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Brain, HeartHandshake, Route as RouteIcon, ShieldCheck, WineOff, Flower2, Dices, FileText } from "lucide-react";
+import { ArrowRight, Brain, HeartHandshake, Route as RouteIcon, ShieldCheck, WineOff, Flower2, Dices, FileText, Pill, Users } from "lucide-react";
 import { specialtyList, type AraraquaraSpecialtyKey } from "@/lib/araraquara-specialties";
 
-const specialtyIcons = { alcohol: WineOff, cocaine: Brain, involuntary: ShieldCheck, voluntary: HeartHandshake, transport: RouteIcon, women: Flower2, gambling: Dices, insurance: FileText };
+const specialtyIcons = { alcohol: WineOff, cocaine: Brain, involuntary: ShieldCheck, voluntary: HeartHandshake, transport: RouteIcon, women: Flower2, gambling: Dices, insurance: FileText, elderly: Users, medication: Pill };
 
 export function SpecialtyIcon({ name }: { name: AraraquaraSpecialtyKey }) {
   const Icon = specialtyIcons[name];

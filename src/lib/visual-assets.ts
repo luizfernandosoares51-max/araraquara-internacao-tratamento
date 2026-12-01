@@ -211,6 +211,8 @@ export const visualAssets = {
     women: { src: adsWomenAraraquara, alt: "Mulheres em conversa acolhedora, representação conceitual de escuta e apoio" },
     gambling: { src: mataoGambling, alt: "Pessoa afastando o celular, representação conceitual da pausa nas apostas" },
     insurance: { src: araraquaraEvaluation, alt: "Documentos organizados sobre a mesa, representação conceitual da consulta ao plano de saúde" },
+    elderly: { src: mataoElderly, alt: "Pessoas idosas conversando com uma familiar, representação conceitual de cuidado na terceira idade" },
+    medication: { src: mataoMedication, alt: "Cartela de comprimidos sobre a mesa, representação conceitual de dependência de medicamentos" },
   },
   home: {
     hero: { src: homeRenewal, mobileSrc: homeRenewalMobile, alt: "Caminho arborizado com duas pessoas caminhando juntas ao amanhecer" },

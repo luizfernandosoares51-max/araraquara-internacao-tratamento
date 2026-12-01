@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, MessageCircle, Phone } from "lucide-react";
 
 import { cityDirectory } from "@/lib/city-pages";
+import { cityServiceLinks, regionalServiceCities, regionalServiceLabels } from "@/lib/regional-services";
 import { phoneDisplay, phoneHref, siteUrl, whatsappHref } from "@/lib/site";
 import { visualAssets } from "@/lib/visual-assets";
 import { InteractiveTriage } from "@/components/interactive-triage";
@@ -88,6 +89,24 @@ function CidadesPage() {
             </li>
           ))}
         </ul>
+
+        <h2 className="mt-10 font-display text-xl font-semibold">Serviços especializados por cidade</h2>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2" data-city-service-directory>
+          <div className="glass-panel rounded-2xl px-5 py-4">
+            <h3 className="font-semibold">Araraquara / SP</h3>
+            <ul className="mt-2 space-y-1 text-sm">{cityServiceLinks("araraquara").map(link => <li key={link.to}><Link to={link.to} className="inline-flex min-h-11 items-center text-secondary underline underline-offset-4">{link.label}</Link></li>)}</ul>
+          </div>
+          {regionalServiceCities.map(city => (
+            <div key={city.slug} className="glass-panel rounded-2xl px-5 py-4">
+              <h3 className="font-semibold">{city.name} / SP</h3>
+              <ul className="mt-2 space-y-1 text-sm">
+                <li><Link to={city.paths.involuntary} className="inline-flex min-h-11 items-center text-secondary underline underline-offset-4">{regionalServiceLabels.involuntary}</Link></li>
+                <li><Link to={city.paths.rescue} className="inline-flex min-h-11 items-center text-secondary underline underline-offset-4">{regionalServiceLabels.rescue}</Link></li>
+                <li><Link to={city.paths.women} className="inline-flex min-h-11 items-center text-secondary underline underline-offset-4">{regionalServiceLabels.women}</Link></li>
+              </ul>
+            </div>
+          ))}
+        </div>
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
           <a

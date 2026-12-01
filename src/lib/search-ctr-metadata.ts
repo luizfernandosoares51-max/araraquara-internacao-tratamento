@@ -8,7 +8,7 @@ export const descriptionMax = 155;
 
 export type SearchText = { title: string; description: string };
 
-function firstWithin(max: number, candidates: string[]): string {
+export function firstWithin(max: number, candidates: string[]): string {
   const fit = candidates.find((candidate) => candidate.length <= max);
   return fit ?? candidates[candidates.length - 1]!.slice(0, max).trimEnd();
 }

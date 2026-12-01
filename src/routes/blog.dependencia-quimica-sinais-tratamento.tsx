@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { RegionalCareLinks } from "@/components/blog/regional-care-links";
 import { ArrowLeft, MessageCircle } from "lucide-react";
 
 import articleImage from "@/assets/blog-dependencia-quimica-sinais.webp";
@@ -165,6 +166,7 @@ function ArticlePage() {
             qualquer modalidade de cuidado.
           </p>
 
+          <RegionalCareLinks position="middle" />
           <h2 className="pt-4 font-display text-2xl font-bold leading-tight text-foreground">
             Como funciona o tratamento?
           </h2>
@@ -253,6 +255,7 @@ function ArticlePage() {
             WhatsApp
           </a>
         </div>
+        <RegionalCareLinks position="end" />
       </article>
     </main>
   );

@@ -3,6 +3,8 @@ import type { ReactNode } from "react";
 import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 
 import { whatsappHref } from "@/lib/site";
+import { RegionalCareLinks } from "./regional-care-links";
+import { Fragment } from "react";
 
 export type ArticleSection = {
   title: string;
@@ -70,8 +72,10 @@ export function ArticleShell({
         </header>
 
         <div className="mt-9 space-y-8 text-[16px] leading-8 text-muted-foreground">
-          {sections.map((section) => (
-            <section key={section.title}>
+          {sections.map((section, index) => (
+            <Fragment key={section.title}>
+            {index === Math.floor(sections.length / 2) && index > 0 ? <RegionalCareLinks position="middle" /> : null}
+            <section>
               <h2 className="font-display text-2xl font-bold leading-tight text-foreground">
                 {section.title}
               </h2>
@@ -93,7 +97,9 @@ export function ArticleShell({
                 ))}
               </div>
             </section>
+            </Fragment>
           ))}
+          <RegionalCareLinks position="end" />
         </div>
 
         <section className="mt-12 border-t border-border pt-10" aria-labelledby="faq-heading">

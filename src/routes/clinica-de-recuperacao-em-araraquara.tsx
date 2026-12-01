@@ -5,6 +5,7 @@ import { cityContactLabel, cityWhatsappHref, regionalCityAccess } from "@/lib/re
 import { cityEditorialFaqs, cityEditorialMetadata } from "@/lib/city-editorial";
 import { CityEditorialSection } from "@/components/city-editorial-section";
 import { AraraquaraSpecialties } from "@/components/araraquara-specialties";
+import { CityServicesSection } from "@/components/city-services-section";
 import { lazy, Suspense } from "react";
 const AraraquaraInstitutionalVideo = lazy(() => import("@/components/araraquara-institutional-video").then((m) => ({ default: m.AraraquaraInstitutionalVideo })));
 import { InteractiveTriage } from "@/components/interactive-triage";
@@ -236,6 +237,7 @@ function AraraquaraPage() {
 
 
         <AraraquaraSpecialties />
+        <CityServicesSection slug="araraquara" />
 
         <Suspense fallback={<div id="videos" className="min-h-[400px]" />}><AraraquaraInstitutionalVideo /></Suspense>
 

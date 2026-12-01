@@ -38,17 +38,26 @@ import { Route as ClinicaRecuperacaoConvenioRioClaroRouteImport } from './routes
 import { Route as ClinicaRecuperacaoConvenioSaoCarlosRouteImport } from './routes/clinica-recuperacao-convenio-sao-carlos'
 import { Route as ClinicaRecuperacaoFemininaAmericoBrasilienseRouteImport } from './routes/clinica-recuperacao-feminina-americo-brasiliense'
 import { Route as ClinicaRecuperacaoFemininaAraraquaraRouteImport } from './routes/clinica-recuperacao-feminina-araraquara'
+import { Route as ClinicaRecuperacaoFemininaDescalvadoRouteImport } from './routes/clinica-recuperacao-feminina-descalvado'
 import { Route as ClinicaRecuperacaoFemininaFrancaRouteImport } from './routes/clinica-recuperacao-feminina-franca'
+import { Route as ClinicaRecuperacaoFemininaIbateRouteImport } from './routes/clinica-recuperacao-feminina-ibate'
+import { Route as ClinicaRecuperacaoFemininaIbitingaRouteImport } from './routes/clinica-recuperacao-feminina-ibitinga'
+import { Route as ClinicaRecuperacaoFemininaItapolisRouteImport } from './routes/clinica-recuperacao-feminina-itapolis'
+import { Route as ClinicaRecuperacaoFemininaJaboticabalRouteImport } from './routes/clinica-recuperacao-feminina-jaboticabal'
 import { Route as ClinicaRecuperacaoFemininaMataoRouteImport } from './routes/clinica-recuperacao-feminina-matao'
+import { Route as ClinicaRecuperacaoFemininaPortoFerreiraRouteImport } from './routes/clinica-recuperacao-feminina-porto-ferreira'
 import { Route as ClinicaRecuperacaoFemininaRibeiraoPretoRouteImport } from './routes/clinica-recuperacao-feminina-ribeirao-preto'
 import { Route as ClinicaRecuperacaoFemininaRioClaroRouteImport } from './routes/clinica-recuperacao-feminina-rio-claro'
 import { Route as ClinicaRecuperacaoFemininaSaoCarlosRouteImport } from './routes/clinica-recuperacao-feminina-sao-carlos'
+import { Route as ClinicaRecuperacaoFemininaTaquaritingaRouteImport } from './routes/clinica-recuperacao-feminina-taquaritinga'
 import { Route as ClinicaRecuperacaoIdososAmericoBrasilienseRouteImport } from './routes/clinica-recuperacao-idosos-americo-brasiliense'
+import { Route as ClinicaRecuperacaoIdososAraraquaraRouteImport } from './routes/clinica-recuperacao-idosos-araraquara'
 import { Route as ClinicaRecuperacaoIdososMataoRouteImport } from './routes/clinica-recuperacao-idosos-matao'
 import { Route as ClinicaRecuperacaoIdososRibeiraoPretoRouteImport } from './routes/clinica-recuperacao-idosos-ribeirao-preto'
 import { Route as ComunidadeTerapeuticaMasculinaRibeiraoPretoRouteImport } from './routes/comunidade-terapeutica-masculina-ribeirao-preto'
 import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as DependenciaMedicamentosTarjaPretaAmericoBrasilienseRouteImport } from './routes/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+import { Route as DependenciaMedicamentosTarjaPretaAraraquaraRouteImport } from './routes/dependencia-medicamentos-tarja-preta-araraquara'
 import { Route as DependenciaMedicamentosTarjaPretaFrancaRouteImport } from './routes/dependencia-medicamentos-tarja-preta-franca'
 import { Route as DependenciaMedicamentosTarjaPretaMataoRouteImport } from './routes/dependencia-medicamentos-tarja-preta-matao'
 import { Route as DependenciaMedicamentosTarjaPretaRibeiraoPretoRouteImport } from './routes/dependencia-medicamentos-tarja-preta-ribeirao-preto'
@@ -58,11 +67,18 @@ import { Route as DiagnosticoDuploSaudeMentalRibeiraoPretoRouteImport } from './
 import { Route as FamiliaRouteImport } from './routes/familia'
 import { Route as InternacaoInvoluntariaAmericoBrasilienseRouteImport } from './routes/internacao-involuntaria-americo-brasiliense'
 import { Route as InternacaoInvoluntariaAraraquaraRouteImport } from './routes/internacao-involuntaria-araraquara'
+import { Route as InternacaoInvoluntariaDescalvadoRouteImport } from './routes/internacao-involuntaria-descalvado'
 import { Route as InternacaoInvoluntariaFrancaRouteImport } from './routes/internacao-involuntaria-franca'
+import { Route as InternacaoInvoluntariaIbateRouteImport } from './routes/internacao-involuntaria-ibate'
+import { Route as InternacaoInvoluntariaIbitingaRouteImport } from './routes/internacao-involuntaria-ibitinga'
+import { Route as InternacaoInvoluntariaItapolisRouteImport } from './routes/internacao-involuntaria-itapolis'
+import { Route as InternacaoInvoluntariaJaboticabalRouteImport } from './routes/internacao-involuntaria-jaboticabal'
 import { Route as InternacaoInvoluntariaMataoRouteImport } from './routes/internacao-involuntaria-matao'
+import { Route as InternacaoInvoluntariaPortoFerreiraRouteImport } from './routes/internacao-involuntaria-porto-ferreira'
 import { Route as InternacaoInvoluntariaRibeiraoPretoRouteImport } from './routes/internacao-involuntaria-ribeirao-preto'
 import { Route as InternacaoInvoluntariaRioClaroRouteImport } from './routes/internacao-involuntaria-rio-claro'
 import { Route as InternacaoInvoluntariaSaoCarlosRouteImport } from './routes/internacao-involuntaria-sao-carlos'
+import { Route as InternacaoInvoluntariaTaquaritingaRouteImport } from './routes/internacao-involuntaria-taquaritinga'
 import { Route as InternacaoPsiquiatricaAraraquaraRouteImport } from './routes/internacao-psiquiatrica-araraquara'
 import { Route as InternacaoPsiquiatricaCriseSaudeMentalMataoRouteImport } from './routes/internacao-psiquiatrica-crise-saude-mental-matao'
 import { Route as InternacaoVoluntariaAmericoBrasilienseRouteImport } from './routes/internacao-voluntaria-americo-brasiliense'
@@ -99,11 +115,18 @@ import { Route as LpTaquaritingaRouteImport } from './routes/lp-taquaritinga'
 import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
 import { Route as ResgateRemocaoAmericoBrasilienseRouteImport } from './routes/resgate-remocao-americo-brasiliense'
 import { Route as ResgateRemocaoAraraquaraRouteImport } from './routes/resgate-remocao-araraquara'
+import { Route as ResgateRemocaoDescalvadoRouteImport } from './routes/resgate-remocao-descalvado'
 import { Route as ResgateRemocaoFrancaRouteImport } from './routes/resgate-remocao-franca'
+import { Route as ResgateRemocaoIbateRouteImport } from './routes/resgate-remocao-ibate'
+import { Route as ResgateRemocaoIbitingaRouteImport } from './routes/resgate-remocao-ibitinga'
+import { Route as ResgateRemocaoItapolisRouteImport } from './routes/resgate-remocao-itapolis'
+import { Route as ResgateRemocaoJaboticabalRouteImport } from './routes/resgate-remocao-jaboticabal'
 import { Route as ResgateRemocaoMataoRouteImport } from './routes/resgate-remocao-matao'
+import { Route as ResgateRemocaoPortoFerreiraRouteImport } from './routes/resgate-remocao-porto-ferreira'
 import { Route as ResgateRemocaoRibeiraoPretoRouteImport } from './routes/resgate-remocao-ribeirao-preto'
 import { Route as ResgateRemocaoRioClaroRouteImport } from './routes/resgate-remocao-rio-claro'
 import { Route as ResgateRemocaoSaoCarlosRouteImport } from './routes/resgate-remocao-sao-carlos'
+import { Route as ResgateRemocaoTaquaritingaRouteImport } from './routes/resgate-remocao-taquaritinga'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TermosDeAcolhimentoRouteImport } from './routes/termos-de-acolhimento'
 import { Route as TransparenciaRouteImport } from './routes/transparencia'
@@ -325,16 +348,52 @@ const ClinicaRecuperacaoFemininaAraraquaraRoute =
     path: '/clinica-recuperacao-feminina-araraquara',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaRecuperacaoFemininaDescalvadoRoute =
+  ClinicaRecuperacaoFemininaDescalvadoRouteImport.update({
+    id: '/clinica-recuperacao-feminina-descalvado',
+    path: '/clinica-recuperacao-feminina-descalvado',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoFemininaFrancaRoute =
   ClinicaRecuperacaoFemininaFrancaRouteImport.update({
     id: '/clinica-recuperacao-feminina-franca',
     path: '/clinica-recuperacao-feminina-franca',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaRecuperacaoFemininaIbateRoute =
+  ClinicaRecuperacaoFemininaIbateRouteImport.update({
+    id: '/clinica-recuperacao-feminina-ibate',
+    path: '/clinica-recuperacao-feminina-ibate',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoFemininaIbitingaRoute =
+  ClinicaRecuperacaoFemininaIbitingaRouteImport.update({
+    id: '/clinica-recuperacao-feminina-ibitinga',
+    path: '/clinica-recuperacao-feminina-ibitinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoFemininaItapolisRoute =
+  ClinicaRecuperacaoFemininaItapolisRouteImport.update({
+    id: '/clinica-recuperacao-feminina-itapolis',
+    path: '/clinica-recuperacao-feminina-itapolis',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoFemininaJaboticabalRoute =
+  ClinicaRecuperacaoFemininaJaboticabalRouteImport.update({
+    id: '/clinica-recuperacao-feminina-jaboticabal',
+    path: '/clinica-recuperacao-feminina-jaboticabal',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoFemininaMataoRoute =
   ClinicaRecuperacaoFemininaMataoRouteImport.update({
     id: '/clinica-recuperacao-feminina-matao',
     path: '/clinica-recuperacao-feminina-matao',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoFemininaPortoFerreiraRoute =
+  ClinicaRecuperacaoFemininaPortoFerreiraRouteImport.update({
+    id: '/clinica-recuperacao-feminina-porto-ferreira',
+    path: '/clinica-recuperacao-feminina-porto-ferreira',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaRecuperacaoFemininaRibeiraoPretoRoute =
@@ -355,10 +414,22 @@ const ClinicaRecuperacaoFemininaSaoCarlosRoute =
     path: '/clinica-recuperacao-feminina-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaRecuperacaoFemininaTaquaritingaRoute =
+  ClinicaRecuperacaoFemininaTaquaritingaRouteImport.update({
+    id: '/clinica-recuperacao-feminina-taquaritinga',
+    path: '/clinica-recuperacao-feminina-taquaritinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoIdososAmericoBrasilienseRoute =
   ClinicaRecuperacaoIdososAmericoBrasilienseRouteImport.update({
     id: '/clinica-recuperacao-idosos-americo-brasiliense',
     path: '/clinica-recuperacao-idosos-americo-brasiliense',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoIdososAraraquaraRoute =
+  ClinicaRecuperacaoIdososAraraquaraRouteImport.update({
+    id: '/clinica-recuperacao-idosos-araraquara',
+    path: '/clinica-recuperacao-idosos-araraquara',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaRecuperacaoIdososMataoRoute =
@@ -388,6 +459,12 @@ const DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute =
   DependenciaMedicamentosTarjaPretaAmericoBrasilienseRouteImport.update({
     id: '/dependencia-medicamentos-tarja-preta-americo-brasiliense',
     path: '/dependencia-medicamentos-tarja-preta-americo-brasiliense',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DependenciaMedicamentosTarjaPretaAraraquaraRoute =
+  DependenciaMedicamentosTarjaPretaAraraquaraRouteImport.update({
+    id: '/dependencia-medicamentos-tarja-preta-araraquara',
+    path: '/dependencia-medicamentos-tarja-preta-araraquara',
     getParentRoute: () => rootRouteImport,
   } as any)
 const DependenciaMedicamentosTarjaPretaFrancaRoute =
@@ -443,16 +520,52 @@ const InternacaoInvoluntariaAraraquaraRoute =
     path: '/internacao-involuntaria-araraquara',
     getParentRoute: () => rootRouteImport,
   } as any)
+const InternacaoInvoluntariaDescalvadoRoute =
+  InternacaoInvoluntariaDescalvadoRouteImport.update({
+    id: '/internacao-involuntaria-descalvado',
+    path: '/internacao-involuntaria-descalvado',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const InternacaoInvoluntariaFrancaRoute =
   InternacaoInvoluntariaFrancaRouteImport.update({
     id: '/internacao-involuntaria-franca',
     path: '/internacao-involuntaria-franca',
     getParentRoute: () => rootRouteImport,
   } as any)
+const InternacaoInvoluntariaIbateRoute =
+  InternacaoInvoluntariaIbateRouteImport.update({
+    id: '/internacao-involuntaria-ibate',
+    path: '/internacao-involuntaria-ibate',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoInvoluntariaIbitingaRoute =
+  InternacaoInvoluntariaIbitingaRouteImport.update({
+    id: '/internacao-involuntaria-ibitinga',
+    path: '/internacao-involuntaria-ibitinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoInvoluntariaItapolisRoute =
+  InternacaoInvoluntariaItapolisRouteImport.update({
+    id: '/internacao-involuntaria-itapolis',
+    path: '/internacao-involuntaria-itapolis',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoInvoluntariaJaboticabalRoute =
+  InternacaoInvoluntariaJaboticabalRouteImport.update({
+    id: '/internacao-involuntaria-jaboticabal',
+    path: '/internacao-involuntaria-jaboticabal',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const InternacaoInvoluntariaMataoRoute =
   InternacaoInvoluntariaMataoRouteImport.update({
     id: '/internacao-involuntaria-matao',
     path: '/internacao-involuntaria-matao',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoInvoluntariaPortoFerreiraRoute =
+  InternacaoInvoluntariaPortoFerreiraRouteImport.update({
+    id: '/internacao-involuntaria-porto-ferreira',
+    path: '/internacao-involuntaria-porto-ferreira',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InternacaoInvoluntariaRibeiraoPretoRoute =
@@ -471,6 +584,12 @@ const InternacaoInvoluntariaSaoCarlosRoute =
   InternacaoInvoluntariaSaoCarlosRouteImport.update({
     id: '/internacao-involuntaria-sao-carlos',
     path: '/internacao-involuntaria-sao-carlos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoInvoluntariaTaquaritingaRoute =
+  InternacaoInvoluntariaTaquaritingaRouteImport.update({
+    id: '/internacao-involuntaria-taquaritinga',
+    path: '/internacao-involuntaria-taquaritinga',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InternacaoPsiquiatricaAraraquaraRoute =
@@ -666,16 +785,49 @@ const ResgateRemocaoAraraquaraRoute =
     path: '/resgate-remocao-araraquara',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ResgateRemocaoDescalvadoRoute =
+  ResgateRemocaoDescalvadoRouteImport.update({
+    id: '/resgate-remocao-descalvado',
+    path: '/resgate-remocao-descalvado',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ResgateRemocaoFrancaRoute = ResgateRemocaoFrancaRouteImport.update({
   id: '/resgate-remocao-franca',
   path: '/resgate-remocao-franca',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResgateRemocaoIbateRoute = ResgateRemocaoIbateRouteImport.update({
+  id: '/resgate-remocao-ibate',
+  path: '/resgate-remocao-ibate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResgateRemocaoIbitingaRoute = ResgateRemocaoIbitingaRouteImport.update({
+  id: '/resgate-remocao-ibitinga',
+  path: '/resgate-remocao-ibitinga',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResgateRemocaoItapolisRoute = ResgateRemocaoItapolisRouteImport.update({
+  id: '/resgate-remocao-itapolis',
+  path: '/resgate-remocao-itapolis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResgateRemocaoJaboticabalRoute =
+  ResgateRemocaoJaboticabalRouteImport.update({
+    id: '/resgate-remocao-jaboticabal',
+    path: '/resgate-remocao-jaboticabal',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ResgateRemocaoMataoRoute = ResgateRemocaoMataoRouteImport.update({
   id: '/resgate-remocao-matao',
   path: '/resgate-remocao-matao',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResgateRemocaoPortoFerreiraRoute =
+  ResgateRemocaoPortoFerreiraRouteImport.update({
+    id: '/resgate-remocao-porto-ferreira',
+    path: '/resgate-remocao-porto-ferreira',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ResgateRemocaoRibeiraoPretoRoute =
   ResgateRemocaoRibeiraoPretoRouteImport.update({
     id: '/resgate-remocao-ribeirao-preto',
@@ -692,6 +844,12 @@ const ResgateRemocaoSaoCarlosRoute = ResgateRemocaoSaoCarlosRouteImport.update({
   path: '/resgate-remocao-sao-carlos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResgateRemocaoTaquaritingaRoute =
+  ResgateRemocaoTaquaritingaRouteImport.update({
+    id: '/resgate-remocao-taquaritinga',
+    path: '/resgate-remocao-taquaritinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -1028,17 +1186,26 @@ export interface FileRoutesByFullPath {
   '/clinica-recuperacao-convenio-sao-carlos': typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
   '/clinica-recuperacao-feminina-americo-brasiliense': typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
   '/clinica-recuperacao-feminina-araraquara': typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  '/clinica-recuperacao-feminina-descalvado': typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   '/clinica-recuperacao-feminina-franca': typeof ClinicaRecuperacaoFemininaFrancaRoute
+  '/clinica-recuperacao-feminina-ibate': typeof ClinicaRecuperacaoFemininaIbateRoute
+  '/clinica-recuperacao-feminina-ibitinga': typeof ClinicaRecuperacaoFemininaIbitingaRoute
+  '/clinica-recuperacao-feminina-itapolis': typeof ClinicaRecuperacaoFemininaItapolisRoute
+  '/clinica-recuperacao-feminina-jaboticabal': typeof ClinicaRecuperacaoFemininaJaboticabalRoute
   '/clinica-recuperacao-feminina-matao': typeof ClinicaRecuperacaoFemininaMataoRoute
+  '/clinica-recuperacao-feminina-porto-ferreira': typeof ClinicaRecuperacaoFemininaPortoFerreiraRoute
   '/clinica-recuperacao-feminina-ribeirao-preto': typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   '/clinica-recuperacao-feminina-rio-claro': typeof ClinicaRecuperacaoFemininaRioClaroRoute
   '/clinica-recuperacao-feminina-sao-carlos': typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  '/clinica-recuperacao-feminina-taquaritinga': typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
   '/clinica-recuperacao-idosos-americo-brasiliense': typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  '/clinica-recuperacao-idosos-araraquara': typeof ClinicaRecuperacaoIdososAraraquaraRoute
   '/clinica-recuperacao-idosos-matao': typeof ClinicaRecuperacaoIdososMataoRoute
   '/clinica-recuperacao-idosos-ribeirao-preto': typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
   '/comunidade-terapeutica-masculina-ribeirao-preto': typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   '/contato': typeof ContatoRoute
   '/dependencia-medicamentos-tarja-preta-americo-brasiliense': typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  '/dependencia-medicamentos-tarja-preta-araraquara': typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
   '/dependencia-medicamentos-tarja-preta-franca': typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   '/dependencia-medicamentos-tarja-preta-matao': typeof DependenciaMedicamentosTarjaPretaMataoRoute
   '/dependencia-medicamentos-tarja-preta-ribeirao-preto': typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
@@ -1048,11 +1215,18 @@ export interface FileRoutesByFullPath {
   '/familia': typeof FamiliaRoute
   '/internacao-involuntaria-americo-brasiliense': typeof InternacaoInvoluntariaAmericoBrasilienseRoute
   '/internacao-involuntaria-araraquara': typeof InternacaoInvoluntariaAraraquaraRoute
+  '/internacao-involuntaria-descalvado': typeof InternacaoInvoluntariaDescalvadoRoute
   '/internacao-involuntaria-franca': typeof InternacaoInvoluntariaFrancaRoute
+  '/internacao-involuntaria-ibate': typeof InternacaoInvoluntariaIbateRoute
+  '/internacao-involuntaria-ibitinga': typeof InternacaoInvoluntariaIbitingaRoute
+  '/internacao-involuntaria-itapolis': typeof InternacaoInvoluntariaItapolisRoute
+  '/internacao-involuntaria-jaboticabal': typeof InternacaoInvoluntariaJaboticabalRoute
   '/internacao-involuntaria-matao': typeof InternacaoInvoluntariaMataoRoute
+  '/internacao-involuntaria-porto-ferreira': typeof InternacaoInvoluntariaPortoFerreiraRoute
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
@@ -1089,11 +1263,18 @@ export interface FileRoutesByFullPath {
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/resgate-remocao-americo-brasiliense': typeof ResgateRemocaoAmericoBrasilienseRoute
   '/resgate-remocao-araraquara': typeof ResgateRemocaoAraraquaraRoute
+  '/resgate-remocao-descalvado': typeof ResgateRemocaoDescalvadoRoute
   '/resgate-remocao-franca': typeof ResgateRemocaoFrancaRoute
+  '/resgate-remocao-ibate': typeof ResgateRemocaoIbateRoute
+  '/resgate-remocao-ibitinga': typeof ResgateRemocaoIbitingaRoute
+  '/resgate-remocao-itapolis': typeof ResgateRemocaoItapolisRoute
+  '/resgate-remocao-jaboticabal': typeof ResgateRemocaoJaboticabalRoute
   '/resgate-remocao-matao': typeof ResgateRemocaoMataoRoute
+  '/resgate-remocao-porto-ferreira': typeof ResgateRemocaoPortoFerreiraRoute
   '/resgate-remocao-ribeirao-preto': typeof ResgateRemocaoRibeiraoPretoRoute
   '/resgate-remocao-rio-claro': typeof ResgateRemocaoRioClaroRoute
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
+  '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
   '/transparencia': typeof TransparenciaRoute
@@ -1176,17 +1357,26 @@ export interface FileRoutesByTo {
   '/clinica-recuperacao-convenio-sao-carlos': typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
   '/clinica-recuperacao-feminina-americo-brasiliense': typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
   '/clinica-recuperacao-feminina-araraquara': typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  '/clinica-recuperacao-feminina-descalvado': typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   '/clinica-recuperacao-feminina-franca': typeof ClinicaRecuperacaoFemininaFrancaRoute
+  '/clinica-recuperacao-feminina-ibate': typeof ClinicaRecuperacaoFemininaIbateRoute
+  '/clinica-recuperacao-feminina-ibitinga': typeof ClinicaRecuperacaoFemininaIbitingaRoute
+  '/clinica-recuperacao-feminina-itapolis': typeof ClinicaRecuperacaoFemininaItapolisRoute
+  '/clinica-recuperacao-feminina-jaboticabal': typeof ClinicaRecuperacaoFemininaJaboticabalRoute
   '/clinica-recuperacao-feminina-matao': typeof ClinicaRecuperacaoFemininaMataoRoute
+  '/clinica-recuperacao-feminina-porto-ferreira': typeof ClinicaRecuperacaoFemininaPortoFerreiraRoute
   '/clinica-recuperacao-feminina-ribeirao-preto': typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   '/clinica-recuperacao-feminina-rio-claro': typeof ClinicaRecuperacaoFemininaRioClaroRoute
   '/clinica-recuperacao-feminina-sao-carlos': typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  '/clinica-recuperacao-feminina-taquaritinga': typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
   '/clinica-recuperacao-idosos-americo-brasiliense': typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  '/clinica-recuperacao-idosos-araraquara': typeof ClinicaRecuperacaoIdososAraraquaraRoute
   '/clinica-recuperacao-idosos-matao': typeof ClinicaRecuperacaoIdososMataoRoute
   '/clinica-recuperacao-idosos-ribeirao-preto': typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
   '/comunidade-terapeutica-masculina-ribeirao-preto': typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   '/contato': typeof ContatoRoute
   '/dependencia-medicamentos-tarja-preta-americo-brasiliense': typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  '/dependencia-medicamentos-tarja-preta-araraquara': typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
   '/dependencia-medicamentos-tarja-preta-franca': typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   '/dependencia-medicamentos-tarja-preta-matao': typeof DependenciaMedicamentosTarjaPretaMataoRoute
   '/dependencia-medicamentos-tarja-preta-ribeirao-preto': typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
@@ -1196,11 +1386,18 @@ export interface FileRoutesByTo {
   '/familia': typeof FamiliaRoute
   '/internacao-involuntaria-americo-brasiliense': typeof InternacaoInvoluntariaAmericoBrasilienseRoute
   '/internacao-involuntaria-araraquara': typeof InternacaoInvoluntariaAraraquaraRoute
+  '/internacao-involuntaria-descalvado': typeof InternacaoInvoluntariaDescalvadoRoute
   '/internacao-involuntaria-franca': typeof InternacaoInvoluntariaFrancaRoute
+  '/internacao-involuntaria-ibate': typeof InternacaoInvoluntariaIbateRoute
+  '/internacao-involuntaria-ibitinga': typeof InternacaoInvoluntariaIbitingaRoute
+  '/internacao-involuntaria-itapolis': typeof InternacaoInvoluntariaItapolisRoute
+  '/internacao-involuntaria-jaboticabal': typeof InternacaoInvoluntariaJaboticabalRoute
   '/internacao-involuntaria-matao': typeof InternacaoInvoluntariaMataoRoute
+  '/internacao-involuntaria-porto-ferreira': typeof InternacaoInvoluntariaPortoFerreiraRoute
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
@@ -1237,11 +1434,18 @@ export interface FileRoutesByTo {
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/resgate-remocao-americo-brasiliense': typeof ResgateRemocaoAmericoBrasilienseRoute
   '/resgate-remocao-araraquara': typeof ResgateRemocaoAraraquaraRoute
+  '/resgate-remocao-descalvado': typeof ResgateRemocaoDescalvadoRoute
   '/resgate-remocao-franca': typeof ResgateRemocaoFrancaRoute
+  '/resgate-remocao-ibate': typeof ResgateRemocaoIbateRoute
+  '/resgate-remocao-ibitinga': typeof ResgateRemocaoIbitingaRoute
+  '/resgate-remocao-itapolis': typeof ResgateRemocaoItapolisRoute
+  '/resgate-remocao-jaboticabal': typeof ResgateRemocaoJaboticabalRoute
   '/resgate-remocao-matao': typeof ResgateRemocaoMataoRoute
+  '/resgate-remocao-porto-ferreira': typeof ResgateRemocaoPortoFerreiraRoute
   '/resgate-remocao-ribeirao-preto': typeof ResgateRemocaoRibeiraoPretoRoute
   '/resgate-remocao-rio-claro': typeof ResgateRemocaoRioClaroRoute
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
+  '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
   '/transparencia': typeof TransparenciaRoute
@@ -1326,17 +1530,26 @@ export interface FileRoutesById {
   '/clinica-recuperacao-convenio-sao-carlos': typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
   '/clinica-recuperacao-feminina-americo-brasiliense': typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
   '/clinica-recuperacao-feminina-araraquara': typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  '/clinica-recuperacao-feminina-descalvado': typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   '/clinica-recuperacao-feminina-franca': typeof ClinicaRecuperacaoFemininaFrancaRoute
+  '/clinica-recuperacao-feminina-ibate': typeof ClinicaRecuperacaoFemininaIbateRoute
+  '/clinica-recuperacao-feminina-ibitinga': typeof ClinicaRecuperacaoFemininaIbitingaRoute
+  '/clinica-recuperacao-feminina-itapolis': typeof ClinicaRecuperacaoFemininaItapolisRoute
+  '/clinica-recuperacao-feminina-jaboticabal': typeof ClinicaRecuperacaoFemininaJaboticabalRoute
   '/clinica-recuperacao-feminina-matao': typeof ClinicaRecuperacaoFemininaMataoRoute
+  '/clinica-recuperacao-feminina-porto-ferreira': typeof ClinicaRecuperacaoFemininaPortoFerreiraRoute
   '/clinica-recuperacao-feminina-ribeirao-preto': typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   '/clinica-recuperacao-feminina-rio-claro': typeof ClinicaRecuperacaoFemininaRioClaroRoute
   '/clinica-recuperacao-feminina-sao-carlos': typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  '/clinica-recuperacao-feminina-taquaritinga': typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
   '/clinica-recuperacao-idosos-americo-brasiliense': typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  '/clinica-recuperacao-idosos-araraquara': typeof ClinicaRecuperacaoIdososAraraquaraRoute
   '/clinica-recuperacao-idosos-matao': typeof ClinicaRecuperacaoIdososMataoRoute
   '/clinica-recuperacao-idosos-ribeirao-preto': typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
   '/comunidade-terapeutica-masculina-ribeirao-preto': typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   '/contato': typeof ContatoRoute
   '/dependencia-medicamentos-tarja-preta-americo-brasiliense': typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  '/dependencia-medicamentos-tarja-preta-araraquara': typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
   '/dependencia-medicamentos-tarja-preta-franca': typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   '/dependencia-medicamentos-tarja-preta-matao': typeof DependenciaMedicamentosTarjaPretaMataoRoute
   '/dependencia-medicamentos-tarja-preta-ribeirao-preto': typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
@@ -1346,11 +1559,18 @@ export interface FileRoutesById {
   '/familia': typeof FamiliaRoute
   '/internacao-involuntaria-americo-brasiliense': typeof InternacaoInvoluntariaAmericoBrasilienseRoute
   '/internacao-involuntaria-araraquara': typeof InternacaoInvoluntariaAraraquaraRoute
+  '/internacao-involuntaria-descalvado': typeof InternacaoInvoluntariaDescalvadoRoute
   '/internacao-involuntaria-franca': typeof InternacaoInvoluntariaFrancaRoute
+  '/internacao-involuntaria-ibate': typeof InternacaoInvoluntariaIbateRoute
+  '/internacao-involuntaria-ibitinga': typeof InternacaoInvoluntariaIbitingaRoute
+  '/internacao-involuntaria-itapolis': typeof InternacaoInvoluntariaItapolisRoute
+  '/internacao-involuntaria-jaboticabal': typeof InternacaoInvoluntariaJaboticabalRoute
   '/internacao-involuntaria-matao': typeof InternacaoInvoluntariaMataoRoute
+  '/internacao-involuntaria-porto-ferreira': typeof InternacaoInvoluntariaPortoFerreiraRoute
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
@@ -1387,11 +1607,18 @@ export interface FileRoutesById {
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/resgate-remocao-americo-brasiliense': typeof ResgateRemocaoAmericoBrasilienseRoute
   '/resgate-remocao-araraquara': typeof ResgateRemocaoAraraquaraRoute
+  '/resgate-remocao-descalvado': typeof ResgateRemocaoDescalvadoRoute
   '/resgate-remocao-franca': typeof ResgateRemocaoFrancaRoute
+  '/resgate-remocao-ibate': typeof ResgateRemocaoIbateRoute
+  '/resgate-remocao-ibitinga': typeof ResgateRemocaoIbitingaRoute
+  '/resgate-remocao-itapolis': typeof ResgateRemocaoItapolisRoute
+  '/resgate-remocao-jaboticabal': typeof ResgateRemocaoJaboticabalRoute
   '/resgate-remocao-matao': typeof ResgateRemocaoMataoRoute
+  '/resgate-remocao-porto-ferreira': typeof ResgateRemocaoPortoFerreiraRoute
   '/resgate-remocao-ribeirao-preto': typeof ResgateRemocaoRibeiraoPretoRoute
   '/resgate-remocao-rio-claro': typeof ResgateRemocaoRioClaroRoute
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
+  '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
   '/transparencia': typeof TransparenciaRoute
@@ -1477,17 +1704,26 @@ export interface FileRouteTypes {
     | '/clinica-recuperacao-convenio-sao-carlos'
     | '/clinica-recuperacao-feminina-americo-brasiliense'
     | '/clinica-recuperacao-feminina-araraquara'
+    | '/clinica-recuperacao-feminina-descalvado'
     | '/clinica-recuperacao-feminina-franca'
+    | '/clinica-recuperacao-feminina-ibate'
+    | '/clinica-recuperacao-feminina-ibitinga'
+    | '/clinica-recuperacao-feminina-itapolis'
+    | '/clinica-recuperacao-feminina-jaboticabal'
     | '/clinica-recuperacao-feminina-matao'
+    | '/clinica-recuperacao-feminina-porto-ferreira'
     | '/clinica-recuperacao-feminina-ribeirao-preto'
     | '/clinica-recuperacao-feminina-rio-claro'
     | '/clinica-recuperacao-feminina-sao-carlos'
+    | '/clinica-recuperacao-feminina-taquaritinga'
     | '/clinica-recuperacao-idosos-americo-brasiliense'
+    | '/clinica-recuperacao-idosos-araraquara'
     | '/clinica-recuperacao-idosos-matao'
     | '/clinica-recuperacao-idosos-ribeirao-preto'
     | '/comunidade-terapeutica-masculina-ribeirao-preto'
     | '/contato'
     | '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+    | '/dependencia-medicamentos-tarja-preta-araraquara'
     | '/dependencia-medicamentos-tarja-preta-franca'
     | '/dependencia-medicamentos-tarja-preta-matao'
     | '/dependencia-medicamentos-tarja-preta-ribeirao-preto'
@@ -1497,11 +1733,18 @@ export interface FileRouteTypes {
     | '/familia'
     | '/internacao-involuntaria-americo-brasiliense'
     | '/internacao-involuntaria-araraquara'
+    | '/internacao-involuntaria-descalvado'
     | '/internacao-involuntaria-franca'
+    | '/internacao-involuntaria-ibate'
+    | '/internacao-involuntaria-ibitinga'
+    | '/internacao-involuntaria-itapolis'
+    | '/internacao-involuntaria-jaboticabal'
     | '/internacao-involuntaria-matao'
+    | '/internacao-involuntaria-porto-ferreira'
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-involuntaria-taquaritinga'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
@@ -1538,11 +1781,18 @@ export interface FileRouteTypes {
     | '/politica-de-privacidade'
     | '/resgate-remocao-americo-brasiliense'
     | '/resgate-remocao-araraquara'
+    | '/resgate-remocao-descalvado'
     | '/resgate-remocao-franca'
+    | '/resgate-remocao-ibate'
+    | '/resgate-remocao-ibitinga'
+    | '/resgate-remocao-itapolis'
+    | '/resgate-remocao-jaboticabal'
     | '/resgate-remocao-matao'
+    | '/resgate-remocao-porto-ferreira'
     | '/resgate-remocao-ribeirao-preto'
     | '/resgate-remocao-rio-claro'
     | '/resgate-remocao-sao-carlos'
+    | '/resgate-remocao-taquaritinga'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
     | '/transparencia'
@@ -1625,17 +1875,26 @@ export interface FileRouteTypes {
     | '/clinica-recuperacao-convenio-sao-carlos'
     | '/clinica-recuperacao-feminina-americo-brasiliense'
     | '/clinica-recuperacao-feminina-araraquara'
+    | '/clinica-recuperacao-feminina-descalvado'
     | '/clinica-recuperacao-feminina-franca'
+    | '/clinica-recuperacao-feminina-ibate'
+    | '/clinica-recuperacao-feminina-ibitinga'
+    | '/clinica-recuperacao-feminina-itapolis'
+    | '/clinica-recuperacao-feminina-jaboticabal'
     | '/clinica-recuperacao-feminina-matao'
+    | '/clinica-recuperacao-feminina-porto-ferreira'
     | '/clinica-recuperacao-feminina-ribeirao-preto'
     | '/clinica-recuperacao-feminina-rio-claro'
     | '/clinica-recuperacao-feminina-sao-carlos'
+    | '/clinica-recuperacao-feminina-taquaritinga'
     | '/clinica-recuperacao-idosos-americo-brasiliense'
+    | '/clinica-recuperacao-idosos-araraquara'
     | '/clinica-recuperacao-idosos-matao'
     | '/clinica-recuperacao-idosos-ribeirao-preto'
     | '/comunidade-terapeutica-masculina-ribeirao-preto'
     | '/contato'
     | '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+    | '/dependencia-medicamentos-tarja-preta-araraquara'
     | '/dependencia-medicamentos-tarja-preta-franca'
     | '/dependencia-medicamentos-tarja-preta-matao'
     | '/dependencia-medicamentos-tarja-preta-ribeirao-preto'
@@ -1645,11 +1904,18 @@ export interface FileRouteTypes {
     | '/familia'
     | '/internacao-involuntaria-americo-brasiliense'
     | '/internacao-involuntaria-araraquara'
+    | '/internacao-involuntaria-descalvado'
     | '/internacao-involuntaria-franca'
+    | '/internacao-involuntaria-ibate'
+    | '/internacao-involuntaria-ibitinga'
+    | '/internacao-involuntaria-itapolis'
+    | '/internacao-involuntaria-jaboticabal'
     | '/internacao-involuntaria-matao'
+    | '/internacao-involuntaria-porto-ferreira'
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-involuntaria-taquaritinga'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
@@ -1686,11 +1952,18 @@ export interface FileRouteTypes {
     | '/politica-de-privacidade'
     | '/resgate-remocao-americo-brasiliense'
     | '/resgate-remocao-araraquara'
+    | '/resgate-remocao-descalvado'
     | '/resgate-remocao-franca'
+    | '/resgate-remocao-ibate'
+    | '/resgate-remocao-ibitinga'
+    | '/resgate-remocao-itapolis'
+    | '/resgate-remocao-jaboticabal'
     | '/resgate-remocao-matao'
+    | '/resgate-remocao-porto-ferreira'
     | '/resgate-remocao-ribeirao-preto'
     | '/resgate-remocao-rio-claro'
     | '/resgate-remocao-sao-carlos'
+    | '/resgate-remocao-taquaritinga'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
     | '/transparencia'
@@ -1774,17 +2047,26 @@ export interface FileRouteTypes {
     | '/clinica-recuperacao-convenio-sao-carlos'
     | '/clinica-recuperacao-feminina-americo-brasiliense'
     | '/clinica-recuperacao-feminina-araraquara'
+    | '/clinica-recuperacao-feminina-descalvado'
     | '/clinica-recuperacao-feminina-franca'
+    | '/clinica-recuperacao-feminina-ibate'
+    | '/clinica-recuperacao-feminina-ibitinga'
+    | '/clinica-recuperacao-feminina-itapolis'
+    | '/clinica-recuperacao-feminina-jaboticabal'
     | '/clinica-recuperacao-feminina-matao'
+    | '/clinica-recuperacao-feminina-porto-ferreira'
     | '/clinica-recuperacao-feminina-ribeirao-preto'
     | '/clinica-recuperacao-feminina-rio-claro'
     | '/clinica-recuperacao-feminina-sao-carlos'
+    | '/clinica-recuperacao-feminina-taquaritinga'
     | '/clinica-recuperacao-idosos-americo-brasiliense'
+    | '/clinica-recuperacao-idosos-araraquara'
     | '/clinica-recuperacao-idosos-matao'
     | '/clinica-recuperacao-idosos-ribeirao-preto'
     | '/comunidade-terapeutica-masculina-ribeirao-preto'
     | '/contato'
     | '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+    | '/dependencia-medicamentos-tarja-preta-araraquara'
     | '/dependencia-medicamentos-tarja-preta-franca'
     | '/dependencia-medicamentos-tarja-preta-matao'
     | '/dependencia-medicamentos-tarja-preta-ribeirao-preto'
@@ -1794,11 +2076,18 @@ export interface FileRouteTypes {
     | '/familia'
     | '/internacao-involuntaria-americo-brasiliense'
     | '/internacao-involuntaria-araraquara'
+    | '/internacao-involuntaria-descalvado'
     | '/internacao-involuntaria-franca'
+    | '/internacao-involuntaria-ibate'
+    | '/internacao-involuntaria-ibitinga'
+    | '/internacao-involuntaria-itapolis'
+    | '/internacao-involuntaria-jaboticabal'
     | '/internacao-involuntaria-matao'
+    | '/internacao-involuntaria-porto-ferreira'
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-involuntaria-taquaritinga'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
@@ -1835,11 +2124,18 @@ export interface FileRouteTypes {
     | '/politica-de-privacidade'
     | '/resgate-remocao-americo-brasiliense'
     | '/resgate-remocao-araraquara'
+    | '/resgate-remocao-descalvado'
     | '/resgate-remocao-franca'
+    | '/resgate-remocao-ibate'
+    | '/resgate-remocao-ibitinga'
+    | '/resgate-remocao-itapolis'
+    | '/resgate-remocao-jaboticabal'
     | '/resgate-remocao-matao'
+    | '/resgate-remocao-porto-ferreira'
     | '/resgate-remocao-ribeirao-preto'
     | '/resgate-remocao-rio-claro'
     | '/resgate-remocao-sao-carlos'
+    | '/resgate-remocao-taquaritinga'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
     | '/transparencia'
@@ -1924,17 +2220,26 @@ export interface RootRouteChildren {
   ClinicaRecuperacaoConvenioSaoCarlosRoute: typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
   ClinicaRecuperacaoFemininaAmericoBrasilienseRoute: typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
   ClinicaRecuperacaoFemininaAraraquaraRoute: typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  ClinicaRecuperacaoFemininaDescalvadoRoute: typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   ClinicaRecuperacaoFemininaFrancaRoute: typeof ClinicaRecuperacaoFemininaFrancaRoute
+  ClinicaRecuperacaoFemininaIbateRoute: typeof ClinicaRecuperacaoFemininaIbateRoute
+  ClinicaRecuperacaoFemininaIbitingaRoute: typeof ClinicaRecuperacaoFemininaIbitingaRoute
+  ClinicaRecuperacaoFemininaItapolisRoute: typeof ClinicaRecuperacaoFemininaItapolisRoute
+  ClinicaRecuperacaoFemininaJaboticabalRoute: typeof ClinicaRecuperacaoFemininaJaboticabalRoute
   ClinicaRecuperacaoFemininaMataoRoute: typeof ClinicaRecuperacaoFemininaMataoRoute
+  ClinicaRecuperacaoFemininaPortoFerreiraRoute: typeof ClinicaRecuperacaoFemininaPortoFerreiraRoute
   ClinicaRecuperacaoFemininaRibeiraoPretoRoute: typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   ClinicaRecuperacaoFemininaRioClaroRoute: typeof ClinicaRecuperacaoFemininaRioClaroRoute
   ClinicaRecuperacaoFemininaSaoCarlosRoute: typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  ClinicaRecuperacaoFemininaTaquaritingaRoute: typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
   ClinicaRecuperacaoIdososAmericoBrasilienseRoute: typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  ClinicaRecuperacaoIdososAraraquaraRoute: typeof ClinicaRecuperacaoIdososAraraquaraRoute
   ClinicaRecuperacaoIdososMataoRoute: typeof ClinicaRecuperacaoIdososMataoRoute
   ClinicaRecuperacaoIdososRibeiraoPretoRoute: typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
   ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute: typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   ContatoRoute: typeof ContatoRoute
   DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute: typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  DependenciaMedicamentosTarjaPretaAraraquaraRoute: typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
   DependenciaMedicamentosTarjaPretaFrancaRoute: typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   DependenciaMedicamentosTarjaPretaMataoRoute: typeof DependenciaMedicamentosTarjaPretaMataoRoute
   DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute: typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
@@ -1944,11 +2249,18 @@ export interface RootRouteChildren {
   FamiliaRoute: typeof FamiliaRoute
   InternacaoInvoluntariaAmericoBrasilienseRoute: typeof InternacaoInvoluntariaAmericoBrasilienseRoute
   InternacaoInvoluntariaAraraquaraRoute: typeof InternacaoInvoluntariaAraraquaraRoute
+  InternacaoInvoluntariaDescalvadoRoute: typeof InternacaoInvoluntariaDescalvadoRoute
   InternacaoInvoluntariaFrancaRoute: typeof InternacaoInvoluntariaFrancaRoute
+  InternacaoInvoluntariaIbateRoute: typeof InternacaoInvoluntariaIbateRoute
+  InternacaoInvoluntariaIbitingaRoute: typeof InternacaoInvoluntariaIbitingaRoute
+  InternacaoInvoluntariaItapolisRoute: typeof InternacaoInvoluntariaItapolisRoute
+  InternacaoInvoluntariaJaboticabalRoute: typeof InternacaoInvoluntariaJaboticabalRoute
   InternacaoInvoluntariaMataoRoute: typeof InternacaoInvoluntariaMataoRoute
+  InternacaoInvoluntariaPortoFerreiraRoute: typeof InternacaoInvoluntariaPortoFerreiraRoute
   InternacaoInvoluntariaRibeiraoPretoRoute: typeof InternacaoInvoluntariaRibeiraoPretoRoute
   InternacaoInvoluntariaRioClaroRoute: typeof InternacaoInvoluntariaRioClaroRoute
   InternacaoInvoluntariaSaoCarlosRoute: typeof InternacaoInvoluntariaSaoCarlosRoute
+  InternacaoInvoluntariaTaquaritingaRoute: typeof InternacaoInvoluntariaTaquaritingaRoute
   InternacaoPsiquiatricaAraraquaraRoute: typeof InternacaoPsiquiatricaAraraquaraRoute
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute: typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   InternacaoVoluntariaAmericoBrasilienseRoute: typeof InternacaoVoluntariaAmericoBrasilienseRoute
@@ -1985,11 +2297,18 @@ export interface RootRouteChildren {
   PoliticaDePrivacidadeRoute: typeof PoliticaDePrivacidadeRoute
   ResgateRemocaoAmericoBrasilienseRoute: typeof ResgateRemocaoAmericoBrasilienseRoute
   ResgateRemocaoAraraquaraRoute: typeof ResgateRemocaoAraraquaraRoute
+  ResgateRemocaoDescalvadoRoute: typeof ResgateRemocaoDescalvadoRoute
   ResgateRemocaoFrancaRoute: typeof ResgateRemocaoFrancaRoute
+  ResgateRemocaoIbateRoute: typeof ResgateRemocaoIbateRoute
+  ResgateRemocaoIbitingaRoute: typeof ResgateRemocaoIbitingaRoute
+  ResgateRemocaoItapolisRoute: typeof ResgateRemocaoItapolisRoute
+  ResgateRemocaoJaboticabalRoute: typeof ResgateRemocaoJaboticabalRoute
   ResgateRemocaoMataoRoute: typeof ResgateRemocaoMataoRoute
+  ResgateRemocaoPortoFerreiraRoute: typeof ResgateRemocaoPortoFerreiraRoute
   ResgateRemocaoRibeiraoPretoRoute: typeof ResgateRemocaoRibeiraoPretoRoute
   ResgateRemocaoRioClaroRoute: typeof ResgateRemocaoRioClaroRoute
   ResgateRemocaoSaoCarlosRoute: typeof ResgateRemocaoSaoCarlosRoute
+  ResgateRemocaoTaquaritingaRoute: typeof ResgateRemocaoTaquaritingaRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TermosDeAcolhimentoRoute: typeof TermosDeAcolhimentoRoute
   TransparenciaRoute: typeof TransparenciaRoute
@@ -2234,6 +2553,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaAraraquaraRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-recuperacao-feminina-descalvado': {
+      id: '/clinica-recuperacao-feminina-descalvado'
+      path: '/clinica-recuperacao-feminina-descalvado'
+      fullPath: '/clinica-recuperacao-feminina-descalvado'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaDescalvadoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-feminina-franca': {
       id: '/clinica-recuperacao-feminina-franca'
       path: '/clinica-recuperacao-feminina-franca'
@@ -2241,11 +2567,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaFrancaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-recuperacao-feminina-ibate': {
+      id: '/clinica-recuperacao-feminina-ibate'
+      path: '/clinica-recuperacao-feminina-ibate'
+      fullPath: '/clinica-recuperacao-feminina-ibate'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaIbateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-feminina-ibitinga': {
+      id: '/clinica-recuperacao-feminina-ibitinga'
+      path: '/clinica-recuperacao-feminina-ibitinga'
+      fullPath: '/clinica-recuperacao-feminina-ibitinga'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaIbitingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-feminina-itapolis': {
+      id: '/clinica-recuperacao-feminina-itapolis'
+      path: '/clinica-recuperacao-feminina-itapolis'
+      fullPath: '/clinica-recuperacao-feminina-itapolis'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaItapolisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-feminina-jaboticabal': {
+      id: '/clinica-recuperacao-feminina-jaboticabal'
+      path: '/clinica-recuperacao-feminina-jaboticabal'
+      fullPath: '/clinica-recuperacao-feminina-jaboticabal'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaJaboticabalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-feminina-matao': {
       id: '/clinica-recuperacao-feminina-matao'
       path: '/clinica-recuperacao-feminina-matao'
       fullPath: '/clinica-recuperacao-feminina-matao'
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaMataoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-feminina-porto-ferreira': {
+      id: '/clinica-recuperacao-feminina-porto-ferreira'
+      path: '/clinica-recuperacao-feminina-porto-ferreira'
+      fullPath: '/clinica-recuperacao-feminina-porto-ferreira'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaPortoFerreiraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-recuperacao-feminina-ribeirao-preto': {
@@ -2269,11 +2630,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-recuperacao-feminina-taquaritinga': {
+      id: '/clinica-recuperacao-feminina-taquaritinga'
+      path: '/clinica-recuperacao-feminina-taquaritinga'
+      fullPath: '/clinica-recuperacao-feminina-taquaritinga'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaTaquaritingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-idosos-americo-brasiliense': {
       id: '/clinica-recuperacao-idosos-americo-brasiliense'
       path: '/clinica-recuperacao-idosos-americo-brasiliense'
       fullPath: '/clinica-recuperacao-idosos-americo-brasiliense'
       preLoaderRoute: typeof ClinicaRecuperacaoIdososAmericoBrasilienseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-idosos-araraquara': {
+      id: '/clinica-recuperacao-idosos-araraquara'
+      path: '/clinica-recuperacao-idosos-araraquara'
+      fullPath: '/clinica-recuperacao-idosos-araraquara'
+      preLoaderRoute: typeof ClinicaRecuperacaoIdososAraraquaraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-recuperacao-idosos-matao': {
@@ -2309,6 +2684,13 @@ declare module '@tanstack/react-router' {
       path: '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
       fullPath: '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
       preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dependencia-medicamentos-tarja-preta-araraquara': {
+      id: '/dependencia-medicamentos-tarja-preta-araraquara'
+      path: '/dependencia-medicamentos-tarja-preta-araraquara'
+      fullPath: '/dependencia-medicamentos-tarja-preta-araraquara'
+      preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaAraraquaraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/dependencia-medicamentos-tarja-preta-franca': {
@@ -2374,6 +2756,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternacaoInvoluntariaAraraquaraRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/internacao-involuntaria-descalvado': {
+      id: '/internacao-involuntaria-descalvado'
+      path: '/internacao-involuntaria-descalvado'
+      fullPath: '/internacao-involuntaria-descalvado'
+      preLoaderRoute: typeof InternacaoInvoluntariaDescalvadoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/internacao-involuntaria-franca': {
       id: '/internacao-involuntaria-franca'
       path: '/internacao-involuntaria-franca'
@@ -2381,11 +2770,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternacaoInvoluntariaFrancaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/internacao-involuntaria-ibate': {
+      id: '/internacao-involuntaria-ibate'
+      path: '/internacao-involuntaria-ibate'
+      fullPath: '/internacao-involuntaria-ibate'
+      preLoaderRoute: typeof InternacaoInvoluntariaIbateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-involuntaria-ibitinga': {
+      id: '/internacao-involuntaria-ibitinga'
+      path: '/internacao-involuntaria-ibitinga'
+      fullPath: '/internacao-involuntaria-ibitinga'
+      preLoaderRoute: typeof InternacaoInvoluntariaIbitingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-involuntaria-itapolis': {
+      id: '/internacao-involuntaria-itapolis'
+      path: '/internacao-involuntaria-itapolis'
+      fullPath: '/internacao-involuntaria-itapolis'
+      preLoaderRoute: typeof InternacaoInvoluntariaItapolisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-involuntaria-jaboticabal': {
+      id: '/internacao-involuntaria-jaboticabal'
+      path: '/internacao-involuntaria-jaboticabal'
+      fullPath: '/internacao-involuntaria-jaboticabal'
+      preLoaderRoute: typeof InternacaoInvoluntariaJaboticabalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/internacao-involuntaria-matao': {
       id: '/internacao-involuntaria-matao'
       path: '/internacao-involuntaria-matao'
       fullPath: '/internacao-involuntaria-matao'
       preLoaderRoute: typeof InternacaoInvoluntariaMataoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-involuntaria-porto-ferreira': {
+      id: '/internacao-involuntaria-porto-ferreira'
+      path: '/internacao-involuntaria-porto-ferreira'
+      fullPath: '/internacao-involuntaria-porto-ferreira'
+      preLoaderRoute: typeof InternacaoInvoluntariaPortoFerreiraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/internacao-involuntaria-ribeirao-preto': {
@@ -2407,6 +2831,13 @@ declare module '@tanstack/react-router' {
       path: '/internacao-involuntaria-sao-carlos'
       fullPath: '/internacao-involuntaria-sao-carlos'
       preLoaderRoute: typeof InternacaoInvoluntariaSaoCarlosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-involuntaria-taquaritinga': {
+      id: '/internacao-involuntaria-taquaritinga'
+      path: '/internacao-involuntaria-taquaritinga'
+      fullPath: '/internacao-involuntaria-taquaritinga'
+      preLoaderRoute: typeof InternacaoInvoluntariaTaquaritingaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/internacao-psiquiatrica-araraquara': {
@@ -2661,6 +3092,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResgateRemocaoAraraquaraRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/resgate-remocao-descalvado': {
+      id: '/resgate-remocao-descalvado'
+      path: '/resgate-remocao-descalvado'
+      fullPath: '/resgate-remocao-descalvado'
+      preLoaderRoute: typeof ResgateRemocaoDescalvadoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resgate-remocao-franca': {
       id: '/resgate-remocao-franca'
       path: '/resgate-remocao-franca'
@@ -2668,11 +3106,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResgateRemocaoFrancaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/resgate-remocao-ibate': {
+      id: '/resgate-remocao-ibate'
+      path: '/resgate-remocao-ibate'
+      fullPath: '/resgate-remocao-ibate'
+      preLoaderRoute: typeof ResgateRemocaoIbateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-ibitinga': {
+      id: '/resgate-remocao-ibitinga'
+      path: '/resgate-remocao-ibitinga'
+      fullPath: '/resgate-remocao-ibitinga'
+      preLoaderRoute: typeof ResgateRemocaoIbitingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-itapolis': {
+      id: '/resgate-remocao-itapolis'
+      path: '/resgate-remocao-itapolis'
+      fullPath: '/resgate-remocao-itapolis'
+      preLoaderRoute: typeof ResgateRemocaoItapolisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-jaboticabal': {
+      id: '/resgate-remocao-jaboticabal'
+      path: '/resgate-remocao-jaboticabal'
+      fullPath: '/resgate-remocao-jaboticabal'
+      preLoaderRoute: typeof ResgateRemocaoJaboticabalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resgate-remocao-matao': {
       id: '/resgate-remocao-matao'
       path: '/resgate-remocao-matao'
       fullPath: '/resgate-remocao-matao'
       preLoaderRoute: typeof ResgateRemocaoMataoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-porto-ferreira': {
+      id: '/resgate-remocao-porto-ferreira'
+      path: '/resgate-remocao-porto-ferreira'
+      fullPath: '/resgate-remocao-porto-ferreira'
+      preLoaderRoute: typeof ResgateRemocaoPortoFerreiraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/resgate-remocao-ribeirao-preto': {
@@ -2694,6 +3167,13 @@ declare module '@tanstack/react-router' {
       path: '/resgate-remocao-sao-carlos'
       fullPath: '/resgate-remocao-sao-carlos'
       preLoaderRoute: typeof ResgateRemocaoSaoCarlosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-taquaritinga': {
+      id: '/resgate-remocao-taquaritinga'
+      path: '/resgate-remocao-taquaritinga'
+      fullPath: '/resgate-remocao-taquaritinga'
+      preLoaderRoute: typeof ResgateRemocaoTaquaritingaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -3158,16 +3638,31 @@ const rootRouteChildren: RootRouteChildren = {
     ClinicaRecuperacaoFemininaAmericoBrasilienseRoute,
   ClinicaRecuperacaoFemininaAraraquaraRoute:
     ClinicaRecuperacaoFemininaAraraquaraRoute,
+  ClinicaRecuperacaoFemininaDescalvadoRoute:
+    ClinicaRecuperacaoFemininaDescalvadoRoute,
   ClinicaRecuperacaoFemininaFrancaRoute: ClinicaRecuperacaoFemininaFrancaRoute,
+  ClinicaRecuperacaoFemininaIbateRoute: ClinicaRecuperacaoFemininaIbateRoute,
+  ClinicaRecuperacaoFemininaIbitingaRoute:
+    ClinicaRecuperacaoFemininaIbitingaRoute,
+  ClinicaRecuperacaoFemininaItapolisRoute:
+    ClinicaRecuperacaoFemininaItapolisRoute,
+  ClinicaRecuperacaoFemininaJaboticabalRoute:
+    ClinicaRecuperacaoFemininaJaboticabalRoute,
   ClinicaRecuperacaoFemininaMataoRoute: ClinicaRecuperacaoFemininaMataoRoute,
+  ClinicaRecuperacaoFemininaPortoFerreiraRoute:
+    ClinicaRecuperacaoFemininaPortoFerreiraRoute,
   ClinicaRecuperacaoFemininaRibeiraoPretoRoute:
     ClinicaRecuperacaoFemininaRibeiraoPretoRoute,
   ClinicaRecuperacaoFemininaRioClaroRoute:
     ClinicaRecuperacaoFemininaRioClaroRoute,
   ClinicaRecuperacaoFemininaSaoCarlosRoute:
     ClinicaRecuperacaoFemininaSaoCarlosRoute,
+  ClinicaRecuperacaoFemininaTaquaritingaRoute:
+    ClinicaRecuperacaoFemininaTaquaritingaRoute,
   ClinicaRecuperacaoIdososAmericoBrasilienseRoute:
     ClinicaRecuperacaoIdososAmericoBrasilienseRoute,
+  ClinicaRecuperacaoIdososAraraquaraRoute:
+    ClinicaRecuperacaoIdososAraraquaraRoute,
   ClinicaRecuperacaoIdososMataoRoute: ClinicaRecuperacaoIdososMataoRoute,
   ClinicaRecuperacaoIdososRibeiraoPretoRoute:
     ClinicaRecuperacaoIdososRibeiraoPretoRoute,
@@ -3176,6 +3671,8 @@ const rootRouteChildren: RootRouteChildren = {
   ContatoRoute: ContatoRoute,
   DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute:
     DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute,
+  DependenciaMedicamentosTarjaPretaAraraquaraRoute:
+    DependenciaMedicamentosTarjaPretaAraraquaraRoute,
   DependenciaMedicamentosTarjaPretaFrancaRoute:
     DependenciaMedicamentosTarjaPretaFrancaRoute,
   DependenciaMedicamentosTarjaPretaMataoRoute:
@@ -3192,12 +3689,22 @@ const rootRouteChildren: RootRouteChildren = {
   InternacaoInvoluntariaAmericoBrasilienseRoute:
     InternacaoInvoluntariaAmericoBrasilienseRoute,
   InternacaoInvoluntariaAraraquaraRoute: InternacaoInvoluntariaAraraquaraRoute,
+  InternacaoInvoluntariaDescalvadoRoute: InternacaoInvoluntariaDescalvadoRoute,
   InternacaoInvoluntariaFrancaRoute: InternacaoInvoluntariaFrancaRoute,
+  InternacaoInvoluntariaIbateRoute: InternacaoInvoluntariaIbateRoute,
+  InternacaoInvoluntariaIbitingaRoute: InternacaoInvoluntariaIbitingaRoute,
+  InternacaoInvoluntariaItapolisRoute: InternacaoInvoluntariaItapolisRoute,
+  InternacaoInvoluntariaJaboticabalRoute:
+    InternacaoInvoluntariaJaboticabalRoute,
   InternacaoInvoluntariaMataoRoute: InternacaoInvoluntariaMataoRoute,
+  InternacaoInvoluntariaPortoFerreiraRoute:
+    InternacaoInvoluntariaPortoFerreiraRoute,
   InternacaoInvoluntariaRibeiraoPretoRoute:
     InternacaoInvoluntariaRibeiraoPretoRoute,
   InternacaoInvoluntariaRioClaroRoute: InternacaoInvoluntariaRioClaroRoute,
   InternacaoInvoluntariaSaoCarlosRoute: InternacaoInvoluntariaSaoCarlosRoute,
+  InternacaoInvoluntariaTaquaritingaRoute:
+    InternacaoInvoluntariaTaquaritingaRoute,
   InternacaoPsiquiatricaAraraquaraRoute: InternacaoPsiquiatricaAraraquaraRoute,
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute:
     InternacaoPsiquiatricaCriseSaudeMentalMataoRoute,
@@ -3238,11 +3745,18 @@ const rootRouteChildren: RootRouteChildren = {
   PoliticaDePrivacidadeRoute: PoliticaDePrivacidadeRoute,
   ResgateRemocaoAmericoBrasilienseRoute: ResgateRemocaoAmericoBrasilienseRoute,
   ResgateRemocaoAraraquaraRoute: ResgateRemocaoAraraquaraRoute,
+  ResgateRemocaoDescalvadoRoute: ResgateRemocaoDescalvadoRoute,
   ResgateRemocaoFrancaRoute: ResgateRemocaoFrancaRoute,
+  ResgateRemocaoIbateRoute: ResgateRemocaoIbateRoute,
+  ResgateRemocaoIbitingaRoute: ResgateRemocaoIbitingaRoute,
+  ResgateRemocaoItapolisRoute: ResgateRemocaoItapolisRoute,
+  ResgateRemocaoJaboticabalRoute: ResgateRemocaoJaboticabalRoute,
   ResgateRemocaoMataoRoute: ResgateRemocaoMataoRoute,
+  ResgateRemocaoPortoFerreiraRoute: ResgateRemocaoPortoFerreiraRoute,
   ResgateRemocaoRibeiraoPretoRoute: ResgateRemocaoRibeiraoPretoRoute,
   ResgateRemocaoRioClaroRoute: ResgateRemocaoRioClaroRoute,
   ResgateRemocaoSaoCarlosRoute: ResgateRemocaoSaoCarlosRoute,
+  ResgateRemocaoTaquaritingaRoute: ResgateRemocaoTaquaritingaRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   TermosDeAcolhimentoRoute: TermosDeAcolhimentoRoute,
   TransparenciaRoute: TransparenciaRoute,
