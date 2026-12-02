@@ -10,7 +10,7 @@ test("seven cities get three service pages each, without Bauru", () => {
   assert.equal(paths.length, 21);
   assert.equal(new Set(paths).size, 21);
   assert.ok(paths.every(path => !path.includes("bauru")));
-  assert.ok(blogRegionalLinks.every(link => !link.to.includes("bauru")));
+  assert.ok(blogRegionalLinks.some(link => link.to === "/clinica-de-recuperacao-em-bauru-sp"));
 });
 
 test("search titles and descriptions fit Google limits", () => {

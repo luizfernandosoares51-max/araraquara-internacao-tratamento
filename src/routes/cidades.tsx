@@ -3,6 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, MessageCircle, Phone } from "lucide-react";
 
 import { cityDirectory } from "@/lib/city-pages";
+import { expansionCities } from "@/lib/expansion-cities";
 import { cityServiceLinks, regionalServiceCities, regionalServiceLabels } from "@/lib/regional-services";
 import { phoneDisplay, phoneHref, siteUrl, whatsappHref } from "@/lib/site";
 import { visualAssets } from "@/lib/visual-assets";
@@ -76,6 +77,14 @@ function CidadesPage() {
               <span className="text-xs text-muted-foreground">Ver página</span>
             </Link>
           </li>
+          {expansionCities.map((city) => (
+            <li key={city.slug}>
+              <Link to={city.mainPath} className="glass-panel flex items-center justify-between rounded-2xl px-5 py-4 font-medium transition-colors hover:bg-glass-strong">
+                {city.name} / SP
+                <span className="text-xs text-muted-foreground">{city.ownUnit ? "Unidade própria" : "Ver página"}</span>
+              </Link>
+            </li>
+          ))}
           {cityDirectory.map((city) => (
             <li key={city.slug}>
               <Link

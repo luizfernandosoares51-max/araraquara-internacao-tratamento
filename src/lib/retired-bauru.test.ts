@@ -1,36 +1,37 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { cityDirectory, cityPages, templatedCityPageBySlug } from "./city-pages";
+import { expansionCities, expansionServiceKeys, expansionServicePage, expansionServiceText, expansionMainText } from "./expansion-cities";
+import { descriptionMax, titleMax } from "./search-ctr-metadata";
 
 const origin = "http://localhost:8080";
 
-test("retired Bauru URL redirects permanently and directly to Araraquara for GET and HEAD", async () => {
-  for (const method of ["GET", "HEAD"]) {
-    const response = await fetch(`${origin}/clinica-de-recuperacao-em-bauru-sp`, { method, redirect: "manual" });
-    assert.equal(response.status, 301);
-    assert.equal(response.headers.get("location"), "/clinica-de-recuperacao-em-araraquara");
-  }
-  const destination = await fetch(`${origin}/clinica-de-recuperacao-em-araraquara`, { redirect: "manual" });
-  assert.equal(destination.status, 200);
-});
-
-test("removed experimental Bauru URL no longer resolves to a page", async () => {
-  const response = await fetch(`${origin}/clinica-de-recuperacao-bauru-teste`, { redirect: "manual" });
-  assert.equal(response.status, 404);
-});
-
-test("neither retired Bauru URL is included in the generated sitemap", async () => {
-  const response = await fetch(`${origin}/sitemap.xml`);
+test("Bauru is reactivated: main page answers 200 instead of redirecting", async () => {
+  const response = await fetch(`${origin}/clinica-de-recuperacao-em-bauru-sp`, { redirect: "manual" });
   assert.equal(response.status, 200);
-  const xml = await response.text();
-  assert.equal(xml.includes("/clinica-de-recuperacao-em-bauru-sp"), false);
-  assert.equal(xml.includes("/clinica-de-recuperacao-bauru-teste"), false);
-  assert.ok(xml.includes("/clinica-de-recuperacao-em-araraquara</loc>"));
 });
 
-test("Bauru is absent from city discovery, related links and the generic city resolver", () => {
-  assert.equal(cityDirectory.some((city) => city.slug === "bauru-sp"), false);
-  assert.equal(cityPages.some((city) => city.slug === "bauru-sp"), false);
-  assert.equal(cityDirectory.some((city) => city.relatedSlugs.includes("bauru-sp")), false);
-  assert.equal(templatedCityPageBySlug["bauru-sp"], undefined);
+test("Bauru has nine specialty pages; Araçatuba, Sorocaba and Vargem Grande Paulista have twelve each", () => {
+  const counts = Object.fromEntries(expansionCities.map(city => [city.slug, expansionServiceKeys(city).length]));
+  assert.deepEqual(counts, { bauru: 9, aracatuba: 12, sorocaba: 12, "vargem-grande-paulista": 12 });
+});
+
+test("only Araçatuba is marked as an own unit", () => {
+  assert.deepEqual(expansionCities.filter(city => city.ownUnit).map(city => city.slug), ["aracatuba"]);
+});
+
+test("rescue pages never use the word ambulância", () => {
+  for (const city of expansionCities) {
+    const page = expansionServicePage(city, "rescue");
+    const copy = JSON.stringify(page) + JSON.stringify(expansionServiceText(city, "rescue"));
+    assert.doesNotMatch(copy, /ambulância/i);
+  }
+});
+
+test("titles and descriptions fit Google limits", () => {
+  for (const city of expansionCities) {
+    for (const text of [expansionMainText(city), ...expansionServiceKeys(city).map(key => expansionServiceText(city, key))]) {
+      assert.ok(text.title.length <= titleMax, text.title);
+      assert.ok(text.description.length <= descriptionMax, text.description);
+    }
+  }
 });

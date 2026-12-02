@@ -242,4 +242,5 @@
 
 - [ ] Galeria de estrutura física em Rincão, Santa Lúcia, Boa Esperança do Sul e Jaú — essas páginas não existem; aguarda decisão do usuário.
 
-- [ ] prompt-36: Bauru excluído das novas páginas e links até resposta do usuário (retirada anterior).
+- [x] prompt-36: Bauru reativado no prompt-37.
+- [ ] Araçatuba: aguardando endereço e público atendido (homens/mulheres) da unidade.

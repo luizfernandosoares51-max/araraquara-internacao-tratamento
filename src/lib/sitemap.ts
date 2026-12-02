@@ -48,9 +48,6 @@ export function sitemapPathForLocation(
     : undefined;
 }
 
-/** Date of the latest site-wide content update; bump it when public pages change. */
-export const sitemapLastmod = "2026-12-01";
-
 export interface SitemapEntry {
   path: string;
   lastmod?: string;

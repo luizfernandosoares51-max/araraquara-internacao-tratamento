@@ -16,6 +16,7 @@ import { Route as BlogRouteImport } from './routes/blog'
 import { Route as CidadesRouteImport } from './routes/cidades'
 import { Route as ClinicaDeReabilitacaoRouteImport } from './routes/clinica-de-reabilitacao'
 import { Route as ClinicaDeRecuperacaoEmAmericoBrasilienseSpRouteImport } from './routes/clinica-de-recuperacao-em-americo-brasiliense-sp'
+import { Route as ClinicaDeRecuperacaoEmAracatubaSpRouteImport } from './routes/clinica-de-recuperacao-em-aracatuba-sp'
 import { Route as ClinicaDeRecuperacaoEmAraraquaraRouteImport } from './routes/clinica-de-recuperacao-em-araraquara'
 import { Route as ClinicaDeRecuperacaoEmAraraquaraSpRouteImport } from './routes/clinica-de-recuperacao-em-araraquara-sp'
 import { Route as ClinicaDeRecuperacaoEmBauruSpRouteImport } from './routes/clinica-de-recuperacao-em-bauru-sp'
@@ -30,14 +31,22 @@ import { Route as ClinicaDeRecuperacaoEmPortoFerreiraSpRouteImport } from './rou
 import { Route as ClinicaDeRecuperacaoEmRibeiraoPretoSpRouteImport } from './routes/clinica-de-recuperacao-em-ribeirao-preto-sp'
 import { Route as ClinicaDeRecuperacaoEmRioClaroSpRouteImport } from './routes/clinica-de-recuperacao-em-rio-claro-sp'
 import { Route as ClinicaDeRecuperacaoEmSaoCarlosSpRouteImport } from './routes/clinica-de-recuperacao-em-sao-carlos-sp'
+import { Route as ClinicaDeRecuperacaoEmSorocabaSpRouteImport } from './routes/clinica-de-recuperacao-em-sorocaba-sp'
 import { Route as ClinicaDeRecuperacaoEmTaquaritingaSpRouteImport } from './routes/clinica-de-recuperacao-em-taquaritinga-sp'
+import { Route as ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRouteImport } from './routes/clinica-de-recuperacao-em-vargem-grande-paulista-sp'
+import { Route as ClinicaRecuperacaoConvenioAracatubaRouteImport } from './routes/clinica-recuperacao-convenio-aracatuba'
 import { Route as ClinicaRecuperacaoConvenioAraraquaraRouteImport } from './routes/clinica-recuperacao-convenio-araraquara'
+import { Route as ClinicaRecuperacaoConvenioBauruRouteImport } from './routes/clinica-recuperacao-convenio-bauru'
 import { Route as ClinicaRecuperacaoConvenioFrancaRouteImport } from './routes/clinica-recuperacao-convenio-franca'
 import { Route as ClinicaRecuperacaoConvenioRibeiraoPretoRouteImport } from './routes/clinica-recuperacao-convenio-ribeirao-preto'
 import { Route as ClinicaRecuperacaoConvenioRioClaroRouteImport } from './routes/clinica-recuperacao-convenio-rio-claro'
 import { Route as ClinicaRecuperacaoConvenioSaoCarlosRouteImport } from './routes/clinica-recuperacao-convenio-sao-carlos'
+import { Route as ClinicaRecuperacaoConvenioSorocabaRouteImport } from './routes/clinica-recuperacao-convenio-sorocaba'
+import { Route as ClinicaRecuperacaoConvenioVargemGrandePaulistaRouteImport } from './routes/clinica-recuperacao-convenio-vargem-grande-paulista'
 import { Route as ClinicaRecuperacaoFemininaAmericoBrasilienseRouteImport } from './routes/clinica-recuperacao-feminina-americo-brasiliense'
+import { Route as ClinicaRecuperacaoFemininaAracatubaRouteImport } from './routes/clinica-recuperacao-feminina-aracatuba'
 import { Route as ClinicaRecuperacaoFemininaAraraquaraRouteImport } from './routes/clinica-recuperacao-feminina-araraquara'
+import { Route as ClinicaRecuperacaoFemininaBauruRouteImport } from './routes/clinica-recuperacao-feminina-bauru'
 import { Route as ClinicaRecuperacaoFemininaDescalvadoRouteImport } from './routes/clinica-recuperacao-feminina-descalvado'
 import { Route as ClinicaRecuperacaoFemininaFrancaRouteImport } from './routes/clinica-recuperacao-feminina-franca'
 import { Route as ClinicaRecuperacaoFemininaIbateRouteImport } from './routes/clinica-recuperacao-feminina-ibate'
@@ -49,24 +58,39 @@ import { Route as ClinicaRecuperacaoFemininaPortoFerreiraRouteImport } from './r
 import { Route as ClinicaRecuperacaoFemininaRibeiraoPretoRouteImport } from './routes/clinica-recuperacao-feminina-ribeirao-preto'
 import { Route as ClinicaRecuperacaoFemininaRioClaroRouteImport } from './routes/clinica-recuperacao-feminina-rio-claro'
 import { Route as ClinicaRecuperacaoFemininaSaoCarlosRouteImport } from './routes/clinica-recuperacao-feminina-sao-carlos'
+import { Route as ClinicaRecuperacaoFemininaSorocabaRouteImport } from './routes/clinica-recuperacao-feminina-sorocaba'
 import { Route as ClinicaRecuperacaoFemininaTaquaritingaRouteImport } from './routes/clinica-recuperacao-feminina-taquaritinga'
+import { Route as ClinicaRecuperacaoFemininaVargemGrandePaulistaRouteImport } from './routes/clinica-recuperacao-feminina-vargem-grande-paulista'
 import { Route as ClinicaRecuperacaoIdososAmericoBrasilienseRouteImport } from './routes/clinica-recuperacao-idosos-americo-brasiliense'
+import { Route as ClinicaRecuperacaoIdososAracatubaRouteImport } from './routes/clinica-recuperacao-idosos-aracatuba'
 import { Route as ClinicaRecuperacaoIdososAraraquaraRouteImport } from './routes/clinica-recuperacao-idosos-araraquara'
+import { Route as ClinicaRecuperacaoIdososBauruRouteImport } from './routes/clinica-recuperacao-idosos-bauru'
 import { Route as ClinicaRecuperacaoIdososMataoRouteImport } from './routes/clinica-recuperacao-idosos-matao'
 import { Route as ClinicaRecuperacaoIdososRibeiraoPretoRouteImport } from './routes/clinica-recuperacao-idosos-ribeirao-preto'
+import { Route as ClinicaRecuperacaoIdososSorocabaRouteImport } from './routes/clinica-recuperacao-idosos-sorocaba'
+import { Route as ClinicaRecuperacaoIdososVargemGrandePaulistaRouteImport } from './routes/clinica-recuperacao-idosos-vargem-grande-paulista'
 import { Route as ComunidadeTerapeuticaMasculinaRibeiraoPretoRouteImport } from './routes/comunidade-terapeutica-masculina-ribeirao-preto'
 import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as DependenciaMedicamentosTarjaPretaAmericoBrasilienseRouteImport } from './routes/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+import { Route as DependenciaMedicamentosTarjaPretaAracatubaRouteImport } from './routes/dependencia-medicamentos-tarja-preta-aracatuba'
 import { Route as DependenciaMedicamentosTarjaPretaAraraquaraRouteImport } from './routes/dependencia-medicamentos-tarja-preta-araraquara'
+import { Route as DependenciaMedicamentosTarjaPretaBauruRouteImport } from './routes/dependencia-medicamentos-tarja-preta-bauru'
 import { Route as DependenciaMedicamentosTarjaPretaFrancaRouteImport } from './routes/dependencia-medicamentos-tarja-preta-franca'
 import { Route as DependenciaMedicamentosTarjaPretaMataoRouteImport } from './routes/dependencia-medicamentos-tarja-preta-matao'
 import { Route as DependenciaMedicamentosTarjaPretaRibeiraoPretoRouteImport } from './routes/dependencia-medicamentos-tarja-preta-ribeirao-preto'
 import { Route as DependenciaMedicamentosTarjaPretaRioClaroRouteImport } from './routes/dependencia-medicamentos-tarja-preta-rio-claro'
 import { Route as DependenciaMedicamentosTarjaPretaSaoCarlosRouteImport } from './routes/dependencia-medicamentos-tarja-preta-sao-carlos'
+import { Route as DependenciaMedicamentosTarjaPretaSorocabaRouteImport } from './routes/dependencia-medicamentos-tarja-preta-sorocaba'
+import { Route as DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRouteImport } from './routes/dependencia-medicamentos-tarja-preta-vargem-grande-paulista'
+import { Route as DiagnosticoDuploSaudeMentalAracatubaRouteImport } from './routes/diagnostico-duplo-saude-mental-aracatuba'
 import { Route as DiagnosticoDuploSaudeMentalRibeiraoPretoRouteImport } from './routes/diagnostico-duplo-saude-mental-ribeirao-preto'
+import { Route as DiagnosticoDuploSaudeMentalSorocabaRouteImport } from './routes/diagnostico-duplo-saude-mental-sorocaba'
+import { Route as DiagnosticoDuploSaudeMentalVargemGrandePaulistaRouteImport } from './routes/diagnostico-duplo-saude-mental-vargem-grande-paulista'
 import { Route as FamiliaRouteImport } from './routes/familia'
 import { Route as InternacaoInvoluntariaAmericoBrasilienseRouteImport } from './routes/internacao-involuntaria-americo-brasiliense'
+import { Route as InternacaoInvoluntariaAracatubaRouteImport } from './routes/internacao-involuntaria-aracatuba'
 import { Route as InternacaoInvoluntariaAraraquaraRouteImport } from './routes/internacao-involuntaria-araraquara'
+import { Route as InternacaoInvoluntariaBauruRouteImport } from './routes/internacao-involuntaria-bauru'
 import { Route as InternacaoInvoluntariaDescalvadoRouteImport } from './routes/internacao-involuntaria-descalvado'
 import { Route as InternacaoInvoluntariaFrancaRouteImport } from './routes/internacao-involuntaria-franca'
 import { Route as InternacaoInvoluntariaIbateRouteImport } from './routes/internacao-involuntaria-ibate'
@@ -78,17 +102,23 @@ import { Route as InternacaoInvoluntariaPortoFerreiraRouteImport } from './route
 import { Route as InternacaoInvoluntariaRibeiraoPretoRouteImport } from './routes/internacao-involuntaria-ribeirao-preto'
 import { Route as InternacaoInvoluntariaRioClaroRouteImport } from './routes/internacao-involuntaria-rio-claro'
 import { Route as InternacaoInvoluntariaSaoCarlosRouteImport } from './routes/internacao-involuntaria-sao-carlos'
+import { Route as InternacaoInvoluntariaSorocabaRouteImport } from './routes/internacao-involuntaria-sorocaba'
 import { Route as InternacaoInvoluntariaTaquaritingaRouteImport } from './routes/internacao-involuntaria-taquaritinga'
+import { Route as InternacaoInvoluntariaVargemGrandePaulistaRouteImport } from './routes/internacao-involuntaria-vargem-grande-paulista'
 import { Route as InternacaoPsiquiatricaAraraquaraRouteImport } from './routes/internacao-psiquiatrica-araraquara'
 import { Route as InternacaoPsiquiatricaCriseSaudeMentalMataoRouteImport } from './routes/internacao-psiquiatrica-crise-saude-mental-matao'
 import { Route as InternacaoVoluntariaAmericoBrasilienseRouteImport } from './routes/internacao-voluntaria-americo-brasiliense'
+import { Route as InternacaoVoluntariaAracatubaRouteImport } from './routes/internacao-voluntaria-aracatuba'
 import { Route as InternacaoVoluntariaAraraquaraRouteImport } from './routes/internacao-voluntaria-araraquara'
+import { Route as InternacaoVoluntariaBauruRouteImport } from './routes/internacao-voluntaria-bauru'
 import { Route as InternacaoVoluntariaEInvoluntariaRouteImport } from './routes/internacao-voluntaria-e-involuntaria'
 import { Route as InternacaoVoluntariaFrancaRouteImport } from './routes/internacao-voluntaria-franca'
 import { Route as InternacaoVoluntariaMataoRouteImport } from './routes/internacao-voluntaria-matao'
 import { Route as InternacaoVoluntariaRibeiraoPretoRouteImport } from './routes/internacao-voluntaria-ribeirao-preto'
 import { Route as InternacaoVoluntariaRioClaroRouteImport } from './routes/internacao-voluntaria-rio-claro'
 import { Route as InternacaoVoluntariaSaoCarlosRouteImport } from './routes/internacao-voluntaria-sao-carlos'
+import { Route as InternacaoVoluntariaSorocabaRouteImport } from './routes/internacao-voluntaria-sorocaba'
+import { Route as InternacaoVoluntariaVargemGrandePaulistaRouteImport } from './routes/internacao-voluntaria-vargem-grande-paulista'
 import { Route as LpAcolhimentoFamiliaRouteImport } from './routes/lp-acolhimento-familia'
 import { Route as LpAjudaJogosApostasRouteImport } from './routes/lp-ajuda-jogos-apostas'
 import { Route as LpAmericoBrasilienseRouteImport } from './routes/lp-americo-brasiliense'
@@ -114,7 +144,9 @@ import { Route as LpSaoCarlosFemininaRouteImport } from './routes/lp-sao-carlos-
 import { Route as LpTaquaritingaRouteImport } from './routes/lp-taquaritinga'
 import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
 import { Route as ResgateRemocaoAmericoBrasilienseRouteImport } from './routes/resgate-remocao-americo-brasiliense'
+import { Route as ResgateRemocaoAracatubaRouteImport } from './routes/resgate-remocao-aracatuba'
 import { Route as ResgateRemocaoAraraquaraRouteImport } from './routes/resgate-remocao-araraquara'
+import { Route as ResgateRemocaoBauruRouteImport } from './routes/resgate-remocao-bauru'
 import { Route as ResgateRemocaoDescalvadoRouteImport } from './routes/resgate-remocao-descalvado'
 import { Route as ResgateRemocaoFrancaRouteImport } from './routes/resgate-remocao-franca'
 import { Route as ResgateRemocaoIbateRouteImport } from './routes/resgate-remocao-ibate'
@@ -126,42 +158,58 @@ import { Route as ResgateRemocaoPortoFerreiraRouteImport } from './routes/resgat
 import { Route as ResgateRemocaoRibeiraoPretoRouteImport } from './routes/resgate-remocao-ribeirao-preto'
 import { Route as ResgateRemocaoRioClaroRouteImport } from './routes/resgate-remocao-rio-claro'
 import { Route as ResgateRemocaoSaoCarlosRouteImport } from './routes/resgate-remocao-sao-carlos'
+import { Route as ResgateRemocaoSorocabaRouteImport } from './routes/resgate-remocao-sorocaba'
 import { Route as ResgateRemocaoTaquaritingaRouteImport } from './routes/resgate-remocao-taquaritinga'
+import { Route as ResgateRemocaoVargemGrandePaulistaRouteImport } from './routes/resgate-remocao-vargem-grande-paulista'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TermosDeAcolhimentoRouteImport } from './routes/termos-de-acolhimento'
 import { Route as TransparenciaRouteImport } from './routes/transparencia'
 import { Route as TratamentoRouteImport } from './routes/tratamento'
 import { Route as TratamentoAlcoolismoAmericoBrasilienseRouteImport } from './routes/tratamento-alcoolismo-americo-brasiliense'
+import { Route as TratamentoAlcoolismoAracatubaRouteImport } from './routes/tratamento-alcoolismo-aracatuba'
 import { Route as TratamentoAlcoolismoAraraquaraRouteImport } from './routes/tratamento-alcoolismo-araraquara'
+import { Route as TratamentoAlcoolismoBauruRouteImport } from './routes/tratamento-alcoolismo-bauru'
 import { Route as TratamentoAlcoolismoFrancaRouteImport } from './routes/tratamento-alcoolismo-franca'
 import { Route as TratamentoAlcoolismoMataoRouteImport } from './routes/tratamento-alcoolismo-matao'
 import { Route as TratamentoAlcoolismoRibeiraoPretoRouteImport } from './routes/tratamento-alcoolismo-ribeirao-preto'
 import { Route as TratamentoAlcoolismoRioClaroRouteImport } from './routes/tratamento-alcoolismo-rio-claro'
 import { Route as TratamentoAlcoolismoSaoCarlosRouteImport } from './routes/tratamento-alcoolismo-sao-carlos'
+import { Route as TratamentoAlcoolismoSorocabaRouteImport } from './routes/tratamento-alcoolismo-sorocaba'
+import { Route as TratamentoAlcoolismoVargemGrandePaulistaRouteImport } from './routes/tratamento-alcoolismo-vargem-grande-paulista'
 import { Route as TratamentoCocainaCrackAmericoBrasilienseRouteImport } from './routes/tratamento-cocaina-crack-americo-brasiliense'
+import { Route as TratamentoCocainaCrackAracatubaRouteImport } from './routes/tratamento-cocaina-crack-aracatuba'
 import { Route as TratamentoCocainaCrackAraraquaraRouteImport } from './routes/tratamento-cocaina-crack-araraquara'
+import { Route as TratamentoCocainaCrackBauruRouteImport } from './routes/tratamento-cocaina-crack-bauru'
 import { Route as TratamentoCocainaCrackFrancaRouteImport } from './routes/tratamento-cocaina-crack-franca'
 import { Route as TratamentoCocainaCrackMataoRouteImport } from './routes/tratamento-cocaina-crack-matao'
 import { Route as TratamentoCocainaCrackRibeiraoPretoRouteImport } from './routes/tratamento-cocaina-crack-ribeirao-preto'
 import { Route as TratamentoCocainaCrackRioClaroRouteImport } from './routes/tratamento-cocaina-crack-rio-claro'
 import { Route as TratamentoCocainaCrackSaoCarlosRouteImport } from './routes/tratamento-cocaina-crack-sao-carlos'
+import { Route as TratamentoCocainaCrackSorocabaRouteImport } from './routes/tratamento-cocaina-crack-sorocaba'
+import { Route as TratamentoCocainaCrackVargemGrandePaulistaRouteImport } from './routes/tratamento-cocaina-crack-vargem-grande-paulista'
 import { Route as TratamentoDependenciaAlcoolTrabalhadoresMataoRouteImport } from './routes/tratamento-dependencia-alcool-trabalhadores-matao'
 import { Route as TratamentoDependenciaJovensAmericoBrasilienseRouteImport } from './routes/tratamento-dependencia-jovens-americo-brasiliense'
+import { Route as TratamentoDependenciaJovensAracatubaRouteImport } from './routes/tratamento-dependencia-jovens-aracatuba'
 import { Route as TratamentoDependenciaJovensFrancaRouteImport } from './routes/tratamento-dependencia-jovens-franca'
 import { Route as TratamentoDependenciaJovensMataoRouteImport } from './routes/tratamento-dependencia-jovens-matao'
 import { Route as TratamentoDependenciaJovensRibeiraoPretoRouteImport } from './routes/tratamento-dependencia-jovens-ribeirao-preto'
 import { Route as TratamentoDependenciaJovensRioClaroRouteImport } from './routes/tratamento-dependencia-jovens-rio-claro'
 import { Route as TratamentoDependenciaJovensSaoCarlosRouteImport } from './routes/tratamento-dependencia-jovens-sao-carlos'
+import { Route as TratamentoDependenciaJovensSorocabaRouteImport } from './routes/tratamento-dependencia-jovens-sorocaba'
+import { Route as TratamentoDependenciaJovensVargemGrandePaulistaRouteImport } from './routes/tratamento-dependencia-jovens-vargem-grande-paulista'
 import { Route as TratamentoDependenciaTrabalhadoresRibeiraoPretoRouteImport } from './routes/tratamento-dependencia-trabalhadores-ribeirao-preto'
 import { Route as TratamentoDependentesIdososAmericoBrasilienseRouteImport } from './routes/tratamento-dependentes-idosos-americo-brasiliense'
 import { Route as TratamentoJogosCompulsivosApostasRouteImport } from './routes/tratamento-jogos-compulsivos-apostas'
 import { Route as TratamentoJogosCompulsivosApostasAmericoBrasilienseRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-americo-brasiliense'
+import { Route as TratamentoJogosCompulsivosApostasAracatubaRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-aracatuba'
 import { Route as TratamentoJogosCompulsivosApostasAraraquaraRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-araraquara'
 import { Route as TratamentoJogosCompulsivosApostasFrancaRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-franca'
 import { Route as TratamentoJogosCompulsivosApostasMataoRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-matao'
 import { Route as TratamentoJogosCompulsivosApostasRibeiraoPretoRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-ribeirao-preto'
 import { Route as TratamentoJogosCompulsivosApostasRioClaroRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-rio-claro'
 import { Route as TratamentoJogosCompulsivosApostasSaoCarlosRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-sao-carlos'
+import { Route as TratamentoJogosCompulsivosApostasSorocabaRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-sorocaba'
+import { Route as TratamentoJogosCompulsivosApostasVargemGrandePaulistaRouteImport } from './routes/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista'
 import { Route as VideosRouteImport } from './routes/videos'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
@@ -214,6 +262,12 @@ const ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute =
   ClinicaDeRecuperacaoEmAmericoBrasilienseSpRouteImport.update({
     id: '/clinica-de-recuperacao-em-americo-brasiliense-sp',
     path: '/clinica-de-recuperacao-em-americo-brasiliense-sp',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaDeRecuperacaoEmAracatubaSpRoute =
+  ClinicaDeRecuperacaoEmAracatubaSpRouteImport.update({
+    id: '/clinica-de-recuperacao-em-aracatuba-sp',
+    path: '/clinica-de-recuperacao-em-aracatuba-sp',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaDeRecuperacaoEmAraraquaraRoute =
@@ -300,16 +354,40 @@ const ClinicaDeRecuperacaoEmSaoCarlosSpRoute =
     path: '/clinica-de-recuperacao-em-sao-carlos-sp',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaDeRecuperacaoEmSorocabaSpRoute =
+  ClinicaDeRecuperacaoEmSorocabaSpRouteImport.update({
+    id: '/clinica-de-recuperacao-em-sorocaba-sp',
+    path: '/clinica-de-recuperacao-em-sorocaba-sp',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaDeRecuperacaoEmTaquaritingaSpRoute =
   ClinicaDeRecuperacaoEmTaquaritingaSpRouteImport.update({
     id: '/clinica-de-recuperacao-em-taquaritinga-sp',
     path: '/clinica-de-recuperacao-em-taquaritinga-sp',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute =
+  ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRouteImport.update({
+    id: '/clinica-de-recuperacao-em-vargem-grande-paulista-sp',
+    path: '/clinica-de-recuperacao-em-vargem-grande-paulista-sp',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoConvenioAracatubaRoute =
+  ClinicaRecuperacaoConvenioAracatubaRouteImport.update({
+    id: '/clinica-recuperacao-convenio-aracatuba',
+    path: '/clinica-recuperacao-convenio-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoConvenioAraraquaraRoute =
   ClinicaRecuperacaoConvenioAraraquaraRouteImport.update({
     id: '/clinica-recuperacao-convenio-araraquara',
     path: '/clinica-recuperacao-convenio-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoConvenioBauruRoute =
+  ClinicaRecuperacaoConvenioBauruRouteImport.update({
+    id: '/clinica-recuperacao-convenio-bauru',
+    path: '/clinica-recuperacao-convenio-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaRecuperacaoConvenioFrancaRoute =
@@ -336,16 +414,40 @@ const ClinicaRecuperacaoConvenioSaoCarlosRoute =
     path: '/clinica-recuperacao-convenio-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaRecuperacaoConvenioSorocabaRoute =
+  ClinicaRecuperacaoConvenioSorocabaRouteImport.update({
+    id: '/clinica-recuperacao-convenio-sorocaba',
+    path: '/clinica-recuperacao-convenio-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute =
+  ClinicaRecuperacaoConvenioVargemGrandePaulistaRouteImport.update({
+    id: '/clinica-recuperacao-convenio-vargem-grande-paulista',
+    path: '/clinica-recuperacao-convenio-vargem-grande-paulista',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoFemininaAmericoBrasilienseRoute =
   ClinicaRecuperacaoFemininaAmericoBrasilienseRouteImport.update({
     id: '/clinica-recuperacao-feminina-americo-brasiliense',
     path: '/clinica-recuperacao-feminina-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaRecuperacaoFemininaAracatubaRoute =
+  ClinicaRecuperacaoFemininaAracatubaRouteImport.update({
+    id: '/clinica-recuperacao-feminina-aracatuba',
+    path: '/clinica-recuperacao-feminina-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoFemininaAraraquaraRoute =
   ClinicaRecuperacaoFemininaAraraquaraRouteImport.update({
     id: '/clinica-recuperacao-feminina-araraquara',
     path: '/clinica-recuperacao-feminina-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoFemininaBauruRoute =
+  ClinicaRecuperacaoFemininaBauruRouteImport.update({
+    id: '/clinica-recuperacao-feminina-bauru',
+    path: '/clinica-recuperacao-feminina-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaRecuperacaoFemininaDescalvadoRoute =
@@ -414,10 +516,22 @@ const ClinicaRecuperacaoFemininaSaoCarlosRoute =
     path: '/clinica-recuperacao-feminina-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaRecuperacaoFemininaSorocabaRoute =
+  ClinicaRecuperacaoFemininaSorocabaRouteImport.update({
+    id: '/clinica-recuperacao-feminina-sorocaba',
+    path: '/clinica-recuperacao-feminina-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoFemininaTaquaritingaRoute =
   ClinicaRecuperacaoFemininaTaquaritingaRouteImport.update({
     id: '/clinica-recuperacao-feminina-taquaritinga',
     path: '/clinica-recuperacao-feminina-taquaritinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute =
+  ClinicaRecuperacaoFemininaVargemGrandePaulistaRouteImport.update({
+    id: '/clinica-recuperacao-feminina-vargem-grande-paulista',
+    path: '/clinica-recuperacao-feminina-vargem-grande-paulista',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaRecuperacaoIdososAmericoBrasilienseRoute =
@@ -426,10 +540,22 @@ const ClinicaRecuperacaoIdososAmericoBrasilienseRoute =
     path: '/clinica-recuperacao-idosos-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ClinicaRecuperacaoIdososAracatubaRoute =
+  ClinicaRecuperacaoIdososAracatubaRouteImport.update({
+    id: '/clinica-recuperacao-idosos-aracatuba',
+    path: '/clinica-recuperacao-idosos-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ClinicaRecuperacaoIdososAraraquaraRoute =
   ClinicaRecuperacaoIdososAraraquaraRouteImport.update({
     id: '/clinica-recuperacao-idosos-araraquara',
     path: '/clinica-recuperacao-idosos-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoIdososBauruRoute =
+  ClinicaRecuperacaoIdososBauruRouteImport.update({
+    id: '/clinica-recuperacao-idosos-bauru',
+    path: '/clinica-recuperacao-idosos-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ClinicaRecuperacaoIdososMataoRoute =
@@ -442,6 +568,18 @@ const ClinicaRecuperacaoIdososRibeiraoPretoRoute =
   ClinicaRecuperacaoIdososRibeiraoPretoRouteImport.update({
     id: '/clinica-recuperacao-idosos-ribeirao-preto',
     path: '/clinica-recuperacao-idosos-ribeirao-preto',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoIdososSorocabaRoute =
+  ClinicaRecuperacaoIdososSorocabaRouteImport.update({
+    id: '/clinica-recuperacao-idosos-sorocaba',
+    path: '/clinica-recuperacao-idosos-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClinicaRecuperacaoIdososVargemGrandePaulistaRoute =
+  ClinicaRecuperacaoIdososVargemGrandePaulistaRouteImport.update({
+    id: '/clinica-recuperacao-idosos-vargem-grande-paulista',
+    path: '/clinica-recuperacao-idosos-vargem-grande-paulista',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute =
@@ -461,10 +599,22 @@ const DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute =
     path: '/dependencia-medicamentos-tarja-preta-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const DependenciaMedicamentosTarjaPretaAracatubaRoute =
+  DependenciaMedicamentosTarjaPretaAracatubaRouteImport.update({
+    id: '/dependencia-medicamentos-tarja-preta-aracatuba',
+    path: '/dependencia-medicamentos-tarja-preta-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DependenciaMedicamentosTarjaPretaAraraquaraRoute =
   DependenciaMedicamentosTarjaPretaAraraquaraRouteImport.update({
     id: '/dependencia-medicamentos-tarja-preta-araraquara',
     path: '/dependencia-medicamentos-tarja-preta-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DependenciaMedicamentosTarjaPretaBauruRoute =
+  DependenciaMedicamentosTarjaPretaBauruRouteImport.update({
+    id: '/dependencia-medicamentos-tarja-preta-bauru',
+    path: '/dependencia-medicamentos-tarja-preta-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const DependenciaMedicamentosTarjaPretaFrancaRoute =
@@ -497,10 +647,40 @@ const DependenciaMedicamentosTarjaPretaSaoCarlosRoute =
     path: '/dependencia-medicamentos-tarja-preta-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const DependenciaMedicamentosTarjaPretaSorocabaRoute =
+  DependenciaMedicamentosTarjaPretaSorocabaRouteImport.update({
+    id: '/dependencia-medicamentos-tarja-preta-sorocaba',
+    path: '/dependencia-medicamentos-tarja-preta-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute =
+  DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRouteImport.update({
+    id: '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista',
+    path: '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DiagnosticoDuploSaudeMentalAracatubaRoute =
+  DiagnosticoDuploSaudeMentalAracatubaRouteImport.update({
+    id: '/diagnostico-duplo-saude-mental-aracatuba',
+    path: '/diagnostico-duplo-saude-mental-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DiagnosticoDuploSaudeMentalRibeiraoPretoRoute =
   DiagnosticoDuploSaudeMentalRibeiraoPretoRouteImport.update({
     id: '/diagnostico-duplo-saude-mental-ribeirao-preto',
     path: '/diagnostico-duplo-saude-mental-ribeirao-preto',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DiagnosticoDuploSaudeMentalSorocabaRoute =
+  DiagnosticoDuploSaudeMentalSorocabaRouteImport.update({
+    id: '/diagnostico-duplo-saude-mental-sorocaba',
+    path: '/diagnostico-duplo-saude-mental-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute =
+  DiagnosticoDuploSaudeMentalVargemGrandePaulistaRouteImport.update({
+    id: '/diagnostico-duplo-saude-mental-vargem-grande-paulista',
+    path: '/diagnostico-duplo-saude-mental-vargem-grande-paulista',
     getParentRoute: () => rootRouteImport,
   } as any)
 const FamiliaRoute = FamiliaRouteImport.update({
@@ -514,10 +694,22 @@ const InternacaoInvoluntariaAmericoBrasilienseRoute =
     path: '/internacao-involuntaria-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const InternacaoInvoluntariaAracatubaRoute =
+  InternacaoInvoluntariaAracatubaRouteImport.update({
+    id: '/internacao-involuntaria-aracatuba',
+    path: '/internacao-involuntaria-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const InternacaoInvoluntariaAraraquaraRoute =
   InternacaoInvoluntariaAraraquaraRouteImport.update({
     id: '/internacao-involuntaria-araraquara',
     path: '/internacao-involuntaria-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoInvoluntariaBauruRoute =
+  InternacaoInvoluntariaBauruRouteImport.update({
+    id: '/internacao-involuntaria-bauru',
+    path: '/internacao-involuntaria-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InternacaoInvoluntariaDescalvadoRoute =
@@ -586,10 +778,22 @@ const InternacaoInvoluntariaSaoCarlosRoute =
     path: '/internacao-involuntaria-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const InternacaoInvoluntariaSorocabaRoute =
+  InternacaoInvoluntariaSorocabaRouteImport.update({
+    id: '/internacao-involuntaria-sorocaba',
+    path: '/internacao-involuntaria-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const InternacaoInvoluntariaTaquaritingaRoute =
   InternacaoInvoluntariaTaquaritingaRouteImport.update({
     id: '/internacao-involuntaria-taquaritinga',
     path: '/internacao-involuntaria-taquaritinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoInvoluntariaVargemGrandePaulistaRoute =
+  InternacaoInvoluntariaVargemGrandePaulistaRouteImport.update({
+    id: '/internacao-involuntaria-vargem-grande-paulista',
+    path: '/internacao-involuntaria-vargem-grande-paulista',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InternacaoPsiquiatricaAraraquaraRoute =
@@ -610,10 +814,22 @@ const InternacaoVoluntariaAmericoBrasilienseRoute =
     path: '/internacao-voluntaria-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const InternacaoVoluntariaAracatubaRoute =
+  InternacaoVoluntariaAracatubaRouteImport.update({
+    id: '/internacao-voluntaria-aracatuba',
+    path: '/internacao-voluntaria-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const InternacaoVoluntariaAraraquaraRoute =
   InternacaoVoluntariaAraraquaraRouteImport.update({
     id: '/internacao-voluntaria-araraquara',
     path: '/internacao-voluntaria-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoVoluntariaBauruRoute =
+  InternacaoVoluntariaBauruRouteImport.update({
+    id: '/internacao-voluntaria-bauru',
+    path: '/internacao-voluntaria-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const InternacaoVoluntariaEInvoluntariaRoute =
@@ -650,6 +866,18 @@ const InternacaoVoluntariaSaoCarlosRoute =
   InternacaoVoluntariaSaoCarlosRouteImport.update({
     id: '/internacao-voluntaria-sao-carlos',
     path: '/internacao-voluntaria-sao-carlos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoVoluntariaSorocabaRoute =
+  InternacaoVoluntariaSorocabaRouteImport.update({
+    id: '/internacao-voluntaria-sorocaba',
+    path: '/internacao-voluntaria-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InternacaoVoluntariaVargemGrandePaulistaRoute =
+  InternacaoVoluntariaVargemGrandePaulistaRouteImport.update({
+    id: '/internacao-voluntaria-vargem-grande-paulista',
+    path: '/internacao-voluntaria-vargem-grande-paulista',
     getParentRoute: () => rootRouteImport,
   } as any)
 const LpAcolhimentoFamiliaRoute = LpAcolhimentoFamiliaRouteImport.update({
@@ -779,12 +1007,22 @@ const ResgateRemocaoAmericoBrasilienseRoute =
     path: '/resgate-remocao-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ResgateRemocaoAracatubaRoute = ResgateRemocaoAracatubaRouteImport.update({
+  id: '/resgate-remocao-aracatuba',
+  path: '/resgate-remocao-aracatuba',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResgateRemocaoAraraquaraRoute =
   ResgateRemocaoAraraquaraRouteImport.update({
     id: '/resgate-remocao-araraquara',
     path: '/resgate-remocao-araraquara',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ResgateRemocaoBauruRoute = ResgateRemocaoBauruRouteImport.update({
+  id: '/resgate-remocao-bauru',
+  path: '/resgate-remocao-bauru',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResgateRemocaoDescalvadoRoute =
   ResgateRemocaoDescalvadoRouteImport.update({
     id: '/resgate-remocao-descalvado',
@@ -844,10 +1082,21 @@ const ResgateRemocaoSaoCarlosRoute = ResgateRemocaoSaoCarlosRouteImport.update({
   path: '/resgate-remocao-sao-carlos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResgateRemocaoSorocabaRoute = ResgateRemocaoSorocabaRouteImport.update({
+  id: '/resgate-remocao-sorocaba',
+  path: '/resgate-remocao-sorocaba',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResgateRemocaoTaquaritingaRoute =
   ResgateRemocaoTaquaritingaRouteImport.update({
     id: '/resgate-remocao-taquaritinga',
     path: '/resgate-remocao-taquaritinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ResgateRemocaoVargemGrandePaulistaRoute =
+  ResgateRemocaoVargemGrandePaulistaRouteImport.update({
+    id: '/resgate-remocao-vargem-grande-paulista',
+    path: '/resgate-remocao-vargem-grande-paulista',
     getParentRoute: () => rootRouteImport,
   } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -876,10 +1125,22 @@ const TratamentoAlcoolismoAmericoBrasilienseRoute =
     path: '/tratamento-alcoolismo-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TratamentoAlcoolismoAracatubaRoute =
+  TratamentoAlcoolismoAracatubaRouteImport.update({
+    id: '/tratamento-alcoolismo-aracatuba',
+    path: '/tratamento-alcoolismo-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TratamentoAlcoolismoAraraquaraRoute =
   TratamentoAlcoolismoAraraquaraRouteImport.update({
     id: '/tratamento-alcoolismo-araraquara',
     path: '/tratamento-alcoolismo-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoAlcoolismoBauruRoute =
+  TratamentoAlcoolismoBauruRouteImport.update({
+    id: '/tratamento-alcoolismo-bauru',
+    path: '/tratamento-alcoolismo-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TratamentoAlcoolismoFrancaRoute =
@@ -912,16 +1173,40 @@ const TratamentoAlcoolismoSaoCarlosRoute =
     path: '/tratamento-alcoolismo-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TratamentoAlcoolismoSorocabaRoute =
+  TratamentoAlcoolismoSorocabaRouteImport.update({
+    id: '/tratamento-alcoolismo-sorocaba',
+    path: '/tratamento-alcoolismo-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoAlcoolismoVargemGrandePaulistaRoute =
+  TratamentoAlcoolismoVargemGrandePaulistaRouteImport.update({
+    id: '/tratamento-alcoolismo-vargem-grande-paulista',
+    path: '/tratamento-alcoolismo-vargem-grande-paulista',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TratamentoCocainaCrackAmericoBrasilienseRoute =
   TratamentoCocainaCrackAmericoBrasilienseRouteImport.update({
     id: '/tratamento-cocaina-crack-americo-brasiliense',
     path: '/tratamento-cocaina-crack-americo-brasiliense',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TratamentoCocainaCrackAracatubaRoute =
+  TratamentoCocainaCrackAracatubaRouteImport.update({
+    id: '/tratamento-cocaina-crack-aracatuba',
+    path: '/tratamento-cocaina-crack-aracatuba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TratamentoCocainaCrackAraraquaraRoute =
   TratamentoCocainaCrackAraraquaraRouteImport.update({
     id: '/tratamento-cocaina-crack-araraquara',
     path: '/tratamento-cocaina-crack-araraquara',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoCocainaCrackBauruRoute =
+  TratamentoCocainaCrackBauruRouteImport.update({
+    id: '/tratamento-cocaina-crack-bauru',
+    path: '/tratamento-cocaina-crack-bauru',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TratamentoCocainaCrackFrancaRoute =
@@ -954,6 +1239,18 @@ const TratamentoCocainaCrackSaoCarlosRoute =
     path: '/tratamento-cocaina-crack-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TratamentoCocainaCrackSorocabaRoute =
+  TratamentoCocainaCrackSorocabaRouteImport.update({
+    id: '/tratamento-cocaina-crack-sorocaba',
+    path: '/tratamento-cocaina-crack-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoCocainaCrackVargemGrandePaulistaRoute =
+  TratamentoCocainaCrackVargemGrandePaulistaRouteImport.update({
+    id: '/tratamento-cocaina-crack-vargem-grande-paulista',
+    path: '/tratamento-cocaina-crack-vargem-grande-paulista',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TratamentoDependenciaAlcoolTrabalhadoresMataoRoute =
   TratamentoDependenciaAlcoolTrabalhadoresMataoRouteImport.update({
     id: '/tratamento-dependencia-alcool-trabalhadores-matao',
@@ -964,6 +1261,12 @@ const TratamentoDependenciaJovensAmericoBrasilienseRoute =
   TratamentoDependenciaJovensAmericoBrasilienseRouteImport.update({
     id: '/tratamento-dependencia-jovens-americo-brasiliense',
     path: '/tratamento-dependencia-jovens-americo-brasiliense',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoDependenciaJovensAracatubaRoute =
+  TratamentoDependenciaJovensAracatubaRouteImport.update({
+    id: '/tratamento-dependencia-jovens-aracatuba',
+    path: '/tratamento-dependencia-jovens-aracatuba',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TratamentoDependenciaJovensFrancaRoute =
@@ -996,6 +1299,18 @@ const TratamentoDependenciaJovensSaoCarlosRoute =
     path: '/tratamento-dependencia-jovens-sao-carlos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TratamentoDependenciaJovensSorocabaRoute =
+  TratamentoDependenciaJovensSorocabaRouteImport.update({
+    id: '/tratamento-dependencia-jovens-sorocaba',
+    path: '/tratamento-dependencia-jovens-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoDependenciaJovensVargemGrandePaulistaRoute =
+  TratamentoDependenciaJovensVargemGrandePaulistaRouteImport.update({
+    id: '/tratamento-dependencia-jovens-vargem-grande-paulista',
+    path: '/tratamento-dependencia-jovens-vargem-grande-paulista',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute =
   TratamentoDependenciaTrabalhadoresRibeiraoPretoRouteImport.update({
     id: '/tratamento-dependencia-trabalhadores-ribeirao-preto',
@@ -1018,6 +1333,12 @@ const TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute =
   TratamentoJogosCompulsivosApostasAmericoBrasilienseRouteImport.update({
     id: '/tratamento-jogos-compulsivos-apostas-americo-brasiliense',
     path: '/tratamento-jogos-compulsivos-apostas-americo-brasiliense',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoJogosCompulsivosApostasAracatubaRoute =
+  TratamentoJogosCompulsivosApostasAracatubaRouteImport.update({
+    id: '/tratamento-jogos-compulsivos-apostas-aracatuba',
+    path: '/tratamento-jogos-compulsivos-apostas-aracatuba',
     getParentRoute: () => rootRouteImport,
   } as any)
 const TratamentoJogosCompulsivosApostasAraraquaraRoute =
@@ -1054,6 +1375,18 @@ const TratamentoJogosCompulsivosApostasSaoCarlosRoute =
   TratamentoJogosCompulsivosApostasSaoCarlosRouteImport.update({
     id: '/tratamento-jogos-compulsivos-apostas-sao-carlos',
     path: '/tratamento-jogos-compulsivos-apostas-sao-carlos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoJogosCompulsivosApostasSorocabaRoute =
+  TratamentoJogosCompulsivosApostasSorocabaRouteImport.update({
+    id: '/tratamento-jogos-compulsivos-apostas-sorocaba',
+    path: '/tratamento-jogos-compulsivos-apostas-sorocaba',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute =
+  TratamentoJogosCompulsivosApostasVargemGrandePaulistaRouteImport.update({
+    id: '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista',
+    path: '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista',
     getParentRoute: () => rootRouteImport,
   } as any)
 const VideosRoute = VideosRouteImport.update({
@@ -1164,6 +1497,7 @@ export interface FileRoutesByFullPath {
   '/cidades': typeof CidadesRoute
   '/clinica-de-reabilitacao': typeof ClinicaDeReabilitacaoRoute
   '/clinica-de-recuperacao-em-americo-brasiliense-sp': typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
+  '/clinica-de-recuperacao-em-aracatuba-sp': typeof ClinicaDeRecuperacaoEmAracatubaSpRoute
   '/clinica-de-recuperacao-em-araraquara': typeof ClinicaDeRecuperacaoEmAraraquaraRoute
   '/clinica-de-recuperacao-em-araraquara-sp': typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   '/clinica-de-recuperacao-em-bauru-sp': typeof ClinicaDeRecuperacaoEmBauruSpRoute
@@ -1178,14 +1512,22 @@ export interface FileRoutesByFullPath {
   '/clinica-de-recuperacao-em-ribeirao-preto-sp': typeof ClinicaDeRecuperacaoEmRibeiraoPretoSpRoute
   '/clinica-de-recuperacao-em-rio-claro-sp': typeof ClinicaDeRecuperacaoEmRioClaroSpRoute
   '/clinica-de-recuperacao-em-sao-carlos-sp': typeof ClinicaDeRecuperacaoEmSaoCarlosSpRoute
+  '/clinica-de-recuperacao-em-sorocaba-sp': typeof ClinicaDeRecuperacaoEmSorocabaSpRoute
   '/clinica-de-recuperacao-em-taquaritinga-sp': typeof ClinicaDeRecuperacaoEmTaquaritingaSpRoute
+  '/clinica-de-recuperacao-em-vargem-grande-paulista-sp': typeof ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute
+  '/clinica-recuperacao-convenio-aracatuba': typeof ClinicaRecuperacaoConvenioAracatubaRoute
   '/clinica-recuperacao-convenio-araraquara': typeof ClinicaRecuperacaoConvenioAraraquaraRoute
+  '/clinica-recuperacao-convenio-bauru': typeof ClinicaRecuperacaoConvenioBauruRoute
   '/clinica-recuperacao-convenio-franca': typeof ClinicaRecuperacaoConvenioFrancaRoute
   '/clinica-recuperacao-convenio-ribeirao-preto': typeof ClinicaRecuperacaoConvenioRibeiraoPretoRoute
   '/clinica-recuperacao-convenio-rio-claro': typeof ClinicaRecuperacaoConvenioRioClaroRoute
   '/clinica-recuperacao-convenio-sao-carlos': typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
+  '/clinica-recuperacao-convenio-sorocaba': typeof ClinicaRecuperacaoConvenioSorocabaRoute
+  '/clinica-recuperacao-convenio-vargem-grande-paulista': typeof ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute
   '/clinica-recuperacao-feminina-americo-brasiliense': typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
+  '/clinica-recuperacao-feminina-aracatuba': typeof ClinicaRecuperacaoFemininaAracatubaRoute
   '/clinica-recuperacao-feminina-araraquara': typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  '/clinica-recuperacao-feminina-bauru': typeof ClinicaRecuperacaoFemininaBauruRoute
   '/clinica-recuperacao-feminina-descalvado': typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   '/clinica-recuperacao-feminina-franca': typeof ClinicaRecuperacaoFemininaFrancaRoute
   '/clinica-recuperacao-feminina-ibate': typeof ClinicaRecuperacaoFemininaIbateRoute
@@ -1197,24 +1539,39 @@ export interface FileRoutesByFullPath {
   '/clinica-recuperacao-feminina-ribeirao-preto': typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   '/clinica-recuperacao-feminina-rio-claro': typeof ClinicaRecuperacaoFemininaRioClaroRoute
   '/clinica-recuperacao-feminina-sao-carlos': typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  '/clinica-recuperacao-feminina-sorocaba': typeof ClinicaRecuperacaoFemininaSorocabaRoute
   '/clinica-recuperacao-feminina-taquaritinga': typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
+  '/clinica-recuperacao-feminina-vargem-grande-paulista': typeof ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute
   '/clinica-recuperacao-idosos-americo-brasiliense': typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  '/clinica-recuperacao-idosos-aracatuba': typeof ClinicaRecuperacaoIdososAracatubaRoute
   '/clinica-recuperacao-idosos-araraquara': typeof ClinicaRecuperacaoIdososAraraquaraRoute
+  '/clinica-recuperacao-idosos-bauru': typeof ClinicaRecuperacaoIdososBauruRoute
   '/clinica-recuperacao-idosos-matao': typeof ClinicaRecuperacaoIdososMataoRoute
   '/clinica-recuperacao-idosos-ribeirao-preto': typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
+  '/clinica-recuperacao-idosos-sorocaba': typeof ClinicaRecuperacaoIdososSorocabaRoute
+  '/clinica-recuperacao-idosos-vargem-grande-paulista': typeof ClinicaRecuperacaoIdososVargemGrandePaulistaRoute
   '/comunidade-terapeutica-masculina-ribeirao-preto': typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   '/contato': typeof ContatoRoute
   '/dependencia-medicamentos-tarja-preta-americo-brasiliense': typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  '/dependencia-medicamentos-tarja-preta-aracatuba': typeof DependenciaMedicamentosTarjaPretaAracatubaRoute
   '/dependencia-medicamentos-tarja-preta-araraquara': typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
+  '/dependencia-medicamentos-tarja-preta-bauru': typeof DependenciaMedicamentosTarjaPretaBauruRoute
   '/dependencia-medicamentos-tarja-preta-franca': typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   '/dependencia-medicamentos-tarja-preta-matao': typeof DependenciaMedicamentosTarjaPretaMataoRoute
   '/dependencia-medicamentos-tarja-preta-ribeirao-preto': typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
   '/dependencia-medicamentos-tarja-preta-rio-claro': typeof DependenciaMedicamentosTarjaPretaRioClaroRoute
   '/dependencia-medicamentos-tarja-preta-sao-carlos': typeof DependenciaMedicamentosTarjaPretaSaoCarlosRoute
+  '/dependencia-medicamentos-tarja-preta-sorocaba': typeof DependenciaMedicamentosTarjaPretaSorocabaRoute
+  '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista': typeof DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute
+  '/diagnostico-duplo-saude-mental-aracatuba': typeof DiagnosticoDuploSaudeMentalAracatubaRoute
   '/diagnostico-duplo-saude-mental-ribeirao-preto': typeof DiagnosticoDuploSaudeMentalRibeiraoPretoRoute
+  '/diagnostico-duplo-saude-mental-sorocaba': typeof DiagnosticoDuploSaudeMentalSorocabaRoute
+  '/diagnostico-duplo-saude-mental-vargem-grande-paulista': typeof DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute
   '/familia': typeof FamiliaRoute
   '/internacao-involuntaria-americo-brasiliense': typeof InternacaoInvoluntariaAmericoBrasilienseRoute
+  '/internacao-involuntaria-aracatuba': typeof InternacaoInvoluntariaAracatubaRoute
   '/internacao-involuntaria-araraquara': typeof InternacaoInvoluntariaAraraquaraRoute
+  '/internacao-involuntaria-bauru': typeof InternacaoInvoluntariaBauruRoute
   '/internacao-involuntaria-descalvado': typeof InternacaoInvoluntariaDescalvadoRoute
   '/internacao-involuntaria-franca': typeof InternacaoInvoluntariaFrancaRoute
   '/internacao-involuntaria-ibate': typeof InternacaoInvoluntariaIbateRoute
@@ -1226,17 +1583,23 @@ export interface FileRoutesByFullPath {
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-involuntaria-sorocaba': typeof InternacaoInvoluntariaSorocabaRoute
   '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
+  '/internacao-involuntaria-vargem-grande-paulista': typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
+  '/internacao-voluntaria-aracatuba': typeof InternacaoVoluntariaAracatubaRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
+  '/internacao-voluntaria-bauru': typeof InternacaoVoluntariaBauruRoute
   '/internacao-voluntaria-e-involuntaria': typeof InternacaoVoluntariaEInvoluntariaRoute
   '/internacao-voluntaria-franca': typeof InternacaoVoluntariaFrancaRoute
   '/internacao-voluntaria-matao': typeof InternacaoVoluntariaMataoRoute
   '/internacao-voluntaria-ribeirao-preto': typeof InternacaoVoluntariaRibeiraoPretoRoute
   '/internacao-voluntaria-rio-claro': typeof InternacaoVoluntariaRioClaroRoute
   '/internacao-voluntaria-sao-carlos': typeof InternacaoVoluntariaSaoCarlosRoute
+  '/internacao-voluntaria-sorocaba': typeof InternacaoVoluntariaSorocabaRoute
+  '/internacao-voluntaria-vargem-grande-paulista': typeof InternacaoVoluntariaVargemGrandePaulistaRoute
   '/lp-acolhimento-familia': typeof LpAcolhimentoFamiliaRoute
   '/lp-ajuda-jogos-apostas': typeof LpAjudaJogosApostasRoute
   '/lp-americo-brasiliense': typeof LpAmericoBrasilienseRoute
@@ -1262,7 +1625,9 @@ export interface FileRoutesByFullPath {
   '/lp-taquaritinga': typeof LpTaquaritingaRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/resgate-remocao-americo-brasiliense': typeof ResgateRemocaoAmericoBrasilienseRoute
+  '/resgate-remocao-aracatuba': typeof ResgateRemocaoAracatubaRoute
   '/resgate-remocao-araraquara': typeof ResgateRemocaoAraraquaraRoute
+  '/resgate-remocao-bauru': typeof ResgateRemocaoBauruRoute
   '/resgate-remocao-descalvado': typeof ResgateRemocaoDescalvadoRoute
   '/resgate-remocao-franca': typeof ResgateRemocaoFrancaRoute
   '/resgate-remocao-ibate': typeof ResgateRemocaoIbateRoute
@@ -1274,42 +1639,58 @@ export interface FileRoutesByFullPath {
   '/resgate-remocao-ribeirao-preto': typeof ResgateRemocaoRibeiraoPretoRoute
   '/resgate-remocao-rio-claro': typeof ResgateRemocaoRioClaroRoute
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
+  '/resgate-remocao-sorocaba': typeof ResgateRemocaoSorocabaRoute
   '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
+  '/resgate-remocao-vargem-grande-paulista': typeof ResgateRemocaoVargemGrandePaulistaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
   '/transparencia': typeof TransparenciaRoute
   '/tratamento': typeof TratamentoRoute
   '/tratamento-alcoolismo-americo-brasiliense': typeof TratamentoAlcoolismoAmericoBrasilienseRoute
+  '/tratamento-alcoolismo-aracatuba': typeof TratamentoAlcoolismoAracatubaRoute
   '/tratamento-alcoolismo-araraquara': typeof TratamentoAlcoolismoAraraquaraRoute
+  '/tratamento-alcoolismo-bauru': typeof TratamentoAlcoolismoBauruRoute
   '/tratamento-alcoolismo-franca': typeof TratamentoAlcoolismoFrancaRoute
   '/tratamento-alcoolismo-matao': typeof TratamentoAlcoolismoMataoRoute
   '/tratamento-alcoolismo-ribeirao-preto': typeof TratamentoAlcoolismoRibeiraoPretoRoute
   '/tratamento-alcoolismo-rio-claro': typeof TratamentoAlcoolismoRioClaroRoute
   '/tratamento-alcoolismo-sao-carlos': typeof TratamentoAlcoolismoSaoCarlosRoute
+  '/tratamento-alcoolismo-sorocaba': typeof TratamentoAlcoolismoSorocabaRoute
+  '/tratamento-alcoolismo-vargem-grande-paulista': typeof TratamentoAlcoolismoVargemGrandePaulistaRoute
   '/tratamento-cocaina-crack-americo-brasiliense': typeof TratamentoCocainaCrackAmericoBrasilienseRoute
+  '/tratamento-cocaina-crack-aracatuba': typeof TratamentoCocainaCrackAracatubaRoute
   '/tratamento-cocaina-crack-araraquara': typeof TratamentoCocainaCrackAraraquaraRoute
+  '/tratamento-cocaina-crack-bauru': typeof TratamentoCocainaCrackBauruRoute
   '/tratamento-cocaina-crack-franca': typeof TratamentoCocainaCrackFrancaRoute
   '/tratamento-cocaina-crack-matao': typeof TratamentoCocainaCrackMataoRoute
   '/tratamento-cocaina-crack-ribeirao-preto': typeof TratamentoCocainaCrackRibeiraoPretoRoute
   '/tratamento-cocaina-crack-rio-claro': typeof TratamentoCocainaCrackRioClaroRoute
   '/tratamento-cocaina-crack-sao-carlos': typeof TratamentoCocainaCrackSaoCarlosRoute
+  '/tratamento-cocaina-crack-sorocaba': typeof TratamentoCocainaCrackSorocabaRoute
+  '/tratamento-cocaina-crack-vargem-grande-paulista': typeof TratamentoCocainaCrackVargemGrandePaulistaRoute
   '/tratamento-dependencia-alcool-trabalhadores-matao': typeof TratamentoDependenciaAlcoolTrabalhadoresMataoRoute
   '/tratamento-dependencia-jovens-americo-brasiliense': typeof TratamentoDependenciaJovensAmericoBrasilienseRoute
+  '/tratamento-dependencia-jovens-aracatuba': typeof TratamentoDependenciaJovensAracatubaRoute
   '/tratamento-dependencia-jovens-franca': typeof TratamentoDependenciaJovensFrancaRoute
   '/tratamento-dependencia-jovens-matao': typeof TratamentoDependenciaJovensMataoRoute
   '/tratamento-dependencia-jovens-ribeirao-preto': typeof TratamentoDependenciaJovensRibeiraoPretoRoute
   '/tratamento-dependencia-jovens-rio-claro': typeof TratamentoDependenciaJovensRioClaroRoute
   '/tratamento-dependencia-jovens-sao-carlos': typeof TratamentoDependenciaJovensSaoCarlosRoute
+  '/tratamento-dependencia-jovens-sorocaba': typeof TratamentoDependenciaJovensSorocabaRoute
+  '/tratamento-dependencia-jovens-vargem-grande-paulista': typeof TratamentoDependenciaJovensVargemGrandePaulistaRoute
   '/tratamento-dependencia-trabalhadores-ribeirao-preto': typeof TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute
   '/tratamento-dependentes-idosos-americo-brasiliense': typeof TratamentoDependentesIdososAmericoBrasilienseRoute
   '/tratamento-jogos-compulsivos-apostas': typeof TratamentoJogosCompulsivosApostasRoute
   '/tratamento-jogos-compulsivos-apostas-americo-brasiliense': typeof TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute
+  '/tratamento-jogos-compulsivos-apostas-aracatuba': typeof TratamentoJogosCompulsivosApostasAracatubaRoute
   '/tratamento-jogos-compulsivos-apostas-araraquara': typeof TratamentoJogosCompulsivosApostasAraraquaraRoute
   '/tratamento-jogos-compulsivos-apostas-franca': typeof TratamentoJogosCompulsivosApostasFrancaRoute
   '/tratamento-jogos-compulsivos-apostas-matao': typeof TratamentoJogosCompulsivosApostasMataoRoute
   '/tratamento-jogos-compulsivos-apostas-ribeirao-preto': typeof TratamentoJogosCompulsivosApostasRibeiraoPretoRoute
   '/tratamento-jogos-compulsivos-apostas-rio-claro': typeof TratamentoJogosCompulsivosApostasRioClaroRoute
   '/tratamento-jogos-compulsivos-apostas-sao-carlos': typeof TratamentoJogosCompulsivosApostasSaoCarlosRoute
+  '/tratamento-jogos-compulsivos-apostas-sorocaba': typeof TratamentoJogosCompulsivosApostasSorocabaRoute
+  '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista': typeof TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute
   '/videos': typeof VideosRoute
   '/api/chat': typeof ApiChatRoute
   '/blog/alcoolismo-quando-o-consumo-se-torna-um-problema': typeof BlogAlcoolismoQuandoOConsumoSeTornaUmProblemaRoute
@@ -1335,6 +1716,7 @@ export interface FileRoutesByTo {
   '/cidades': typeof CidadesRoute
   '/clinica-de-reabilitacao': typeof ClinicaDeReabilitacaoRoute
   '/clinica-de-recuperacao-em-americo-brasiliense-sp': typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
+  '/clinica-de-recuperacao-em-aracatuba-sp': typeof ClinicaDeRecuperacaoEmAracatubaSpRoute
   '/clinica-de-recuperacao-em-araraquara': typeof ClinicaDeRecuperacaoEmAraraquaraRoute
   '/clinica-de-recuperacao-em-araraquara-sp': typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   '/clinica-de-recuperacao-em-bauru-sp': typeof ClinicaDeRecuperacaoEmBauruSpRoute
@@ -1349,14 +1731,22 @@ export interface FileRoutesByTo {
   '/clinica-de-recuperacao-em-ribeirao-preto-sp': typeof ClinicaDeRecuperacaoEmRibeiraoPretoSpRoute
   '/clinica-de-recuperacao-em-rio-claro-sp': typeof ClinicaDeRecuperacaoEmRioClaroSpRoute
   '/clinica-de-recuperacao-em-sao-carlos-sp': typeof ClinicaDeRecuperacaoEmSaoCarlosSpRoute
+  '/clinica-de-recuperacao-em-sorocaba-sp': typeof ClinicaDeRecuperacaoEmSorocabaSpRoute
   '/clinica-de-recuperacao-em-taquaritinga-sp': typeof ClinicaDeRecuperacaoEmTaquaritingaSpRoute
+  '/clinica-de-recuperacao-em-vargem-grande-paulista-sp': typeof ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute
+  '/clinica-recuperacao-convenio-aracatuba': typeof ClinicaRecuperacaoConvenioAracatubaRoute
   '/clinica-recuperacao-convenio-araraquara': typeof ClinicaRecuperacaoConvenioAraraquaraRoute
+  '/clinica-recuperacao-convenio-bauru': typeof ClinicaRecuperacaoConvenioBauruRoute
   '/clinica-recuperacao-convenio-franca': typeof ClinicaRecuperacaoConvenioFrancaRoute
   '/clinica-recuperacao-convenio-ribeirao-preto': typeof ClinicaRecuperacaoConvenioRibeiraoPretoRoute
   '/clinica-recuperacao-convenio-rio-claro': typeof ClinicaRecuperacaoConvenioRioClaroRoute
   '/clinica-recuperacao-convenio-sao-carlos': typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
+  '/clinica-recuperacao-convenio-sorocaba': typeof ClinicaRecuperacaoConvenioSorocabaRoute
+  '/clinica-recuperacao-convenio-vargem-grande-paulista': typeof ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute
   '/clinica-recuperacao-feminina-americo-brasiliense': typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
+  '/clinica-recuperacao-feminina-aracatuba': typeof ClinicaRecuperacaoFemininaAracatubaRoute
   '/clinica-recuperacao-feminina-araraquara': typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  '/clinica-recuperacao-feminina-bauru': typeof ClinicaRecuperacaoFemininaBauruRoute
   '/clinica-recuperacao-feminina-descalvado': typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   '/clinica-recuperacao-feminina-franca': typeof ClinicaRecuperacaoFemininaFrancaRoute
   '/clinica-recuperacao-feminina-ibate': typeof ClinicaRecuperacaoFemininaIbateRoute
@@ -1368,24 +1758,39 @@ export interface FileRoutesByTo {
   '/clinica-recuperacao-feminina-ribeirao-preto': typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   '/clinica-recuperacao-feminina-rio-claro': typeof ClinicaRecuperacaoFemininaRioClaroRoute
   '/clinica-recuperacao-feminina-sao-carlos': typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  '/clinica-recuperacao-feminina-sorocaba': typeof ClinicaRecuperacaoFemininaSorocabaRoute
   '/clinica-recuperacao-feminina-taquaritinga': typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
+  '/clinica-recuperacao-feminina-vargem-grande-paulista': typeof ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute
   '/clinica-recuperacao-idosos-americo-brasiliense': typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  '/clinica-recuperacao-idosos-aracatuba': typeof ClinicaRecuperacaoIdososAracatubaRoute
   '/clinica-recuperacao-idosos-araraquara': typeof ClinicaRecuperacaoIdososAraraquaraRoute
+  '/clinica-recuperacao-idosos-bauru': typeof ClinicaRecuperacaoIdososBauruRoute
   '/clinica-recuperacao-idosos-matao': typeof ClinicaRecuperacaoIdososMataoRoute
   '/clinica-recuperacao-idosos-ribeirao-preto': typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
+  '/clinica-recuperacao-idosos-sorocaba': typeof ClinicaRecuperacaoIdososSorocabaRoute
+  '/clinica-recuperacao-idosos-vargem-grande-paulista': typeof ClinicaRecuperacaoIdososVargemGrandePaulistaRoute
   '/comunidade-terapeutica-masculina-ribeirao-preto': typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   '/contato': typeof ContatoRoute
   '/dependencia-medicamentos-tarja-preta-americo-brasiliense': typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  '/dependencia-medicamentos-tarja-preta-aracatuba': typeof DependenciaMedicamentosTarjaPretaAracatubaRoute
   '/dependencia-medicamentos-tarja-preta-araraquara': typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
+  '/dependencia-medicamentos-tarja-preta-bauru': typeof DependenciaMedicamentosTarjaPretaBauruRoute
   '/dependencia-medicamentos-tarja-preta-franca': typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   '/dependencia-medicamentos-tarja-preta-matao': typeof DependenciaMedicamentosTarjaPretaMataoRoute
   '/dependencia-medicamentos-tarja-preta-ribeirao-preto': typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
   '/dependencia-medicamentos-tarja-preta-rio-claro': typeof DependenciaMedicamentosTarjaPretaRioClaroRoute
   '/dependencia-medicamentos-tarja-preta-sao-carlos': typeof DependenciaMedicamentosTarjaPretaSaoCarlosRoute
+  '/dependencia-medicamentos-tarja-preta-sorocaba': typeof DependenciaMedicamentosTarjaPretaSorocabaRoute
+  '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista': typeof DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute
+  '/diagnostico-duplo-saude-mental-aracatuba': typeof DiagnosticoDuploSaudeMentalAracatubaRoute
   '/diagnostico-duplo-saude-mental-ribeirao-preto': typeof DiagnosticoDuploSaudeMentalRibeiraoPretoRoute
+  '/diagnostico-duplo-saude-mental-sorocaba': typeof DiagnosticoDuploSaudeMentalSorocabaRoute
+  '/diagnostico-duplo-saude-mental-vargem-grande-paulista': typeof DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute
   '/familia': typeof FamiliaRoute
   '/internacao-involuntaria-americo-brasiliense': typeof InternacaoInvoluntariaAmericoBrasilienseRoute
+  '/internacao-involuntaria-aracatuba': typeof InternacaoInvoluntariaAracatubaRoute
   '/internacao-involuntaria-araraquara': typeof InternacaoInvoluntariaAraraquaraRoute
+  '/internacao-involuntaria-bauru': typeof InternacaoInvoluntariaBauruRoute
   '/internacao-involuntaria-descalvado': typeof InternacaoInvoluntariaDescalvadoRoute
   '/internacao-involuntaria-franca': typeof InternacaoInvoluntariaFrancaRoute
   '/internacao-involuntaria-ibate': typeof InternacaoInvoluntariaIbateRoute
@@ -1397,17 +1802,23 @@ export interface FileRoutesByTo {
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-involuntaria-sorocaba': typeof InternacaoInvoluntariaSorocabaRoute
   '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
+  '/internacao-involuntaria-vargem-grande-paulista': typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
+  '/internacao-voluntaria-aracatuba': typeof InternacaoVoluntariaAracatubaRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
+  '/internacao-voluntaria-bauru': typeof InternacaoVoluntariaBauruRoute
   '/internacao-voluntaria-e-involuntaria': typeof InternacaoVoluntariaEInvoluntariaRoute
   '/internacao-voluntaria-franca': typeof InternacaoVoluntariaFrancaRoute
   '/internacao-voluntaria-matao': typeof InternacaoVoluntariaMataoRoute
   '/internacao-voluntaria-ribeirao-preto': typeof InternacaoVoluntariaRibeiraoPretoRoute
   '/internacao-voluntaria-rio-claro': typeof InternacaoVoluntariaRioClaroRoute
   '/internacao-voluntaria-sao-carlos': typeof InternacaoVoluntariaSaoCarlosRoute
+  '/internacao-voluntaria-sorocaba': typeof InternacaoVoluntariaSorocabaRoute
+  '/internacao-voluntaria-vargem-grande-paulista': typeof InternacaoVoluntariaVargemGrandePaulistaRoute
   '/lp-acolhimento-familia': typeof LpAcolhimentoFamiliaRoute
   '/lp-ajuda-jogos-apostas': typeof LpAjudaJogosApostasRoute
   '/lp-americo-brasiliense': typeof LpAmericoBrasilienseRoute
@@ -1433,7 +1844,9 @@ export interface FileRoutesByTo {
   '/lp-taquaritinga': typeof LpTaquaritingaRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/resgate-remocao-americo-brasiliense': typeof ResgateRemocaoAmericoBrasilienseRoute
+  '/resgate-remocao-aracatuba': typeof ResgateRemocaoAracatubaRoute
   '/resgate-remocao-araraquara': typeof ResgateRemocaoAraraquaraRoute
+  '/resgate-remocao-bauru': typeof ResgateRemocaoBauruRoute
   '/resgate-remocao-descalvado': typeof ResgateRemocaoDescalvadoRoute
   '/resgate-remocao-franca': typeof ResgateRemocaoFrancaRoute
   '/resgate-remocao-ibate': typeof ResgateRemocaoIbateRoute
@@ -1445,42 +1858,58 @@ export interface FileRoutesByTo {
   '/resgate-remocao-ribeirao-preto': typeof ResgateRemocaoRibeiraoPretoRoute
   '/resgate-remocao-rio-claro': typeof ResgateRemocaoRioClaroRoute
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
+  '/resgate-remocao-sorocaba': typeof ResgateRemocaoSorocabaRoute
   '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
+  '/resgate-remocao-vargem-grande-paulista': typeof ResgateRemocaoVargemGrandePaulistaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
   '/transparencia': typeof TransparenciaRoute
   '/tratamento': typeof TratamentoRoute
   '/tratamento-alcoolismo-americo-brasiliense': typeof TratamentoAlcoolismoAmericoBrasilienseRoute
+  '/tratamento-alcoolismo-aracatuba': typeof TratamentoAlcoolismoAracatubaRoute
   '/tratamento-alcoolismo-araraquara': typeof TratamentoAlcoolismoAraraquaraRoute
+  '/tratamento-alcoolismo-bauru': typeof TratamentoAlcoolismoBauruRoute
   '/tratamento-alcoolismo-franca': typeof TratamentoAlcoolismoFrancaRoute
   '/tratamento-alcoolismo-matao': typeof TratamentoAlcoolismoMataoRoute
   '/tratamento-alcoolismo-ribeirao-preto': typeof TratamentoAlcoolismoRibeiraoPretoRoute
   '/tratamento-alcoolismo-rio-claro': typeof TratamentoAlcoolismoRioClaroRoute
   '/tratamento-alcoolismo-sao-carlos': typeof TratamentoAlcoolismoSaoCarlosRoute
+  '/tratamento-alcoolismo-sorocaba': typeof TratamentoAlcoolismoSorocabaRoute
+  '/tratamento-alcoolismo-vargem-grande-paulista': typeof TratamentoAlcoolismoVargemGrandePaulistaRoute
   '/tratamento-cocaina-crack-americo-brasiliense': typeof TratamentoCocainaCrackAmericoBrasilienseRoute
+  '/tratamento-cocaina-crack-aracatuba': typeof TratamentoCocainaCrackAracatubaRoute
   '/tratamento-cocaina-crack-araraquara': typeof TratamentoCocainaCrackAraraquaraRoute
+  '/tratamento-cocaina-crack-bauru': typeof TratamentoCocainaCrackBauruRoute
   '/tratamento-cocaina-crack-franca': typeof TratamentoCocainaCrackFrancaRoute
   '/tratamento-cocaina-crack-matao': typeof TratamentoCocainaCrackMataoRoute
   '/tratamento-cocaina-crack-ribeirao-preto': typeof TratamentoCocainaCrackRibeiraoPretoRoute
   '/tratamento-cocaina-crack-rio-claro': typeof TratamentoCocainaCrackRioClaroRoute
   '/tratamento-cocaina-crack-sao-carlos': typeof TratamentoCocainaCrackSaoCarlosRoute
+  '/tratamento-cocaina-crack-sorocaba': typeof TratamentoCocainaCrackSorocabaRoute
+  '/tratamento-cocaina-crack-vargem-grande-paulista': typeof TratamentoCocainaCrackVargemGrandePaulistaRoute
   '/tratamento-dependencia-alcool-trabalhadores-matao': typeof TratamentoDependenciaAlcoolTrabalhadoresMataoRoute
   '/tratamento-dependencia-jovens-americo-brasiliense': typeof TratamentoDependenciaJovensAmericoBrasilienseRoute
+  '/tratamento-dependencia-jovens-aracatuba': typeof TratamentoDependenciaJovensAracatubaRoute
   '/tratamento-dependencia-jovens-franca': typeof TratamentoDependenciaJovensFrancaRoute
   '/tratamento-dependencia-jovens-matao': typeof TratamentoDependenciaJovensMataoRoute
   '/tratamento-dependencia-jovens-ribeirao-preto': typeof TratamentoDependenciaJovensRibeiraoPretoRoute
   '/tratamento-dependencia-jovens-rio-claro': typeof TratamentoDependenciaJovensRioClaroRoute
   '/tratamento-dependencia-jovens-sao-carlos': typeof TratamentoDependenciaJovensSaoCarlosRoute
+  '/tratamento-dependencia-jovens-sorocaba': typeof TratamentoDependenciaJovensSorocabaRoute
+  '/tratamento-dependencia-jovens-vargem-grande-paulista': typeof TratamentoDependenciaJovensVargemGrandePaulistaRoute
   '/tratamento-dependencia-trabalhadores-ribeirao-preto': typeof TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute
   '/tratamento-dependentes-idosos-americo-brasiliense': typeof TratamentoDependentesIdososAmericoBrasilienseRoute
   '/tratamento-jogos-compulsivos-apostas': typeof TratamentoJogosCompulsivosApostasRoute
   '/tratamento-jogos-compulsivos-apostas-americo-brasiliense': typeof TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute
+  '/tratamento-jogos-compulsivos-apostas-aracatuba': typeof TratamentoJogosCompulsivosApostasAracatubaRoute
   '/tratamento-jogos-compulsivos-apostas-araraquara': typeof TratamentoJogosCompulsivosApostasAraraquaraRoute
   '/tratamento-jogos-compulsivos-apostas-franca': typeof TratamentoJogosCompulsivosApostasFrancaRoute
   '/tratamento-jogos-compulsivos-apostas-matao': typeof TratamentoJogosCompulsivosApostasMataoRoute
   '/tratamento-jogos-compulsivos-apostas-ribeirao-preto': typeof TratamentoJogosCompulsivosApostasRibeiraoPretoRoute
   '/tratamento-jogos-compulsivos-apostas-rio-claro': typeof TratamentoJogosCompulsivosApostasRioClaroRoute
   '/tratamento-jogos-compulsivos-apostas-sao-carlos': typeof TratamentoJogosCompulsivosApostasSaoCarlosRoute
+  '/tratamento-jogos-compulsivos-apostas-sorocaba': typeof TratamentoJogosCompulsivosApostasSorocabaRoute
+  '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista': typeof TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute
   '/videos': typeof VideosRoute
   '/api/chat': typeof ApiChatRoute
   '/blog/alcoolismo-quando-o-consumo-se-torna-um-problema': typeof BlogAlcoolismoQuandoOConsumoSeTornaUmProblemaRoute
@@ -1508,6 +1937,7 @@ export interface FileRoutesById {
   '/cidades': typeof CidadesRoute
   '/clinica-de-reabilitacao': typeof ClinicaDeReabilitacaoRoute
   '/clinica-de-recuperacao-em-americo-brasiliense-sp': typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
+  '/clinica-de-recuperacao-em-aracatuba-sp': typeof ClinicaDeRecuperacaoEmAracatubaSpRoute
   '/clinica-de-recuperacao-em-araraquara': typeof ClinicaDeRecuperacaoEmAraraquaraRoute
   '/clinica-de-recuperacao-em-araraquara-sp': typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   '/clinica-de-recuperacao-em-bauru-sp': typeof ClinicaDeRecuperacaoEmBauruSpRoute
@@ -1522,14 +1952,22 @@ export interface FileRoutesById {
   '/clinica-de-recuperacao-em-ribeirao-preto-sp': typeof ClinicaDeRecuperacaoEmRibeiraoPretoSpRoute
   '/clinica-de-recuperacao-em-rio-claro-sp': typeof ClinicaDeRecuperacaoEmRioClaroSpRoute
   '/clinica-de-recuperacao-em-sao-carlos-sp': typeof ClinicaDeRecuperacaoEmSaoCarlosSpRoute
+  '/clinica-de-recuperacao-em-sorocaba-sp': typeof ClinicaDeRecuperacaoEmSorocabaSpRoute
   '/clinica-de-recuperacao-em-taquaritinga-sp': typeof ClinicaDeRecuperacaoEmTaquaritingaSpRoute
+  '/clinica-de-recuperacao-em-vargem-grande-paulista-sp': typeof ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute
+  '/clinica-recuperacao-convenio-aracatuba': typeof ClinicaRecuperacaoConvenioAracatubaRoute
   '/clinica-recuperacao-convenio-araraquara': typeof ClinicaRecuperacaoConvenioAraraquaraRoute
+  '/clinica-recuperacao-convenio-bauru': typeof ClinicaRecuperacaoConvenioBauruRoute
   '/clinica-recuperacao-convenio-franca': typeof ClinicaRecuperacaoConvenioFrancaRoute
   '/clinica-recuperacao-convenio-ribeirao-preto': typeof ClinicaRecuperacaoConvenioRibeiraoPretoRoute
   '/clinica-recuperacao-convenio-rio-claro': typeof ClinicaRecuperacaoConvenioRioClaroRoute
   '/clinica-recuperacao-convenio-sao-carlos': typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
+  '/clinica-recuperacao-convenio-sorocaba': typeof ClinicaRecuperacaoConvenioSorocabaRoute
+  '/clinica-recuperacao-convenio-vargem-grande-paulista': typeof ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute
   '/clinica-recuperacao-feminina-americo-brasiliense': typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
+  '/clinica-recuperacao-feminina-aracatuba': typeof ClinicaRecuperacaoFemininaAracatubaRoute
   '/clinica-recuperacao-feminina-araraquara': typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  '/clinica-recuperacao-feminina-bauru': typeof ClinicaRecuperacaoFemininaBauruRoute
   '/clinica-recuperacao-feminina-descalvado': typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   '/clinica-recuperacao-feminina-franca': typeof ClinicaRecuperacaoFemininaFrancaRoute
   '/clinica-recuperacao-feminina-ibate': typeof ClinicaRecuperacaoFemininaIbateRoute
@@ -1541,24 +1979,39 @@ export interface FileRoutesById {
   '/clinica-recuperacao-feminina-ribeirao-preto': typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   '/clinica-recuperacao-feminina-rio-claro': typeof ClinicaRecuperacaoFemininaRioClaroRoute
   '/clinica-recuperacao-feminina-sao-carlos': typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  '/clinica-recuperacao-feminina-sorocaba': typeof ClinicaRecuperacaoFemininaSorocabaRoute
   '/clinica-recuperacao-feminina-taquaritinga': typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
+  '/clinica-recuperacao-feminina-vargem-grande-paulista': typeof ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute
   '/clinica-recuperacao-idosos-americo-brasiliense': typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  '/clinica-recuperacao-idosos-aracatuba': typeof ClinicaRecuperacaoIdososAracatubaRoute
   '/clinica-recuperacao-idosos-araraquara': typeof ClinicaRecuperacaoIdososAraraquaraRoute
+  '/clinica-recuperacao-idosos-bauru': typeof ClinicaRecuperacaoIdososBauruRoute
   '/clinica-recuperacao-idosos-matao': typeof ClinicaRecuperacaoIdososMataoRoute
   '/clinica-recuperacao-idosos-ribeirao-preto': typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
+  '/clinica-recuperacao-idosos-sorocaba': typeof ClinicaRecuperacaoIdososSorocabaRoute
+  '/clinica-recuperacao-idosos-vargem-grande-paulista': typeof ClinicaRecuperacaoIdososVargemGrandePaulistaRoute
   '/comunidade-terapeutica-masculina-ribeirao-preto': typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   '/contato': typeof ContatoRoute
   '/dependencia-medicamentos-tarja-preta-americo-brasiliense': typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  '/dependencia-medicamentos-tarja-preta-aracatuba': typeof DependenciaMedicamentosTarjaPretaAracatubaRoute
   '/dependencia-medicamentos-tarja-preta-araraquara': typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
+  '/dependencia-medicamentos-tarja-preta-bauru': typeof DependenciaMedicamentosTarjaPretaBauruRoute
   '/dependencia-medicamentos-tarja-preta-franca': typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   '/dependencia-medicamentos-tarja-preta-matao': typeof DependenciaMedicamentosTarjaPretaMataoRoute
   '/dependencia-medicamentos-tarja-preta-ribeirao-preto': typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
   '/dependencia-medicamentos-tarja-preta-rio-claro': typeof DependenciaMedicamentosTarjaPretaRioClaroRoute
   '/dependencia-medicamentos-tarja-preta-sao-carlos': typeof DependenciaMedicamentosTarjaPretaSaoCarlosRoute
+  '/dependencia-medicamentos-tarja-preta-sorocaba': typeof DependenciaMedicamentosTarjaPretaSorocabaRoute
+  '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista': typeof DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute
+  '/diagnostico-duplo-saude-mental-aracatuba': typeof DiagnosticoDuploSaudeMentalAracatubaRoute
   '/diagnostico-duplo-saude-mental-ribeirao-preto': typeof DiagnosticoDuploSaudeMentalRibeiraoPretoRoute
+  '/diagnostico-duplo-saude-mental-sorocaba': typeof DiagnosticoDuploSaudeMentalSorocabaRoute
+  '/diagnostico-duplo-saude-mental-vargem-grande-paulista': typeof DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute
   '/familia': typeof FamiliaRoute
   '/internacao-involuntaria-americo-brasiliense': typeof InternacaoInvoluntariaAmericoBrasilienseRoute
+  '/internacao-involuntaria-aracatuba': typeof InternacaoInvoluntariaAracatubaRoute
   '/internacao-involuntaria-araraquara': typeof InternacaoInvoluntariaAraraquaraRoute
+  '/internacao-involuntaria-bauru': typeof InternacaoInvoluntariaBauruRoute
   '/internacao-involuntaria-descalvado': typeof InternacaoInvoluntariaDescalvadoRoute
   '/internacao-involuntaria-franca': typeof InternacaoInvoluntariaFrancaRoute
   '/internacao-involuntaria-ibate': typeof InternacaoInvoluntariaIbateRoute
@@ -1570,17 +2023,23 @@ export interface FileRoutesById {
   '/internacao-involuntaria-ribeirao-preto': typeof InternacaoInvoluntariaRibeiraoPretoRoute
   '/internacao-involuntaria-rio-claro': typeof InternacaoInvoluntariaRioClaroRoute
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
+  '/internacao-involuntaria-sorocaba': typeof InternacaoInvoluntariaSorocabaRoute
   '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
+  '/internacao-involuntaria-vargem-grande-paulista': typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   '/internacao-voluntaria-americo-brasiliense': typeof InternacaoVoluntariaAmericoBrasilienseRoute
+  '/internacao-voluntaria-aracatuba': typeof InternacaoVoluntariaAracatubaRoute
   '/internacao-voluntaria-araraquara': typeof InternacaoVoluntariaAraraquaraRoute
+  '/internacao-voluntaria-bauru': typeof InternacaoVoluntariaBauruRoute
   '/internacao-voluntaria-e-involuntaria': typeof InternacaoVoluntariaEInvoluntariaRoute
   '/internacao-voluntaria-franca': typeof InternacaoVoluntariaFrancaRoute
   '/internacao-voluntaria-matao': typeof InternacaoVoluntariaMataoRoute
   '/internacao-voluntaria-ribeirao-preto': typeof InternacaoVoluntariaRibeiraoPretoRoute
   '/internacao-voluntaria-rio-claro': typeof InternacaoVoluntariaRioClaroRoute
   '/internacao-voluntaria-sao-carlos': typeof InternacaoVoluntariaSaoCarlosRoute
+  '/internacao-voluntaria-sorocaba': typeof InternacaoVoluntariaSorocabaRoute
+  '/internacao-voluntaria-vargem-grande-paulista': typeof InternacaoVoluntariaVargemGrandePaulistaRoute
   '/lp-acolhimento-familia': typeof LpAcolhimentoFamiliaRoute
   '/lp-ajuda-jogos-apostas': typeof LpAjudaJogosApostasRoute
   '/lp-americo-brasiliense': typeof LpAmericoBrasilienseRoute
@@ -1606,7 +2065,9 @@ export interface FileRoutesById {
   '/lp-taquaritinga': typeof LpTaquaritingaRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/resgate-remocao-americo-brasiliense': typeof ResgateRemocaoAmericoBrasilienseRoute
+  '/resgate-remocao-aracatuba': typeof ResgateRemocaoAracatubaRoute
   '/resgate-remocao-araraquara': typeof ResgateRemocaoAraraquaraRoute
+  '/resgate-remocao-bauru': typeof ResgateRemocaoBauruRoute
   '/resgate-remocao-descalvado': typeof ResgateRemocaoDescalvadoRoute
   '/resgate-remocao-franca': typeof ResgateRemocaoFrancaRoute
   '/resgate-remocao-ibate': typeof ResgateRemocaoIbateRoute
@@ -1618,42 +2079,58 @@ export interface FileRoutesById {
   '/resgate-remocao-ribeirao-preto': typeof ResgateRemocaoRibeiraoPretoRoute
   '/resgate-remocao-rio-claro': typeof ResgateRemocaoRioClaroRoute
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
+  '/resgate-remocao-sorocaba': typeof ResgateRemocaoSorocabaRoute
   '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
+  '/resgate-remocao-vargem-grande-paulista': typeof ResgateRemocaoVargemGrandePaulistaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
   '/transparencia': typeof TransparenciaRoute
   '/tratamento': typeof TratamentoRoute
   '/tratamento-alcoolismo-americo-brasiliense': typeof TratamentoAlcoolismoAmericoBrasilienseRoute
+  '/tratamento-alcoolismo-aracatuba': typeof TratamentoAlcoolismoAracatubaRoute
   '/tratamento-alcoolismo-araraquara': typeof TratamentoAlcoolismoAraraquaraRoute
+  '/tratamento-alcoolismo-bauru': typeof TratamentoAlcoolismoBauruRoute
   '/tratamento-alcoolismo-franca': typeof TratamentoAlcoolismoFrancaRoute
   '/tratamento-alcoolismo-matao': typeof TratamentoAlcoolismoMataoRoute
   '/tratamento-alcoolismo-ribeirao-preto': typeof TratamentoAlcoolismoRibeiraoPretoRoute
   '/tratamento-alcoolismo-rio-claro': typeof TratamentoAlcoolismoRioClaroRoute
   '/tratamento-alcoolismo-sao-carlos': typeof TratamentoAlcoolismoSaoCarlosRoute
+  '/tratamento-alcoolismo-sorocaba': typeof TratamentoAlcoolismoSorocabaRoute
+  '/tratamento-alcoolismo-vargem-grande-paulista': typeof TratamentoAlcoolismoVargemGrandePaulistaRoute
   '/tratamento-cocaina-crack-americo-brasiliense': typeof TratamentoCocainaCrackAmericoBrasilienseRoute
+  '/tratamento-cocaina-crack-aracatuba': typeof TratamentoCocainaCrackAracatubaRoute
   '/tratamento-cocaina-crack-araraquara': typeof TratamentoCocainaCrackAraraquaraRoute
+  '/tratamento-cocaina-crack-bauru': typeof TratamentoCocainaCrackBauruRoute
   '/tratamento-cocaina-crack-franca': typeof TratamentoCocainaCrackFrancaRoute
   '/tratamento-cocaina-crack-matao': typeof TratamentoCocainaCrackMataoRoute
   '/tratamento-cocaina-crack-ribeirao-preto': typeof TratamentoCocainaCrackRibeiraoPretoRoute
   '/tratamento-cocaina-crack-rio-claro': typeof TratamentoCocainaCrackRioClaroRoute
   '/tratamento-cocaina-crack-sao-carlos': typeof TratamentoCocainaCrackSaoCarlosRoute
+  '/tratamento-cocaina-crack-sorocaba': typeof TratamentoCocainaCrackSorocabaRoute
+  '/tratamento-cocaina-crack-vargem-grande-paulista': typeof TratamentoCocainaCrackVargemGrandePaulistaRoute
   '/tratamento-dependencia-alcool-trabalhadores-matao': typeof TratamentoDependenciaAlcoolTrabalhadoresMataoRoute
   '/tratamento-dependencia-jovens-americo-brasiliense': typeof TratamentoDependenciaJovensAmericoBrasilienseRoute
+  '/tratamento-dependencia-jovens-aracatuba': typeof TratamentoDependenciaJovensAracatubaRoute
   '/tratamento-dependencia-jovens-franca': typeof TratamentoDependenciaJovensFrancaRoute
   '/tratamento-dependencia-jovens-matao': typeof TratamentoDependenciaJovensMataoRoute
   '/tratamento-dependencia-jovens-ribeirao-preto': typeof TratamentoDependenciaJovensRibeiraoPretoRoute
   '/tratamento-dependencia-jovens-rio-claro': typeof TratamentoDependenciaJovensRioClaroRoute
   '/tratamento-dependencia-jovens-sao-carlos': typeof TratamentoDependenciaJovensSaoCarlosRoute
+  '/tratamento-dependencia-jovens-sorocaba': typeof TratamentoDependenciaJovensSorocabaRoute
+  '/tratamento-dependencia-jovens-vargem-grande-paulista': typeof TratamentoDependenciaJovensVargemGrandePaulistaRoute
   '/tratamento-dependencia-trabalhadores-ribeirao-preto': typeof TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute
   '/tratamento-dependentes-idosos-americo-brasiliense': typeof TratamentoDependentesIdososAmericoBrasilienseRoute
   '/tratamento-jogos-compulsivos-apostas': typeof TratamentoJogosCompulsivosApostasRoute
   '/tratamento-jogos-compulsivos-apostas-americo-brasiliense': typeof TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute
+  '/tratamento-jogos-compulsivos-apostas-aracatuba': typeof TratamentoJogosCompulsivosApostasAracatubaRoute
   '/tratamento-jogos-compulsivos-apostas-araraquara': typeof TratamentoJogosCompulsivosApostasAraraquaraRoute
   '/tratamento-jogos-compulsivos-apostas-franca': typeof TratamentoJogosCompulsivosApostasFrancaRoute
   '/tratamento-jogos-compulsivos-apostas-matao': typeof TratamentoJogosCompulsivosApostasMataoRoute
   '/tratamento-jogos-compulsivos-apostas-ribeirao-preto': typeof TratamentoJogosCompulsivosApostasRibeiraoPretoRoute
   '/tratamento-jogos-compulsivos-apostas-rio-claro': typeof TratamentoJogosCompulsivosApostasRioClaroRoute
   '/tratamento-jogos-compulsivos-apostas-sao-carlos': typeof TratamentoJogosCompulsivosApostasSaoCarlosRoute
+  '/tratamento-jogos-compulsivos-apostas-sorocaba': typeof TratamentoJogosCompulsivosApostasSorocabaRoute
+  '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista': typeof TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute
   '/videos': typeof VideosRoute
   '/api/chat': typeof ApiChatRoute
   '/blog/alcoolismo-quando-o-consumo-se-torna-um-problema': typeof BlogAlcoolismoQuandoOConsumoSeTornaUmProblemaRoute
@@ -1682,6 +2159,7 @@ export interface FileRouteTypes {
     | '/cidades'
     | '/clinica-de-reabilitacao'
     | '/clinica-de-recuperacao-em-americo-brasiliense-sp'
+    | '/clinica-de-recuperacao-em-aracatuba-sp'
     | '/clinica-de-recuperacao-em-araraquara'
     | '/clinica-de-recuperacao-em-araraquara-sp'
     | '/clinica-de-recuperacao-em-bauru-sp'
@@ -1696,14 +2174,22 @@ export interface FileRouteTypes {
     | '/clinica-de-recuperacao-em-ribeirao-preto-sp'
     | '/clinica-de-recuperacao-em-rio-claro-sp'
     | '/clinica-de-recuperacao-em-sao-carlos-sp'
+    | '/clinica-de-recuperacao-em-sorocaba-sp'
     | '/clinica-de-recuperacao-em-taquaritinga-sp'
+    | '/clinica-de-recuperacao-em-vargem-grande-paulista-sp'
+    | '/clinica-recuperacao-convenio-aracatuba'
     | '/clinica-recuperacao-convenio-araraquara'
+    | '/clinica-recuperacao-convenio-bauru'
     | '/clinica-recuperacao-convenio-franca'
     | '/clinica-recuperacao-convenio-ribeirao-preto'
     | '/clinica-recuperacao-convenio-rio-claro'
     | '/clinica-recuperacao-convenio-sao-carlos'
+    | '/clinica-recuperacao-convenio-sorocaba'
+    | '/clinica-recuperacao-convenio-vargem-grande-paulista'
     | '/clinica-recuperacao-feminina-americo-brasiliense'
+    | '/clinica-recuperacao-feminina-aracatuba'
     | '/clinica-recuperacao-feminina-araraquara'
+    | '/clinica-recuperacao-feminina-bauru'
     | '/clinica-recuperacao-feminina-descalvado'
     | '/clinica-recuperacao-feminina-franca'
     | '/clinica-recuperacao-feminina-ibate'
@@ -1715,24 +2201,39 @@ export interface FileRouteTypes {
     | '/clinica-recuperacao-feminina-ribeirao-preto'
     | '/clinica-recuperacao-feminina-rio-claro'
     | '/clinica-recuperacao-feminina-sao-carlos'
+    | '/clinica-recuperacao-feminina-sorocaba'
     | '/clinica-recuperacao-feminina-taquaritinga'
+    | '/clinica-recuperacao-feminina-vargem-grande-paulista'
     | '/clinica-recuperacao-idosos-americo-brasiliense'
+    | '/clinica-recuperacao-idosos-aracatuba'
     | '/clinica-recuperacao-idosos-araraquara'
+    | '/clinica-recuperacao-idosos-bauru'
     | '/clinica-recuperacao-idosos-matao'
     | '/clinica-recuperacao-idosos-ribeirao-preto'
+    | '/clinica-recuperacao-idosos-sorocaba'
+    | '/clinica-recuperacao-idosos-vargem-grande-paulista'
     | '/comunidade-terapeutica-masculina-ribeirao-preto'
     | '/contato'
     | '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+    | '/dependencia-medicamentos-tarja-preta-aracatuba'
     | '/dependencia-medicamentos-tarja-preta-araraquara'
+    | '/dependencia-medicamentos-tarja-preta-bauru'
     | '/dependencia-medicamentos-tarja-preta-franca'
     | '/dependencia-medicamentos-tarja-preta-matao'
     | '/dependencia-medicamentos-tarja-preta-ribeirao-preto'
     | '/dependencia-medicamentos-tarja-preta-rio-claro'
     | '/dependencia-medicamentos-tarja-preta-sao-carlos'
+    | '/dependencia-medicamentos-tarja-preta-sorocaba'
+    | '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista'
+    | '/diagnostico-duplo-saude-mental-aracatuba'
     | '/diagnostico-duplo-saude-mental-ribeirao-preto'
+    | '/diagnostico-duplo-saude-mental-sorocaba'
+    | '/diagnostico-duplo-saude-mental-vargem-grande-paulista'
     | '/familia'
     | '/internacao-involuntaria-americo-brasiliense'
+    | '/internacao-involuntaria-aracatuba'
     | '/internacao-involuntaria-araraquara'
+    | '/internacao-involuntaria-bauru'
     | '/internacao-involuntaria-descalvado'
     | '/internacao-involuntaria-franca'
     | '/internacao-involuntaria-ibate'
@@ -1744,17 +2245,23 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-involuntaria-sorocaba'
     | '/internacao-involuntaria-taquaritinga'
+    | '/internacao-involuntaria-vargem-grande-paulista'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
+    | '/internacao-voluntaria-aracatuba'
     | '/internacao-voluntaria-araraquara'
+    | '/internacao-voluntaria-bauru'
     | '/internacao-voluntaria-e-involuntaria'
     | '/internacao-voluntaria-franca'
     | '/internacao-voluntaria-matao'
     | '/internacao-voluntaria-ribeirao-preto'
     | '/internacao-voluntaria-rio-claro'
     | '/internacao-voluntaria-sao-carlos'
+    | '/internacao-voluntaria-sorocaba'
+    | '/internacao-voluntaria-vargem-grande-paulista'
     | '/lp-acolhimento-familia'
     | '/lp-ajuda-jogos-apostas'
     | '/lp-americo-brasiliense'
@@ -1780,7 +2287,9 @@ export interface FileRouteTypes {
     | '/lp-taquaritinga'
     | '/politica-de-privacidade'
     | '/resgate-remocao-americo-brasiliense'
+    | '/resgate-remocao-aracatuba'
     | '/resgate-remocao-araraquara'
+    | '/resgate-remocao-bauru'
     | '/resgate-remocao-descalvado'
     | '/resgate-remocao-franca'
     | '/resgate-remocao-ibate'
@@ -1792,42 +2301,58 @@ export interface FileRouteTypes {
     | '/resgate-remocao-ribeirao-preto'
     | '/resgate-remocao-rio-claro'
     | '/resgate-remocao-sao-carlos'
+    | '/resgate-remocao-sorocaba'
     | '/resgate-remocao-taquaritinga'
+    | '/resgate-remocao-vargem-grande-paulista'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
     | '/transparencia'
     | '/tratamento'
     | '/tratamento-alcoolismo-americo-brasiliense'
+    | '/tratamento-alcoolismo-aracatuba'
     | '/tratamento-alcoolismo-araraquara'
+    | '/tratamento-alcoolismo-bauru'
     | '/tratamento-alcoolismo-franca'
     | '/tratamento-alcoolismo-matao'
     | '/tratamento-alcoolismo-ribeirao-preto'
     | '/tratamento-alcoolismo-rio-claro'
     | '/tratamento-alcoolismo-sao-carlos'
+    | '/tratamento-alcoolismo-sorocaba'
+    | '/tratamento-alcoolismo-vargem-grande-paulista'
     | '/tratamento-cocaina-crack-americo-brasiliense'
+    | '/tratamento-cocaina-crack-aracatuba'
     | '/tratamento-cocaina-crack-araraquara'
+    | '/tratamento-cocaina-crack-bauru'
     | '/tratamento-cocaina-crack-franca'
     | '/tratamento-cocaina-crack-matao'
     | '/tratamento-cocaina-crack-ribeirao-preto'
     | '/tratamento-cocaina-crack-rio-claro'
     | '/tratamento-cocaina-crack-sao-carlos'
+    | '/tratamento-cocaina-crack-sorocaba'
+    | '/tratamento-cocaina-crack-vargem-grande-paulista'
     | '/tratamento-dependencia-alcool-trabalhadores-matao'
     | '/tratamento-dependencia-jovens-americo-brasiliense'
+    | '/tratamento-dependencia-jovens-aracatuba'
     | '/tratamento-dependencia-jovens-franca'
     | '/tratamento-dependencia-jovens-matao'
     | '/tratamento-dependencia-jovens-ribeirao-preto'
     | '/tratamento-dependencia-jovens-rio-claro'
     | '/tratamento-dependencia-jovens-sao-carlos'
+    | '/tratamento-dependencia-jovens-sorocaba'
+    | '/tratamento-dependencia-jovens-vargem-grande-paulista'
     | '/tratamento-dependencia-trabalhadores-ribeirao-preto'
     | '/tratamento-dependentes-idosos-americo-brasiliense'
     | '/tratamento-jogos-compulsivos-apostas'
     | '/tratamento-jogos-compulsivos-apostas-americo-brasiliense'
+    | '/tratamento-jogos-compulsivos-apostas-aracatuba'
     | '/tratamento-jogos-compulsivos-apostas-araraquara'
     | '/tratamento-jogos-compulsivos-apostas-franca'
     | '/tratamento-jogos-compulsivos-apostas-matao'
     | '/tratamento-jogos-compulsivos-apostas-ribeirao-preto'
     | '/tratamento-jogos-compulsivos-apostas-rio-claro'
     | '/tratamento-jogos-compulsivos-apostas-sao-carlos'
+    | '/tratamento-jogos-compulsivos-apostas-sorocaba'
+    | '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista'
     | '/videos'
     | '/api/chat'
     | '/blog/alcoolismo-quando-o-consumo-se-torna-um-problema'
@@ -1853,6 +2378,7 @@ export interface FileRouteTypes {
     | '/cidades'
     | '/clinica-de-reabilitacao'
     | '/clinica-de-recuperacao-em-americo-brasiliense-sp'
+    | '/clinica-de-recuperacao-em-aracatuba-sp'
     | '/clinica-de-recuperacao-em-araraquara'
     | '/clinica-de-recuperacao-em-araraquara-sp'
     | '/clinica-de-recuperacao-em-bauru-sp'
@@ -1867,14 +2393,22 @@ export interface FileRouteTypes {
     | '/clinica-de-recuperacao-em-ribeirao-preto-sp'
     | '/clinica-de-recuperacao-em-rio-claro-sp'
     | '/clinica-de-recuperacao-em-sao-carlos-sp'
+    | '/clinica-de-recuperacao-em-sorocaba-sp'
     | '/clinica-de-recuperacao-em-taquaritinga-sp'
+    | '/clinica-de-recuperacao-em-vargem-grande-paulista-sp'
+    | '/clinica-recuperacao-convenio-aracatuba'
     | '/clinica-recuperacao-convenio-araraquara'
+    | '/clinica-recuperacao-convenio-bauru'
     | '/clinica-recuperacao-convenio-franca'
     | '/clinica-recuperacao-convenio-ribeirao-preto'
     | '/clinica-recuperacao-convenio-rio-claro'
     | '/clinica-recuperacao-convenio-sao-carlos'
+    | '/clinica-recuperacao-convenio-sorocaba'
+    | '/clinica-recuperacao-convenio-vargem-grande-paulista'
     | '/clinica-recuperacao-feminina-americo-brasiliense'
+    | '/clinica-recuperacao-feminina-aracatuba'
     | '/clinica-recuperacao-feminina-araraquara'
+    | '/clinica-recuperacao-feminina-bauru'
     | '/clinica-recuperacao-feminina-descalvado'
     | '/clinica-recuperacao-feminina-franca'
     | '/clinica-recuperacao-feminina-ibate'
@@ -1886,24 +2420,39 @@ export interface FileRouteTypes {
     | '/clinica-recuperacao-feminina-ribeirao-preto'
     | '/clinica-recuperacao-feminina-rio-claro'
     | '/clinica-recuperacao-feminina-sao-carlos'
+    | '/clinica-recuperacao-feminina-sorocaba'
     | '/clinica-recuperacao-feminina-taquaritinga'
+    | '/clinica-recuperacao-feminina-vargem-grande-paulista'
     | '/clinica-recuperacao-idosos-americo-brasiliense'
+    | '/clinica-recuperacao-idosos-aracatuba'
     | '/clinica-recuperacao-idosos-araraquara'
+    | '/clinica-recuperacao-idosos-bauru'
     | '/clinica-recuperacao-idosos-matao'
     | '/clinica-recuperacao-idosos-ribeirao-preto'
+    | '/clinica-recuperacao-idosos-sorocaba'
+    | '/clinica-recuperacao-idosos-vargem-grande-paulista'
     | '/comunidade-terapeutica-masculina-ribeirao-preto'
     | '/contato'
     | '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+    | '/dependencia-medicamentos-tarja-preta-aracatuba'
     | '/dependencia-medicamentos-tarja-preta-araraquara'
+    | '/dependencia-medicamentos-tarja-preta-bauru'
     | '/dependencia-medicamentos-tarja-preta-franca'
     | '/dependencia-medicamentos-tarja-preta-matao'
     | '/dependencia-medicamentos-tarja-preta-ribeirao-preto'
     | '/dependencia-medicamentos-tarja-preta-rio-claro'
     | '/dependencia-medicamentos-tarja-preta-sao-carlos'
+    | '/dependencia-medicamentos-tarja-preta-sorocaba'
+    | '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista'
+    | '/diagnostico-duplo-saude-mental-aracatuba'
     | '/diagnostico-duplo-saude-mental-ribeirao-preto'
+    | '/diagnostico-duplo-saude-mental-sorocaba'
+    | '/diagnostico-duplo-saude-mental-vargem-grande-paulista'
     | '/familia'
     | '/internacao-involuntaria-americo-brasiliense'
+    | '/internacao-involuntaria-aracatuba'
     | '/internacao-involuntaria-araraquara'
+    | '/internacao-involuntaria-bauru'
     | '/internacao-involuntaria-descalvado'
     | '/internacao-involuntaria-franca'
     | '/internacao-involuntaria-ibate'
@@ -1915,17 +2464,23 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-involuntaria-sorocaba'
     | '/internacao-involuntaria-taquaritinga'
+    | '/internacao-involuntaria-vargem-grande-paulista'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
+    | '/internacao-voluntaria-aracatuba'
     | '/internacao-voluntaria-araraquara'
+    | '/internacao-voluntaria-bauru'
     | '/internacao-voluntaria-e-involuntaria'
     | '/internacao-voluntaria-franca'
     | '/internacao-voluntaria-matao'
     | '/internacao-voluntaria-ribeirao-preto'
     | '/internacao-voluntaria-rio-claro'
     | '/internacao-voluntaria-sao-carlos'
+    | '/internacao-voluntaria-sorocaba'
+    | '/internacao-voluntaria-vargem-grande-paulista'
     | '/lp-acolhimento-familia'
     | '/lp-ajuda-jogos-apostas'
     | '/lp-americo-brasiliense'
@@ -1951,7 +2506,9 @@ export interface FileRouteTypes {
     | '/lp-taquaritinga'
     | '/politica-de-privacidade'
     | '/resgate-remocao-americo-brasiliense'
+    | '/resgate-remocao-aracatuba'
     | '/resgate-remocao-araraquara'
+    | '/resgate-remocao-bauru'
     | '/resgate-remocao-descalvado'
     | '/resgate-remocao-franca'
     | '/resgate-remocao-ibate'
@@ -1963,42 +2520,58 @@ export interface FileRouteTypes {
     | '/resgate-remocao-ribeirao-preto'
     | '/resgate-remocao-rio-claro'
     | '/resgate-remocao-sao-carlos'
+    | '/resgate-remocao-sorocaba'
     | '/resgate-remocao-taquaritinga'
+    | '/resgate-remocao-vargem-grande-paulista'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
     | '/transparencia'
     | '/tratamento'
     | '/tratamento-alcoolismo-americo-brasiliense'
+    | '/tratamento-alcoolismo-aracatuba'
     | '/tratamento-alcoolismo-araraquara'
+    | '/tratamento-alcoolismo-bauru'
     | '/tratamento-alcoolismo-franca'
     | '/tratamento-alcoolismo-matao'
     | '/tratamento-alcoolismo-ribeirao-preto'
     | '/tratamento-alcoolismo-rio-claro'
     | '/tratamento-alcoolismo-sao-carlos'
+    | '/tratamento-alcoolismo-sorocaba'
+    | '/tratamento-alcoolismo-vargem-grande-paulista'
     | '/tratamento-cocaina-crack-americo-brasiliense'
+    | '/tratamento-cocaina-crack-aracatuba'
     | '/tratamento-cocaina-crack-araraquara'
+    | '/tratamento-cocaina-crack-bauru'
     | '/tratamento-cocaina-crack-franca'
     | '/tratamento-cocaina-crack-matao'
     | '/tratamento-cocaina-crack-ribeirao-preto'
     | '/tratamento-cocaina-crack-rio-claro'
     | '/tratamento-cocaina-crack-sao-carlos'
+    | '/tratamento-cocaina-crack-sorocaba'
+    | '/tratamento-cocaina-crack-vargem-grande-paulista'
     | '/tratamento-dependencia-alcool-trabalhadores-matao'
     | '/tratamento-dependencia-jovens-americo-brasiliense'
+    | '/tratamento-dependencia-jovens-aracatuba'
     | '/tratamento-dependencia-jovens-franca'
     | '/tratamento-dependencia-jovens-matao'
     | '/tratamento-dependencia-jovens-ribeirao-preto'
     | '/tratamento-dependencia-jovens-rio-claro'
     | '/tratamento-dependencia-jovens-sao-carlos'
+    | '/tratamento-dependencia-jovens-sorocaba'
+    | '/tratamento-dependencia-jovens-vargem-grande-paulista'
     | '/tratamento-dependencia-trabalhadores-ribeirao-preto'
     | '/tratamento-dependentes-idosos-americo-brasiliense'
     | '/tratamento-jogos-compulsivos-apostas'
     | '/tratamento-jogos-compulsivos-apostas-americo-brasiliense'
+    | '/tratamento-jogos-compulsivos-apostas-aracatuba'
     | '/tratamento-jogos-compulsivos-apostas-araraquara'
     | '/tratamento-jogos-compulsivos-apostas-franca'
     | '/tratamento-jogos-compulsivos-apostas-matao'
     | '/tratamento-jogos-compulsivos-apostas-ribeirao-preto'
     | '/tratamento-jogos-compulsivos-apostas-rio-claro'
     | '/tratamento-jogos-compulsivos-apostas-sao-carlos'
+    | '/tratamento-jogos-compulsivos-apostas-sorocaba'
+    | '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista'
     | '/videos'
     | '/api/chat'
     | '/blog/alcoolismo-quando-o-consumo-se-torna-um-problema'
@@ -2025,6 +2598,7 @@ export interface FileRouteTypes {
     | '/cidades'
     | '/clinica-de-reabilitacao'
     | '/clinica-de-recuperacao-em-americo-brasiliense-sp'
+    | '/clinica-de-recuperacao-em-aracatuba-sp'
     | '/clinica-de-recuperacao-em-araraquara'
     | '/clinica-de-recuperacao-em-araraquara-sp'
     | '/clinica-de-recuperacao-em-bauru-sp'
@@ -2039,14 +2613,22 @@ export interface FileRouteTypes {
     | '/clinica-de-recuperacao-em-ribeirao-preto-sp'
     | '/clinica-de-recuperacao-em-rio-claro-sp'
     | '/clinica-de-recuperacao-em-sao-carlos-sp'
+    | '/clinica-de-recuperacao-em-sorocaba-sp'
     | '/clinica-de-recuperacao-em-taquaritinga-sp'
+    | '/clinica-de-recuperacao-em-vargem-grande-paulista-sp'
+    | '/clinica-recuperacao-convenio-aracatuba'
     | '/clinica-recuperacao-convenio-araraquara'
+    | '/clinica-recuperacao-convenio-bauru'
     | '/clinica-recuperacao-convenio-franca'
     | '/clinica-recuperacao-convenio-ribeirao-preto'
     | '/clinica-recuperacao-convenio-rio-claro'
     | '/clinica-recuperacao-convenio-sao-carlos'
+    | '/clinica-recuperacao-convenio-sorocaba'
+    | '/clinica-recuperacao-convenio-vargem-grande-paulista'
     | '/clinica-recuperacao-feminina-americo-brasiliense'
+    | '/clinica-recuperacao-feminina-aracatuba'
     | '/clinica-recuperacao-feminina-araraquara'
+    | '/clinica-recuperacao-feminina-bauru'
     | '/clinica-recuperacao-feminina-descalvado'
     | '/clinica-recuperacao-feminina-franca'
     | '/clinica-recuperacao-feminina-ibate'
@@ -2058,24 +2640,39 @@ export interface FileRouteTypes {
     | '/clinica-recuperacao-feminina-ribeirao-preto'
     | '/clinica-recuperacao-feminina-rio-claro'
     | '/clinica-recuperacao-feminina-sao-carlos'
+    | '/clinica-recuperacao-feminina-sorocaba'
     | '/clinica-recuperacao-feminina-taquaritinga'
+    | '/clinica-recuperacao-feminina-vargem-grande-paulista'
     | '/clinica-recuperacao-idosos-americo-brasiliense'
+    | '/clinica-recuperacao-idosos-aracatuba'
     | '/clinica-recuperacao-idosos-araraquara'
+    | '/clinica-recuperacao-idosos-bauru'
     | '/clinica-recuperacao-idosos-matao'
     | '/clinica-recuperacao-idosos-ribeirao-preto'
+    | '/clinica-recuperacao-idosos-sorocaba'
+    | '/clinica-recuperacao-idosos-vargem-grande-paulista'
     | '/comunidade-terapeutica-masculina-ribeirao-preto'
     | '/contato'
     | '/dependencia-medicamentos-tarja-preta-americo-brasiliense'
+    | '/dependencia-medicamentos-tarja-preta-aracatuba'
     | '/dependencia-medicamentos-tarja-preta-araraquara'
+    | '/dependencia-medicamentos-tarja-preta-bauru'
     | '/dependencia-medicamentos-tarja-preta-franca'
     | '/dependencia-medicamentos-tarja-preta-matao'
     | '/dependencia-medicamentos-tarja-preta-ribeirao-preto'
     | '/dependencia-medicamentos-tarja-preta-rio-claro'
     | '/dependencia-medicamentos-tarja-preta-sao-carlos'
+    | '/dependencia-medicamentos-tarja-preta-sorocaba'
+    | '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista'
+    | '/diagnostico-duplo-saude-mental-aracatuba'
     | '/diagnostico-duplo-saude-mental-ribeirao-preto'
+    | '/diagnostico-duplo-saude-mental-sorocaba'
+    | '/diagnostico-duplo-saude-mental-vargem-grande-paulista'
     | '/familia'
     | '/internacao-involuntaria-americo-brasiliense'
+    | '/internacao-involuntaria-aracatuba'
     | '/internacao-involuntaria-araraquara'
+    | '/internacao-involuntaria-bauru'
     | '/internacao-involuntaria-descalvado'
     | '/internacao-involuntaria-franca'
     | '/internacao-involuntaria-ibate'
@@ -2087,17 +2684,23 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-ribeirao-preto'
     | '/internacao-involuntaria-rio-claro'
     | '/internacao-involuntaria-sao-carlos'
+    | '/internacao-involuntaria-sorocaba'
     | '/internacao-involuntaria-taquaritinga'
+    | '/internacao-involuntaria-vargem-grande-paulista'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
     | '/internacao-voluntaria-americo-brasiliense'
+    | '/internacao-voluntaria-aracatuba'
     | '/internacao-voluntaria-araraquara'
+    | '/internacao-voluntaria-bauru'
     | '/internacao-voluntaria-e-involuntaria'
     | '/internacao-voluntaria-franca'
     | '/internacao-voluntaria-matao'
     | '/internacao-voluntaria-ribeirao-preto'
     | '/internacao-voluntaria-rio-claro'
     | '/internacao-voluntaria-sao-carlos'
+    | '/internacao-voluntaria-sorocaba'
+    | '/internacao-voluntaria-vargem-grande-paulista'
     | '/lp-acolhimento-familia'
     | '/lp-ajuda-jogos-apostas'
     | '/lp-americo-brasiliense'
@@ -2123,7 +2726,9 @@ export interface FileRouteTypes {
     | '/lp-taquaritinga'
     | '/politica-de-privacidade'
     | '/resgate-remocao-americo-brasiliense'
+    | '/resgate-remocao-aracatuba'
     | '/resgate-remocao-araraquara'
+    | '/resgate-remocao-bauru'
     | '/resgate-remocao-descalvado'
     | '/resgate-remocao-franca'
     | '/resgate-remocao-ibate'
@@ -2135,42 +2740,58 @@ export interface FileRouteTypes {
     | '/resgate-remocao-ribeirao-preto'
     | '/resgate-remocao-rio-claro'
     | '/resgate-remocao-sao-carlos'
+    | '/resgate-remocao-sorocaba'
     | '/resgate-remocao-taquaritinga'
+    | '/resgate-remocao-vargem-grande-paulista'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
     | '/transparencia'
     | '/tratamento'
     | '/tratamento-alcoolismo-americo-brasiliense'
+    | '/tratamento-alcoolismo-aracatuba'
     | '/tratamento-alcoolismo-araraquara'
+    | '/tratamento-alcoolismo-bauru'
     | '/tratamento-alcoolismo-franca'
     | '/tratamento-alcoolismo-matao'
     | '/tratamento-alcoolismo-ribeirao-preto'
     | '/tratamento-alcoolismo-rio-claro'
     | '/tratamento-alcoolismo-sao-carlos'
+    | '/tratamento-alcoolismo-sorocaba'
+    | '/tratamento-alcoolismo-vargem-grande-paulista'
     | '/tratamento-cocaina-crack-americo-brasiliense'
+    | '/tratamento-cocaina-crack-aracatuba'
     | '/tratamento-cocaina-crack-araraquara'
+    | '/tratamento-cocaina-crack-bauru'
     | '/tratamento-cocaina-crack-franca'
     | '/tratamento-cocaina-crack-matao'
     | '/tratamento-cocaina-crack-ribeirao-preto'
     | '/tratamento-cocaina-crack-rio-claro'
     | '/tratamento-cocaina-crack-sao-carlos'
+    | '/tratamento-cocaina-crack-sorocaba'
+    | '/tratamento-cocaina-crack-vargem-grande-paulista'
     | '/tratamento-dependencia-alcool-trabalhadores-matao'
     | '/tratamento-dependencia-jovens-americo-brasiliense'
+    | '/tratamento-dependencia-jovens-aracatuba'
     | '/tratamento-dependencia-jovens-franca'
     | '/tratamento-dependencia-jovens-matao'
     | '/tratamento-dependencia-jovens-ribeirao-preto'
     | '/tratamento-dependencia-jovens-rio-claro'
     | '/tratamento-dependencia-jovens-sao-carlos'
+    | '/tratamento-dependencia-jovens-sorocaba'
+    | '/tratamento-dependencia-jovens-vargem-grande-paulista'
     | '/tratamento-dependencia-trabalhadores-ribeirao-preto'
     | '/tratamento-dependentes-idosos-americo-brasiliense'
     | '/tratamento-jogos-compulsivos-apostas'
     | '/tratamento-jogos-compulsivos-apostas-americo-brasiliense'
+    | '/tratamento-jogos-compulsivos-apostas-aracatuba'
     | '/tratamento-jogos-compulsivos-apostas-araraquara'
     | '/tratamento-jogos-compulsivos-apostas-franca'
     | '/tratamento-jogos-compulsivos-apostas-matao'
     | '/tratamento-jogos-compulsivos-apostas-ribeirao-preto'
     | '/tratamento-jogos-compulsivos-apostas-rio-claro'
     | '/tratamento-jogos-compulsivos-apostas-sao-carlos'
+    | '/tratamento-jogos-compulsivos-apostas-sorocaba'
+    | '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista'
     | '/videos'
     | '/api/chat'
     | '/blog/alcoolismo-quando-o-consumo-se-torna-um-problema'
@@ -2198,6 +2819,7 @@ export interface RootRouteChildren {
   CidadesRoute: typeof CidadesRoute
   ClinicaDeReabilitacaoRoute: typeof ClinicaDeReabilitacaoRoute
   ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute: typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute
+  ClinicaDeRecuperacaoEmAracatubaSpRoute: typeof ClinicaDeRecuperacaoEmAracatubaSpRoute
   ClinicaDeRecuperacaoEmAraraquaraRoute: typeof ClinicaDeRecuperacaoEmAraraquaraRoute
   ClinicaDeRecuperacaoEmAraraquaraSpRoute: typeof ClinicaDeRecuperacaoEmAraraquaraSpRoute
   ClinicaDeRecuperacaoEmBauruSpRoute: typeof ClinicaDeRecuperacaoEmBauruSpRoute
@@ -2212,14 +2834,22 @@ export interface RootRouteChildren {
   ClinicaDeRecuperacaoEmRibeiraoPretoSpRoute: typeof ClinicaDeRecuperacaoEmRibeiraoPretoSpRoute
   ClinicaDeRecuperacaoEmRioClaroSpRoute: typeof ClinicaDeRecuperacaoEmRioClaroSpRoute
   ClinicaDeRecuperacaoEmSaoCarlosSpRoute: typeof ClinicaDeRecuperacaoEmSaoCarlosSpRoute
+  ClinicaDeRecuperacaoEmSorocabaSpRoute: typeof ClinicaDeRecuperacaoEmSorocabaSpRoute
   ClinicaDeRecuperacaoEmTaquaritingaSpRoute: typeof ClinicaDeRecuperacaoEmTaquaritingaSpRoute
+  ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute: typeof ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute
+  ClinicaRecuperacaoConvenioAracatubaRoute: typeof ClinicaRecuperacaoConvenioAracatubaRoute
   ClinicaRecuperacaoConvenioAraraquaraRoute: typeof ClinicaRecuperacaoConvenioAraraquaraRoute
+  ClinicaRecuperacaoConvenioBauruRoute: typeof ClinicaRecuperacaoConvenioBauruRoute
   ClinicaRecuperacaoConvenioFrancaRoute: typeof ClinicaRecuperacaoConvenioFrancaRoute
   ClinicaRecuperacaoConvenioRibeiraoPretoRoute: typeof ClinicaRecuperacaoConvenioRibeiraoPretoRoute
   ClinicaRecuperacaoConvenioRioClaroRoute: typeof ClinicaRecuperacaoConvenioRioClaroRoute
   ClinicaRecuperacaoConvenioSaoCarlosRoute: typeof ClinicaRecuperacaoConvenioSaoCarlosRoute
+  ClinicaRecuperacaoConvenioSorocabaRoute: typeof ClinicaRecuperacaoConvenioSorocabaRoute
+  ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute: typeof ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute
   ClinicaRecuperacaoFemininaAmericoBrasilienseRoute: typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRoute
+  ClinicaRecuperacaoFemininaAracatubaRoute: typeof ClinicaRecuperacaoFemininaAracatubaRoute
   ClinicaRecuperacaoFemininaAraraquaraRoute: typeof ClinicaRecuperacaoFemininaAraraquaraRoute
+  ClinicaRecuperacaoFemininaBauruRoute: typeof ClinicaRecuperacaoFemininaBauruRoute
   ClinicaRecuperacaoFemininaDescalvadoRoute: typeof ClinicaRecuperacaoFemininaDescalvadoRoute
   ClinicaRecuperacaoFemininaFrancaRoute: typeof ClinicaRecuperacaoFemininaFrancaRoute
   ClinicaRecuperacaoFemininaIbateRoute: typeof ClinicaRecuperacaoFemininaIbateRoute
@@ -2231,24 +2861,39 @@ export interface RootRouteChildren {
   ClinicaRecuperacaoFemininaRibeiraoPretoRoute: typeof ClinicaRecuperacaoFemininaRibeiraoPretoRoute
   ClinicaRecuperacaoFemininaRioClaroRoute: typeof ClinicaRecuperacaoFemininaRioClaroRoute
   ClinicaRecuperacaoFemininaSaoCarlosRoute: typeof ClinicaRecuperacaoFemininaSaoCarlosRoute
+  ClinicaRecuperacaoFemininaSorocabaRoute: typeof ClinicaRecuperacaoFemininaSorocabaRoute
   ClinicaRecuperacaoFemininaTaquaritingaRoute: typeof ClinicaRecuperacaoFemininaTaquaritingaRoute
+  ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute: typeof ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute
   ClinicaRecuperacaoIdososAmericoBrasilienseRoute: typeof ClinicaRecuperacaoIdososAmericoBrasilienseRoute
+  ClinicaRecuperacaoIdososAracatubaRoute: typeof ClinicaRecuperacaoIdososAracatubaRoute
   ClinicaRecuperacaoIdososAraraquaraRoute: typeof ClinicaRecuperacaoIdososAraraquaraRoute
+  ClinicaRecuperacaoIdososBauruRoute: typeof ClinicaRecuperacaoIdososBauruRoute
   ClinicaRecuperacaoIdososMataoRoute: typeof ClinicaRecuperacaoIdososMataoRoute
   ClinicaRecuperacaoIdososRibeiraoPretoRoute: typeof ClinicaRecuperacaoIdososRibeiraoPretoRoute
+  ClinicaRecuperacaoIdososSorocabaRoute: typeof ClinicaRecuperacaoIdososSorocabaRoute
+  ClinicaRecuperacaoIdososVargemGrandePaulistaRoute: typeof ClinicaRecuperacaoIdososVargemGrandePaulistaRoute
   ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute: typeof ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute
   ContatoRoute: typeof ContatoRoute
   DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute: typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute
+  DependenciaMedicamentosTarjaPretaAracatubaRoute: typeof DependenciaMedicamentosTarjaPretaAracatubaRoute
   DependenciaMedicamentosTarjaPretaAraraquaraRoute: typeof DependenciaMedicamentosTarjaPretaAraraquaraRoute
+  DependenciaMedicamentosTarjaPretaBauruRoute: typeof DependenciaMedicamentosTarjaPretaBauruRoute
   DependenciaMedicamentosTarjaPretaFrancaRoute: typeof DependenciaMedicamentosTarjaPretaFrancaRoute
   DependenciaMedicamentosTarjaPretaMataoRoute: typeof DependenciaMedicamentosTarjaPretaMataoRoute
   DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute: typeof DependenciaMedicamentosTarjaPretaRibeiraoPretoRoute
   DependenciaMedicamentosTarjaPretaRioClaroRoute: typeof DependenciaMedicamentosTarjaPretaRioClaroRoute
   DependenciaMedicamentosTarjaPretaSaoCarlosRoute: typeof DependenciaMedicamentosTarjaPretaSaoCarlosRoute
+  DependenciaMedicamentosTarjaPretaSorocabaRoute: typeof DependenciaMedicamentosTarjaPretaSorocabaRoute
+  DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute: typeof DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute
+  DiagnosticoDuploSaudeMentalAracatubaRoute: typeof DiagnosticoDuploSaudeMentalAracatubaRoute
   DiagnosticoDuploSaudeMentalRibeiraoPretoRoute: typeof DiagnosticoDuploSaudeMentalRibeiraoPretoRoute
+  DiagnosticoDuploSaudeMentalSorocabaRoute: typeof DiagnosticoDuploSaudeMentalSorocabaRoute
+  DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute: typeof DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute
   FamiliaRoute: typeof FamiliaRoute
   InternacaoInvoluntariaAmericoBrasilienseRoute: typeof InternacaoInvoluntariaAmericoBrasilienseRoute
+  InternacaoInvoluntariaAracatubaRoute: typeof InternacaoInvoluntariaAracatubaRoute
   InternacaoInvoluntariaAraraquaraRoute: typeof InternacaoInvoluntariaAraraquaraRoute
+  InternacaoInvoluntariaBauruRoute: typeof InternacaoInvoluntariaBauruRoute
   InternacaoInvoluntariaDescalvadoRoute: typeof InternacaoInvoluntariaDescalvadoRoute
   InternacaoInvoluntariaFrancaRoute: typeof InternacaoInvoluntariaFrancaRoute
   InternacaoInvoluntariaIbateRoute: typeof InternacaoInvoluntariaIbateRoute
@@ -2260,17 +2905,23 @@ export interface RootRouteChildren {
   InternacaoInvoluntariaRibeiraoPretoRoute: typeof InternacaoInvoluntariaRibeiraoPretoRoute
   InternacaoInvoluntariaRioClaroRoute: typeof InternacaoInvoluntariaRioClaroRoute
   InternacaoInvoluntariaSaoCarlosRoute: typeof InternacaoInvoluntariaSaoCarlosRoute
+  InternacaoInvoluntariaSorocabaRoute: typeof InternacaoInvoluntariaSorocabaRoute
   InternacaoInvoluntariaTaquaritingaRoute: typeof InternacaoInvoluntariaTaquaritingaRoute
+  InternacaoInvoluntariaVargemGrandePaulistaRoute: typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   InternacaoPsiquiatricaAraraquaraRoute: typeof InternacaoPsiquiatricaAraraquaraRoute
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute: typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
   InternacaoVoluntariaAmericoBrasilienseRoute: typeof InternacaoVoluntariaAmericoBrasilienseRoute
+  InternacaoVoluntariaAracatubaRoute: typeof InternacaoVoluntariaAracatubaRoute
   InternacaoVoluntariaAraraquaraRoute: typeof InternacaoVoluntariaAraraquaraRoute
+  InternacaoVoluntariaBauruRoute: typeof InternacaoVoluntariaBauruRoute
   InternacaoVoluntariaEInvoluntariaRoute: typeof InternacaoVoluntariaEInvoluntariaRoute
   InternacaoVoluntariaFrancaRoute: typeof InternacaoVoluntariaFrancaRoute
   InternacaoVoluntariaMataoRoute: typeof InternacaoVoluntariaMataoRoute
   InternacaoVoluntariaRibeiraoPretoRoute: typeof InternacaoVoluntariaRibeiraoPretoRoute
   InternacaoVoluntariaRioClaroRoute: typeof InternacaoVoluntariaRioClaroRoute
   InternacaoVoluntariaSaoCarlosRoute: typeof InternacaoVoluntariaSaoCarlosRoute
+  InternacaoVoluntariaSorocabaRoute: typeof InternacaoVoluntariaSorocabaRoute
+  InternacaoVoluntariaVargemGrandePaulistaRoute: typeof InternacaoVoluntariaVargemGrandePaulistaRoute
   LpAcolhimentoFamiliaRoute: typeof LpAcolhimentoFamiliaRoute
   LpAjudaJogosApostasRoute: typeof LpAjudaJogosApostasRoute
   LpAmericoBrasilienseRoute: typeof LpAmericoBrasilienseRoute
@@ -2296,7 +2947,9 @@ export interface RootRouteChildren {
   LpTaquaritingaRoute: typeof LpTaquaritingaRoute
   PoliticaDePrivacidadeRoute: typeof PoliticaDePrivacidadeRoute
   ResgateRemocaoAmericoBrasilienseRoute: typeof ResgateRemocaoAmericoBrasilienseRoute
+  ResgateRemocaoAracatubaRoute: typeof ResgateRemocaoAracatubaRoute
   ResgateRemocaoAraraquaraRoute: typeof ResgateRemocaoAraraquaraRoute
+  ResgateRemocaoBauruRoute: typeof ResgateRemocaoBauruRoute
   ResgateRemocaoDescalvadoRoute: typeof ResgateRemocaoDescalvadoRoute
   ResgateRemocaoFrancaRoute: typeof ResgateRemocaoFrancaRoute
   ResgateRemocaoIbateRoute: typeof ResgateRemocaoIbateRoute
@@ -2308,42 +2961,58 @@ export interface RootRouteChildren {
   ResgateRemocaoRibeiraoPretoRoute: typeof ResgateRemocaoRibeiraoPretoRoute
   ResgateRemocaoRioClaroRoute: typeof ResgateRemocaoRioClaroRoute
   ResgateRemocaoSaoCarlosRoute: typeof ResgateRemocaoSaoCarlosRoute
+  ResgateRemocaoSorocabaRoute: typeof ResgateRemocaoSorocabaRoute
   ResgateRemocaoTaquaritingaRoute: typeof ResgateRemocaoTaquaritingaRoute
+  ResgateRemocaoVargemGrandePaulistaRoute: typeof ResgateRemocaoVargemGrandePaulistaRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TermosDeAcolhimentoRoute: typeof TermosDeAcolhimentoRoute
   TransparenciaRoute: typeof TransparenciaRoute
   TratamentoRoute: typeof TratamentoRoute
   TratamentoAlcoolismoAmericoBrasilienseRoute: typeof TratamentoAlcoolismoAmericoBrasilienseRoute
+  TratamentoAlcoolismoAracatubaRoute: typeof TratamentoAlcoolismoAracatubaRoute
   TratamentoAlcoolismoAraraquaraRoute: typeof TratamentoAlcoolismoAraraquaraRoute
+  TratamentoAlcoolismoBauruRoute: typeof TratamentoAlcoolismoBauruRoute
   TratamentoAlcoolismoFrancaRoute: typeof TratamentoAlcoolismoFrancaRoute
   TratamentoAlcoolismoMataoRoute: typeof TratamentoAlcoolismoMataoRoute
   TratamentoAlcoolismoRibeiraoPretoRoute: typeof TratamentoAlcoolismoRibeiraoPretoRoute
   TratamentoAlcoolismoRioClaroRoute: typeof TratamentoAlcoolismoRioClaroRoute
   TratamentoAlcoolismoSaoCarlosRoute: typeof TratamentoAlcoolismoSaoCarlosRoute
+  TratamentoAlcoolismoSorocabaRoute: typeof TratamentoAlcoolismoSorocabaRoute
+  TratamentoAlcoolismoVargemGrandePaulistaRoute: typeof TratamentoAlcoolismoVargemGrandePaulistaRoute
   TratamentoCocainaCrackAmericoBrasilienseRoute: typeof TratamentoCocainaCrackAmericoBrasilienseRoute
+  TratamentoCocainaCrackAracatubaRoute: typeof TratamentoCocainaCrackAracatubaRoute
   TratamentoCocainaCrackAraraquaraRoute: typeof TratamentoCocainaCrackAraraquaraRoute
+  TratamentoCocainaCrackBauruRoute: typeof TratamentoCocainaCrackBauruRoute
   TratamentoCocainaCrackFrancaRoute: typeof TratamentoCocainaCrackFrancaRoute
   TratamentoCocainaCrackMataoRoute: typeof TratamentoCocainaCrackMataoRoute
   TratamentoCocainaCrackRibeiraoPretoRoute: typeof TratamentoCocainaCrackRibeiraoPretoRoute
   TratamentoCocainaCrackRioClaroRoute: typeof TratamentoCocainaCrackRioClaroRoute
   TratamentoCocainaCrackSaoCarlosRoute: typeof TratamentoCocainaCrackSaoCarlosRoute
+  TratamentoCocainaCrackSorocabaRoute: typeof TratamentoCocainaCrackSorocabaRoute
+  TratamentoCocainaCrackVargemGrandePaulistaRoute: typeof TratamentoCocainaCrackVargemGrandePaulistaRoute
   TratamentoDependenciaAlcoolTrabalhadoresMataoRoute: typeof TratamentoDependenciaAlcoolTrabalhadoresMataoRoute
   TratamentoDependenciaJovensAmericoBrasilienseRoute: typeof TratamentoDependenciaJovensAmericoBrasilienseRoute
+  TratamentoDependenciaJovensAracatubaRoute: typeof TratamentoDependenciaJovensAracatubaRoute
   TratamentoDependenciaJovensFrancaRoute: typeof TratamentoDependenciaJovensFrancaRoute
   TratamentoDependenciaJovensMataoRoute: typeof TratamentoDependenciaJovensMataoRoute
   TratamentoDependenciaJovensRibeiraoPretoRoute: typeof TratamentoDependenciaJovensRibeiraoPretoRoute
   TratamentoDependenciaJovensRioClaroRoute: typeof TratamentoDependenciaJovensRioClaroRoute
   TratamentoDependenciaJovensSaoCarlosRoute: typeof TratamentoDependenciaJovensSaoCarlosRoute
+  TratamentoDependenciaJovensSorocabaRoute: typeof TratamentoDependenciaJovensSorocabaRoute
+  TratamentoDependenciaJovensVargemGrandePaulistaRoute: typeof TratamentoDependenciaJovensVargemGrandePaulistaRoute
   TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute: typeof TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute
   TratamentoDependentesIdososAmericoBrasilienseRoute: typeof TratamentoDependentesIdososAmericoBrasilienseRoute
   TratamentoJogosCompulsivosApostasRoute: typeof TratamentoJogosCompulsivosApostasRoute
   TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute: typeof TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute
+  TratamentoJogosCompulsivosApostasAracatubaRoute: typeof TratamentoJogosCompulsivosApostasAracatubaRoute
   TratamentoJogosCompulsivosApostasAraraquaraRoute: typeof TratamentoJogosCompulsivosApostasAraraquaraRoute
   TratamentoJogosCompulsivosApostasFrancaRoute: typeof TratamentoJogosCompulsivosApostasFrancaRoute
   TratamentoJogosCompulsivosApostasMataoRoute: typeof TratamentoJogosCompulsivosApostasMataoRoute
   TratamentoJogosCompulsivosApostasRibeiraoPretoRoute: typeof TratamentoJogosCompulsivosApostasRibeiraoPretoRoute
   TratamentoJogosCompulsivosApostasRioClaroRoute: typeof TratamentoJogosCompulsivosApostasRioClaroRoute
   TratamentoJogosCompulsivosApostasSaoCarlosRoute: typeof TratamentoJogosCompulsivosApostasSaoCarlosRoute
+  TratamentoJogosCompulsivosApostasSorocabaRoute: typeof TratamentoJogosCompulsivosApostasSorocabaRoute
+  TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute: typeof TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute
   VideosRoute: typeof VideosRoute
   ApiChatRoute: typeof ApiChatRoute
 }
@@ -2397,6 +3066,13 @@ declare module '@tanstack/react-router' {
       path: '/clinica-de-recuperacao-em-americo-brasiliense-sp'
       fullPath: '/clinica-de-recuperacao-em-americo-brasiliense-sp'
       preLoaderRoute: typeof ClinicaDeRecuperacaoEmAmericoBrasilienseSpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-de-recuperacao-em-aracatuba-sp': {
+      id: '/clinica-de-recuperacao-em-aracatuba-sp'
+      path: '/clinica-de-recuperacao-em-aracatuba-sp'
+      fullPath: '/clinica-de-recuperacao-em-aracatuba-sp'
+      preLoaderRoute: typeof ClinicaDeRecuperacaoEmAracatubaSpRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-de-recuperacao-em-araraquara': {
@@ -2497,6 +3173,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaDeRecuperacaoEmSaoCarlosSpRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-de-recuperacao-em-sorocaba-sp': {
+      id: '/clinica-de-recuperacao-em-sorocaba-sp'
+      path: '/clinica-de-recuperacao-em-sorocaba-sp'
+      fullPath: '/clinica-de-recuperacao-em-sorocaba-sp'
+      preLoaderRoute: typeof ClinicaDeRecuperacaoEmSorocabaSpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-de-recuperacao-em-taquaritinga-sp': {
       id: '/clinica-de-recuperacao-em-taquaritinga-sp'
       path: '/clinica-de-recuperacao-em-taquaritinga-sp'
@@ -2504,11 +3187,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaDeRecuperacaoEmTaquaritingaSpRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-de-recuperacao-em-vargem-grande-paulista-sp': {
+      id: '/clinica-de-recuperacao-em-vargem-grande-paulista-sp'
+      path: '/clinica-de-recuperacao-em-vargem-grande-paulista-sp'
+      fullPath: '/clinica-de-recuperacao-em-vargem-grande-paulista-sp'
+      preLoaderRoute: typeof ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-convenio-aracatuba': {
+      id: '/clinica-recuperacao-convenio-aracatuba'
+      path: '/clinica-recuperacao-convenio-aracatuba'
+      fullPath: '/clinica-recuperacao-convenio-aracatuba'
+      preLoaderRoute: typeof ClinicaRecuperacaoConvenioAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-convenio-araraquara': {
       id: '/clinica-recuperacao-convenio-araraquara'
       path: '/clinica-recuperacao-convenio-araraquara'
       fullPath: '/clinica-recuperacao-convenio-araraquara'
       preLoaderRoute: typeof ClinicaRecuperacaoConvenioAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-convenio-bauru': {
+      id: '/clinica-recuperacao-convenio-bauru'
+      path: '/clinica-recuperacao-convenio-bauru'
+      fullPath: '/clinica-recuperacao-convenio-bauru'
+      preLoaderRoute: typeof ClinicaRecuperacaoConvenioBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-recuperacao-convenio-franca': {
@@ -2539,6 +3243,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaRecuperacaoConvenioSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-recuperacao-convenio-sorocaba': {
+      id: '/clinica-recuperacao-convenio-sorocaba'
+      path: '/clinica-recuperacao-convenio-sorocaba'
+      fullPath: '/clinica-recuperacao-convenio-sorocaba'
+      preLoaderRoute: typeof ClinicaRecuperacaoConvenioSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-convenio-vargem-grande-paulista': {
+      id: '/clinica-recuperacao-convenio-vargem-grande-paulista'
+      path: '/clinica-recuperacao-convenio-vargem-grande-paulista'
+      fullPath: '/clinica-recuperacao-convenio-vargem-grande-paulista'
+      preLoaderRoute: typeof ClinicaRecuperacaoConvenioVargemGrandePaulistaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-feminina-americo-brasiliense': {
       id: '/clinica-recuperacao-feminina-americo-brasiliense'
       path: '/clinica-recuperacao-feminina-americo-brasiliense'
@@ -2546,11 +3264,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-recuperacao-feminina-aracatuba': {
+      id: '/clinica-recuperacao-feminina-aracatuba'
+      path: '/clinica-recuperacao-feminina-aracatuba'
+      fullPath: '/clinica-recuperacao-feminina-aracatuba'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-feminina-araraquara': {
       id: '/clinica-recuperacao-feminina-araraquara'
       path: '/clinica-recuperacao-feminina-araraquara'
       fullPath: '/clinica-recuperacao-feminina-araraquara'
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-feminina-bauru': {
+      id: '/clinica-recuperacao-feminina-bauru'
+      path: '/clinica-recuperacao-feminina-bauru'
+      fullPath: '/clinica-recuperacao-feminina-bauru'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-recuperacao-feminina-descalvado': {
@@ -2630,11 +3362,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-recuperacao-feminina-sorocaba': {
+      id: '/clinica-recuperacao-feminina-sorocaba'
+      path: '/clinica-recuperacao-feminina-sorocaba'
+      fullPath: '/clinica-recuperacao-feminina-sorocaba'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-feminina-taquaritinga': {
       id: '/clinica-recuperacao-feminina-taquaritinga'
       path: '/clinica-recuperacao-feminina-taquaritinga'
       fullPath: '/clinica-recuperacao-feminina-taquaritinga'
       preLoaderRoute: typeof ClinicaRecuperacaoFemininaTaquaritingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-feminina-vargem-grande-paulista': {
+      id: '/clinica-recuperacao-feminina-vargem-grande-paulista'
+      path: '/clinica-recuperacao-feminina-vargem-grande-paulista'
+      fullPath: '/clinica-recuperacao-feminina-vargem-grande-paulista'
+      preLoaderRoute: typeof ClinicaRecuperacaoFemininaVargemGrandePaulistaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-recuperacao-idosos-americo-brasiliense': {
@@ -2644,11 +3390,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClinicaRecuperacaoIdososAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clinica-recuperacao-idosos-aracatuba': {
+      id: '/clinica-recuperacao-idosos-aracatuba'
+      path: '/clinica-recuperacao-idosos-aracatuba'
+      fullPath: '/clinica-recuperacao-idosos-aracatuba'
+      preLoaderRoute: typeof ClinicaRecuperacaoIdososAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/clinica-recuperacao-idosos-araraquara': {
       id: '/clinica-recuperacao-idosos-araraquara'
       path: '/clinica-recuperacao-idosos-araraquara'
       fullPath: '/clinica-recuperacao-idosos-araraquara'
       preLoaderRoute: typeof ClinicaRecuperacaoIdososAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-idosos-bauru': {
+      id: '/clinica-recuperacao-idosos-bauru'
+      path: '/clinica-recuperacao-idosos-bauru'
+      fullPath: '/clinica-recuperacao-idosos-bauru'
+      preLoaderRoute: typeof ClinicaRecuperacaoIdososBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/clinica-recuperacao-idosos-matao': {
@@ -2663,6 +3423,20 @@ declare module '@tanstack/react-router' {
       path: '/clinica-recuperacao-idosos-ribeirao-preto'
       fullPath: '/clinica-recuperacao-idosos-ribeirao-preto'
       preLoaderRoute: typeof ClinicaRecuperacaoIdososRibeiraoPretoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-idosos-sorocaba': {
+      id: '/clinica-recuperacao-idosos-sorocaba'
+      path: '/clinica-recuperacao-idosos-sorocaba'
+      fullPath: '/clinica-recuperacao-idosos-sorocaba'
+      preLoaderRoute: typeof ClinicaRecuperacaoIdososSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clinica-recuperacao-idosos-vargem-grande-paulista': {
+      id: '/clinica-recuperacao-idosos-vargem-grande-paulista'
+      path: '/clinica-recuperacao-idosos-vargem-grande-paulista'
+      fullPath: '/clinica-recuperacao-idosos-vargem-grande-paulista'
+      preLoaderRoute: typeof ClinicaRecuperacaoIdososVargemGrandePaulistaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/comunidade-terapeutica-masculina-ribeirao-preto': {
@@ -2686,11 +3460,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dependencia-medicamentos-tarja-preta-aracatuba': {
+      id: '/dependencia-medicamentos-tarja-preta-aracatuba'
+      path: '/dependencia-medicamentos-tarja-preta-aracatuba'
+      fullPath: '/dependencia-medicamentos-tarja-preta-aracatuba'
+      preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/dependencia-medicamentos-tarja-preta-araraquara': {
       id: '/dependencia-medicamentos-tarja-preta-araraquara'
       path: '/dependencia-medicamentos-tarja-preta-araraquara'
       fullPath: '/dependencia-medicamentos-tarja-preta-araraquara'
       preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dependencia-medicamentos-tarja-preta-bauru': {
+      id: '/dependencia-medicamentos-tarja-preta-bauru'
+      path: '/dependencia-medicamentos-tarja-preta-bauru'
+      fullPath: '/dependencia-medicamentos-tarja-preta-bauru'
+      preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/dependencia-medicamentos-tarja-preta-franca': {
@@ -2728,11 +3516,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dependencia-medicamentos-tarja-preta-sorocaba': {
+      id: '/dependencia-medicamentos-tarja-preta-sorocaba'
+      path: '/dependencia-medicamentos-tarja-preta-sorocaba'
+      fullPath: '/dependencia-medicamentos-tarja-preta-sorocaba'
+      preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista': {
+      id: '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista'
+      path: '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista'
+      fullPath: '/dependencia-medicamentos-tarja-preta-vargem-grande-paulista'
+      preLoaderRoute: typeof DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/diagnostico-duplo-saude-mental-aracatuba': {
+      id: '/diagnostico-duplo-saude-mental-aracatuba'
+      path: '/diagnostico-duplo-saude-mental-aracatuba'
+      fullPath: '/diagnostico-duplo-saude-mental-aracatuba'
+      preLoaderRoute: typeof DiagnosticoDuploSaudeMentalAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/diagnostico-duplo-saude-mental-ribeirao-preto': {
       id: '/diagnostico-duplo-saude-mental-ribeirao-preto'
       path: '/diagnostico-duplo-saude-mental-ribeirao-preto'
       fullPath: '/diagnostico-duplo-saude-mental-ribeirao-preto'
       preLoaderRoute: typeof DiagnosticoDuploSaudeMentalRibeiraoPretoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/diagnostico-duplo-saude-mental-sorocaba': {
+      id: '/diagnostico-duplo-saude-mental-sorocaba'
+      path: '/diagnostico-duplo-saude-mental-sorocaba'
+      fullPath: '/diagnostico-duplo-saude-mental-sorocaba'
+      preLoaderRoute: typeof DiagnosticoDuploSaudeMentalSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/diagnostico-duplo-saude-mental-vargem-grande-paulista': {
+      id: '/diagnostico-duplo-saude-mental-vargem-grande-paulista'
+      path: '/diagnostico-duplo-saude-mental-vargem-grande-paulista'
+      fullPath: '/diagnostico-duplo-saude-mental-vargem-grande-paulista'
+      preLoaderRoute: typeof DiagnosticoDuploSaudeMentalVargemGrandePaulistaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/familia': {
@@ -2749,11 +3572,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternacaoInvoluntariaAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/internacao-involuntaria-aracatuba': {
+      id: '/internacao-involuntaria-aracatuba'
+      path: '/internacao-involuntaria-aracatuba'
+      fullPath: '/internacao-involuntaria-aracatuba'
+      preLoaderRoute: typeof InternacaoInvoluntariaAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/internacao-involuntaria-araraquara': {
       id: '/internacao-involuntaria-araraquara'
       path: '/internacao-involuntaria-araraquara'
       fullPath: '/internacao-involuntaria-araraquara'
       preLoaderRoute: typeof InternacaoInvoluntariaAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-involuntaria-bauru': {
+      id: '/internacao-involuntaria-bauru'
+      path: '/internacao-involuntaria-bauru'
+      fullPath: '/internacao-involuntaria-bauru'
+      preLoaderRoute: typeof InternacaoInvoluntariaBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/internacao-involuntaria-descalvado': {
@@ -2833,11 +3670,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternacaoInvoluntariaSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/internacao-involuntaria-sorocaba': {
+      id: '/internacao-involuntaria-sorocaba'
+      path: '/internacao-involuntaria-sorocaba'
+      fullPath: '/internacao-involuntaria-sorocaba'
+      preLoaderRoute: typeof InternacaoInvoluntariaSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/internacao-involuntaria-taquaritinga': {
       id: '/internacao-involuntaria-taquaritinga'
       path: '/internacao-involuntaria-taquaritinga'
       fullPath: '/internacao-involuntaria-taquaritinga'
       preLoaderRoute: typeof InternacaoInvoluntariaTaquaritingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-involuntaria-vargem-grande-paulista': {
+      id: '/internacao-involuntaria-vargem-grande-paulista'
+      path: '/internacao-involuntaria-vargem-grande-paulista'
+      fullPath: '/internacao-involuntaria-vargem-grande-paulista'
+      preLoaderRoute: typeof InternacaoInvoluntariaVargemGrandePaulistaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/internacao-psiquiatrica-araraquara': {
@@ -2861,11 +3712,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternacaoVoluntariaAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/internacao-voluntaria-aracatuba': {
+      id: '/internacao-voluntaria-aracatuba'
+      path: '/internacao-voluntaria-aracatuba'
+      fullPath: '/internacao-voluntaria-aracatuba'
+      preLoaderRoute: typeof InternacaoVoluntariaAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/internacao-voluntaria-araraquara': {
       id: '/internacao-voluntaria-araraquara'
       path: '/internacao-voluntaria-araraquara'
       fullPath: '/internacao-voluntaria-araraquara'
       preLoaderRoute: typeof InternacaoVoluntariaAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-voluntaria-bauru': {
+      id: '/internacao-voluntaria-bauru'
+      path: '/internacao-voluntaria-bauru'
+      fullPath: '/internacao-voluntaria-bauru'
+      preLoaderRoute: typeof InternacaoVoluntariaBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/internacao-voluntaria-e-involuntaria': {
@@ -2908,6 +3773,20 @@ declare module '@tanstack/react-router' {
       path: '/internacao-voluntaria-sao-carlos'
       fullPath: '/internacao-voluntaria-sao-carlos'
       preLoaderRoute: typeof InternacaoVoluntariaSaoCarlosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-voluntaria-sorocaba': {
+      id: '/internacao-voluntaria-sorocaba'
+      path: '/internacao-voluntaria-sorocaba'
+      fullPath: '/internacao-voluntaria-sorocaba'
+      preLoaderRoute: typeof InternacaoVoluntariaSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internacao-voluntaria-vargem-grande-paulista': {
+      id: '/internacao-voluntaria-vargem-grande-paulista'
+      path: '/internacao-voluntaria-vargem-grande-paulista'
+      fullPath: '/internacao-voluntaria-vargem-grande-paulista'
+      preLoaderRoute: typeof InternacaoVoluntariaVargemGrandePaulistaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/lp-acolhimento-familia': {
@@ -3085,11 +3964,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResgateRemocaoAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/resgate-remocao-aracatuba': {
+      id: '/resgate-remocao-aracatuba'
+      path: '/resgate-remocao-aracatuba'
+      fullPath: '/resgate-remocao-aracatuba'
+      preLoaderRoute: typeof ResgateRemocaoAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resgate-remocao-araraquara': {
       id: '/resgate-remocao-araraquara'
       path: '/resgate-remocao-araraquara'
       fullPath: '/resgate-remocao-araraquara'
       preLoaderRoute: typeof ResgateRemocaoAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-bauru': {
+      id: '/resgate-remocao-bauru'
+      path: '/resgate-remocao-bauru'
+      fullPath: '/resgate-remocao-bauru'
+      preLoaderRoute: typeof ResgateRemocaoBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/resgate-remocao-descalvado': {
@@ -3169,11 +4062,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResgateRemocaoSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/resgate-remocao-sorocaba': {
+      id: '/resgate-remocao-sorocaba'
+      path: '/resgate-remocao-sorocaba'
+      fullPath: '/resgate-remocao-sorocaba'
+      preLoaderRoute: typeof ResgateRemocaoSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resgate-remocao-taquaritinga': {
       id: '/resgate-remocao-taquaritinga'
       path: '/resgate-remocao-taquaritinga'
       fullPath: '/resgate-remocao-taquaritinga'
       preLoaderRoute: typeof ResgateRemocaoTaquaritingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-vargem-grande-paulista': {
+      id: '/resgate-remocao-vargem-grande-paulista'
+      path: '/resgate-remocao-vargem-grande-paulista'
+      fullPath: '/resgate-remocao-vargem-grande-paulista'
+      preLoaderRoute: typeof ResgateRemocaoVargemGrandePaulistaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap.xml': {
@@ -3211,11 +4118,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TratamentoAlcoolismoAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tratamento-alcoolismo-aracatuba': {
+      id: '/tratamento-alcoolismo-aracatuba'
+      path: '/tratamento-alcoolismo-aracatuba'
+      fullPath: '/tratamento-alcoolismo-aracatuba'
+      preLoaderRoute: typeof TratamentoAlcoolismoAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tratamento-alcoolismo-araraquara': {
       id: '/tratamento-alcoolismo-araraquara'
       path: '/tratamento-alcoolismo-araraquara'
       fullPath: '/tratamento-alcoolismo-araraquara'
       preLoaderRoute: typeof TratamentoAlcoolismoAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-alcoolismo-bauru': {
+      id: '/tratamento-alcoolismo-bauru'
+      path: '/tratamento-alcoolismo-bauru'
+      fullPath: '/tratamento-alcoolismo-bauru'
+      preLoaderRoute: typeof TratamentoAlcoolismoBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tratamento-alcoolismo-franca': {
@@ -3253,6 +4174,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TratamentoAlcoolismoSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tratamento-alcoolismo-sorocaba': {
+      id: '/tratamento-alcoolismo-sorocaba'
+      path: '/tratamento-alcoolismo-sorocaba'
+      fullPath: '/tratamento-alcoolismo-sorocaba'
+      preLoaderRoute: typeof TratamentoAlcoolismoSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-alcoolismo-vargem-grande-paulista': {
+      id: '/tratamento-alcoolismo-vargem-grande-paulista'
+      path: '/tratamento-alcoolismo-vargem-grande-paulista'
+      fullPath: '/tratamento-alcoolismo-vargem-grande-paulista'
+      preLoaderRoute: typeof TratamentoAlcoolismoVargemGrandePaulistaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tratamento-cocaina-crack-americo-brasiliense': {
       id: '/tratamento-cocaina-crack-americo-brasiliense'
       path: '/tratamento-cocaina-crack-americo-brasiliense'
@@ -3260,11 +4195,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TratamentoCocainaCrackAmericoBrasilienseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tratamento-cocaina-crack-aracatuba': {
+      id: '/tratamento-cocaina-crack-aracatuba'
+      path: '/tratamento-cocaina-crack-aracatuba'
+      fullPath: '/tratamento-cocaina-crack-aracatuba'
+      preLoaderRoute: typeof TratamentoCocainaCrackAracatubaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tratamento-cocaina-crack-araraquara': {
       id: '/tratamento-cocaina-crack-araraquara'
       path: '/tratamento-cocaina-crack-araraquara'
       fullPath: '/tratamento-cocaina-crack-araraquara'
       preLoaderRoute: typeof TratamentoCocainaCrackAraraquaraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-cocaina-crack-bauru': {
+      id: '/tratamento-cocaina-crack-bauru'
+      path: '/tratamento-cocaina-crack-bauru'
+      fullPath: '/tratamento-cocaina-crack-bauru'
+      preLoaderRoute: typeof TratamentoCocainaCrackBauruRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tratamento-cocaina-crack-franca': {
@@ -3302,6 +4251,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TratamentoCocainaCrackSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tratamento-cocaina-crack-sorocaba': {
+      id: '/tratamento-cocaina-crack-sorocaba'
+      path: '/tratamento-cocaina-crack-sorocaba'
+      fullPath: '/tratamento-cocaina-crack-sorocaba'
+      preLoaderRoute: typeof TratamentoCocainaCrackSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-cocaina-crack-vargem-grande-paulista': {
+      id: '/tratamento-cocaina-crack-vargem-grande-paulista'
+      path: '/tratamento-cocaina-crack-vargem-grande-paulista'
+      fullPath: '/tratamento-cocaina-crack-vargem-grande-paulista'
+      preLoaderRoute: typeof TratamentoCocainaCrackVargemGrandePaulistaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tratamento-dependencia-alcool-trabalhadores-matao': {
       id: '/tratamento-dependencia-alcool-trabalhadores-matao'
       path: '/tratamento-dependencia-alcool-trabalhadores-matao'
@@ -3314,6 +4277,13 @@ declare module '@tanstack/react-router' {
       path: '/tratamento-dependencia-jovens-americo-brasiliense'
       fullPath: '/tratamento-dependencia-jovens-americo-brasiliense'
       preLoaderRoute: typeof TratamentoDependenciaJovensAmericoBrasilienseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-dependencia-jovens-aracatuba': {
+      id: '/tratamento-dependencia-jovens-aracatuba'
+      path: '/tratamento-dependencia-jovens-aracatuba'
+      fullPath: '/tratamento-dependencia-jovens-aracatuba'
+      preLoaderRoute: typeof TratamentoDependenciaJovensAracatubaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tratamento-dependencia-jovens-franca': {
@@ -3351,6 +4321,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TratamentoDependenciaJovensSaoCarlosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tratamento-dependencia-jovens-sorocaba': {
+      id: '/tratamento-dependencia-jovens-sorocaba'
+      path: '/tratamento-dependencia-jovens-sorocaba'
+      fullPath: '/tratamento-dependencia-jovens-sorocaba'
+      preLoaderRoute: typeof TratamentoDependenciaJovensSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-dependencia-jovens-vargem-grande-paulista': {
+      id: '/tratamento-dependencia-jovens-vargem-grande-paulista'
+      path: '/tratamento-dependencia-jovens-vargem-grande-paulista'
+      fullPath: '/tratamento-dependencia-jovens-vargem-grande-paulista'
+      preLoaderRoute: typeof TratamentoDependenciaJovensVargemGrandePaulistaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tratamento-dependencia-trabalhadores-ribeirao-preto': {
       id: '/tratamento-dependencia-trabalhadores-ribeirao-preto'
       path: '/tratamento-dependencia-trabalhadores-ribeirao-preto'
@@ -3377,6 +4361,13 @@ declare module '@tanstack/react-router' {
       path: '/tratamento-jogos-compulsivos-apostas-americo-brasiliense'
       fullPath: '/tratamento-jogos-compulsivos-apostas-americo-brasiliense'
       preLoaderRoute: typeof TratamentoJogosCompulsivosApostasAmericoBrasilienseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-jogos-compulsivos-apostas-aracatuba': {
+      id: '/tratamento-jogos-compulsivos-apostas-aracatuba'
+      path: '/tratamento-jogos-compulsivos-apostas-aracatuba'
+      fullPath: '/tratamento-jogos-compulsivos-apostas-aracatuba'
+      preLoaderRoute: typeof TratamentoJogosCompulsivosApostasAracatubaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tratamento-jogos-compulsivos-apostas-araraquara': {
@@ -3419,6 +4410,20 @@ declare module '@tanstack/react-router' {
       path: '/tratamento-jogos-compulsivos-apostas-sao-carlos'
       fullPath: '/tratamento-jogos-compulsivos-apostas-sao-carlos'
       preLoaderRoute: typeof TratamentoJogosCompulsivosApostasSaoCarlosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-jogos-compulsivos-apostas-sorocaba': {
+      id: '/tratamento-jogos-compulsivos-apostas-sorocaba'
+      path: '/tratamento-jogos-compulsivos-apostas-sorocaba'
+      fullPath: '/tratamento-jogos-compulsivos-apostas-sorocaba'
+      preLoaderRoute: typeof TratamentoJogosCompulsivosApostasSorocabaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista': {
+      id: '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista'
+      path: '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista'
+      fullPath: '/tratamento-jogos-compulsivos-apostas-vargem-grande-paulista'
+      preLoaderRoute: typeof TratamentoJogosCompulsivosApostasVargemGrandePaulistaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/videos': {
@@ -3603,6 +4608,8 @@ const rootRouteChildren: RootRouteChildren = {
   ClinicaDeReabilitacaoRoute: ClinicaDeReabilitacaoRoute,
   ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute:
     ClinicaDeRecuperacaoEmAmericoBrasilienseSpRoute,
+  ClinicaDeRecuperacaoEmAracatubaSpRoute:
+    ClinicaDeRecuperacaoEmAracatubaSpRoute,
   ClinicaDeRecuperacaoEmAraraquaraRoute: ClinicaDeRecuperacaoEmAraraquaraRoute,
   ClinicaDeRecuperacaoEmAraraquaraSpRoute:
     ClinicaDeRecuperacaoEmAraraquaraSpRoute,
@@ -3623,10 +4630,16 @@ const rootRouteChildren: RootRouteChildren = {
   ClinicaDeRecuperacaoEmRioClaroSpRoute: ClinicaDeRecuperacaoEmRioClaroSpRoute,
   ClinicaDeRecuperacaoEmSaoCarlosSpRoute:
     ClinicaDeRecuperacaoEmSaoCarlosSpRoute,
+  ClinicaDeRecuperacaoEmSorocabaSpRoute: ClinicaDeRecuperacaoEmSorocabaSpRoute,
   ClinicaDeRecuperacaoEmTaquaritingaSpRoute:
     ClinicaDeRecuperacaoEmTaquaritingaSpRoute,
+  ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute:
+    ClinicaDeRecuperacaoEmVargemGrandePaulistaSpRoute,
+  ClinicaRecuperacaoConvenioAracatubaRoute:
+    ClinicaRecuperacaoConvenioAracatubaRoute,
   ClinicaRecuperacaoConvenioAraraquaraRoute:
     ClinicaRecuperacaoConvenioAraraquaraRoute,
+  ClinicaRecuperacaoConvenioBauruRoute: ClinicaRecuperacaoConvenioBauruRoute,
   ClinicaRecuperacaoConvenioFrancaRoute: ClinicaRecuperacaoConvenioFrancaRoute,
   ClinicaRecuperacaoConvenioRibeiraoPretoRoute:
     ClinicaRecuperacaoConvenioRibeiraoPretoRoute,
@@ -3634,10 +4647,17 @@ const rootRouteChildren: RootRouteChildren = {
     ClinicaRecuperacaoConvenioRioClaroRoute,
   ClinicaRecuperacaoConvenioSaoCarlosRoute:
     ClinicaRecuperacaoConvenioSaoCarlosRoute,
+  ClinicaRecuperacaoConvenioSorocabaRoute:
+    ClinicaRecuperacaoConvenioSorocabaRoute,
+  ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute:
+    ClinicaRecuperacaoConvenioVargemGrandePaulistaRoute,
   ClinicaRecuperacaoFemininaAmericoBrasilienseRoute:
     ClinicaRecuperacaoFemininaAmericoBrasilienseRoute,
+  ClinicaRecuperacaoFemininaAracatubaRoute:
+    ClinicaRecuperacaoFemininaAracatubaRoute,
   ClinicaRecuperacaoFemininaAraraquaraRoute:
     ClinicaRecuperacaoFemininaAraraquaraRoute,
+  ClinicaRecuperacaoFemininaBauruRoute: ClinicaRecuperacaoFemininaBauruRoute,
   ClinicaRecuperacaoFemininaDescalvadoRoute:
     ClinicaRecuperacaoFemininaDescalvadoRoute,
   ClinicaRecuperacaoFemininaFrancaRoute: ClinicaRecuperacaoFemininaFrancaRoute,
@@ -3657,22 +4677,36 @@ const rootRouteChildren: RootRouteChildren = {
     ClinicaRecuperacaoFemininaRioClaroRoute,
   ClinicaRecuperacaoFemininaSaoCarlosRoute:
     ClinicaRecuperacaoFemininaSaoCarlosRoute,
+  ClinicaRecuperacaoFemininaSorocabaRoute:
+    ClinicaRecuperacaoFemininaSorocabaRoute,
   ClinicaRecuperacaoFemininaTaquaritingaRoute:
     ClinicaRecuperacaoFemininaTaquaritingaRoute,
+  ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute:
+    ClinicaRecuperacaoFemininaVargemGrandePaulistaRoute,
   ClinicaRecuperacaoIdososAmericoBrasilienseRoute:
     ClinicaRecuperacaoIdososAmericoBrasilienseRoute,
+  ClinicaRecuperacaoIdososAracatubaRoute:
+    ClinicaRecuperacaoIdososAracatubaRoute,
   ClinicaRecuperacaoIdososAraraquaraRoute:
     ClinicaRecuperacaoIdososAraraquaraRoute,
+  ClinicaRecuperacaoIdososBauruRoute: ClinicaRecuperacaoIdososBauruRoute,
   ClinicaRecuperacaoIdososMataoRoute: ClinicaRecuperacaoIdososMataoRoute,
   ClinicaRecuperacaoIdososRibeiraoPretoRoute:
     ClinicaRecuperacaoIdososRibeiraoPretoRoute,
+  ClinicaRecuperacaoIdososSorocabaRoute: ClinicaRecuperacaoIdososSorocabaRoute,
+  ClinicaRecuperacaoIdososVargemGrandePaulistaRoute:
+    ClinicaRecuperacaoIdososVargemGrandePaulistaRoute,
   ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute:
     ComunidadeTerapeuticaMasculinaRibeiraoPretoRoute,
   ContatoRoute: ContatoRoute,
   DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute:
     DependenciaMedicamentosTarjaPretaAmericoBrasilienseRoute,
+  DependenciaMedicamentosTarjaPretaAracatubaRoute:
+    DependenciaMedicamentosTarjaPretaAracatubaRoute,
   DependenciaMedicamentosTarjaPretaAraraquaraRoute:
     DependenciaMedicamentosTarjaPretaAraraquaraRoute,
+  DependenciaMedicamentosTarjaPretaBauruRoute:
+    DependenciaMedicamentosTarjaPretaBauruRoute,
   DependenciaMedicamentosTarjaPretaFrancaRoute:
     DependenciaMedicamentosTarjaPretaFrancaRoute,
   DependenciaMedicamentosTarjaPretaMataoRoute:
@@ -3683,12 +4717,24 @@ const rootRouteChildren: RootRouteChildren = {
     DependenciaMedicamentosTarjaPretaRioClaroRoute,
   DependenciaMedicamentosTarjaPretaSaoCarlosRoute:
     DependenciaMedicamentosTarjaPretaSaoCarlosRoute,
+  DependenciaMedicamentosTarjaPretaSorocabaRoute:
+    DependenciaMedicamentosTarjaPretaSorocabaRoute,
+  DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute:
+    DependenciaMedicamentosTarjaPretaVargemGrandePaulistaRoute,
+  DiagnosticoDuploSaudeMentalAracatubaRoute:
+    DiagnosticoDuploSaudeMentalAracatubaRoute,
   DiagnosticoDuploSaudeMentalRibeiraoPretoRoute:
     DiagnosticoDuploSaudeMentalRibeiraoPretoRoute,
+  DiagnosticoDuploSaudeMentalSorocabaRoute:
+    DiagnosticoDuploSaudeMentalSorocabaRoute,
+  DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute:
+    DiagnosticoDuploSaudeMentalVargemGrandePaulistaRoute,
   FamiliaRoute: FamiliaRoute,
   InternacaoInvoluntariaAmericoBrasilienseRoute:
     InternacaoInvoluntariaAmericoBrasilienseRoute,
+  InternacaoInvoluntariaAracatubaRoute: InternacaoInvoluntariaAracatubaRoute,
   InternacaoInvoluntariaAraraquaraRoute: InternacaoInvoluntariaAraraquaraRoute,
+  InternacaoInvoluntariaBauruRoute: InternacaoInvoluntariaBauruRoute,
   InternacaoInvoluntariaDescalvadoRoute: InternacaoInvoluntariaDescalvadoRoute,
   InternacaoInvoluntariaFrancaRoute: InternacaoInvoluntariaFrancaRoute,
   InternacaoInvoluntariaIbateRoute: InternacaoInvoluntariaIbateRoute,
@@ -3703,14 +4749,19 @@ const rootRouteChildren: RootRouteChildren = {
     InternacaoInvoluntariaRibeiraoPretoRoute,
   InternacaoInvoluntariaRioClaroRoute: InternacaoInvoluntariaRioClaroRoute,
   InternacaoInvoluntariaSaoCarlosRoute: InternacaoInvoluntariaSaoCarlosRoute,
+  InternacaoInvoluntariaSorocabaRoute: InternacaoInvoluntariaSorocabaRoute,
   InternacaoInvoluntariaTaquaritingaRoute:
     InternacaoInvoluntariaTaquaritingaRoute,
+  InternacaoInvoluntariaVargemGrandePaulistaRoute:
+    InternacaoInvoluntariaVargemGrandePaulistaRoute,
   InternacaoPsiquiatricaAraraquaraRoute: InternacaoPsiquiatricaAraraquaraRoute,
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute:
     InternacaoPsiquiatricaCriseSaudeMentalMataoRoute,
   InternacaoVoluntariaAmericoBrasilienseRoute:
     InternacaoVoluntariaAmericoBrasilienseRoute,
+  InternacaoVoluntariaAracatubaRoute: InternacaoVoluntariaAracatubaRoute,
   InternacaoVoluntariaAraraquaraRoute: InternacaoVoluntariaAraraquaraRoute,
+  InternacaoVoluntariaBauruRoute: InternacaoVoluntariaBauruRoute,
   InternacaoVoluntariaEInvoluntariaRoute:
     InternacaoVoluntariaEInvoluntariaRoute,
   InternacaoVoluntariaFrancaRoute: InternacaoVoluntariaFrancaRoute,
@@ -3719,6 +4770,9 @@ const rootRouteChildren: RootRouteChildren = {
     InternacaoVoluntariaRibeiraoPretoRoute,
   InternacaoVoluntariaRioClaroRoute: InternacaoVoluntariaRioClaroRoute,
   InternacaoVoluntariaSaoCarlosRoute: InternacaoVoluntariaSaoCarlosRoute,
+  InternacaoVoluntariaSorocabaRoute: InternacaoVoluntariaSorocabaRoute,
+  InternacaoVoluntariaVargemGrandePaulistaRoute:
+    InternacaoVoluntariaVargemGrandePaulistaRoute,
   LpAcolhimentoFamiliaRoute: LpAcolhimentoFamiliaRoute,
   LpAjudaJogosApostasRoute: LpAjudaJogosApostasRoute,
   LpAmericoBrasilienseRoute: LpAmericoBrasilienseRoute,
@@ -3744,7 +4798,9 @@ const rootRouteChildren: RootRouteChildren = {
   LpTaquaritingaRoute: LpTaquaritingaRoute,
   PoliticaDePrivacidadeRoute: PoliticaDePrivacidadeRoute,
   ResgateRemocaoAmericoBrasilienseRoute: ResgateRemocaoAmericoBrasilienseRoute,
+  ResgateRemocaoAracatubaRoute: ResgateRemocaoAracatubaRoute,
   ResgateRemocaoAraraquaraRoute: ResgateRemocaoAraraquaraRoute,
+  ResgateRemocaoBauruRoute: ResgateRemocaoBauruRoute,
   ResgateRemocaoDescalvadoRoute: ResgateRemocaoDescalvadoRoute,
   ResgateRemocaoFrancaRoute: ResgateRemocaoFrancaRoute,
   ResgateRemocaoIbateRoute: ResgateRemocaoIbateRoute,
@@ -3756,33 +4812,48 @@ const rootRouteChildren: RootRouteChildren = {
   ResgateRemocaoRibeiraoPretoRoute: ResgateRemocaoRibeiraoPretoRoute,
   ResgateRemocaoRioClaroRoute: ResgateRemocaoRioClaroRoute,
   ResgateRemocaoSaoCarlosRoute: ResgateRemocaoSaoCarlosRoute,
+  ResgateRemocaoSorocabaRoute: ResgateRemocaoSorocabaRoute,
   ResgateRemocaoTaquaritingaRoute: ResgateRemocaoTaquaritingaRoute,
+  ResgateRemocaoVargemGrandePaulistaRoute:
+    ResgateRemocaoVargemGrandePaulistaRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   TermosDeAcolhimentoRoute: TermosDeAcolhimentoRoute,
   TransparenciaRoute: TransparenciaRoute,
   TratamentoRoute: TratamentoRoute,
   TratamentoAlcoolismoAmericoBrasilienseRoute:
     TratamentoAlcoolismoAmericoBrasilienseRoute,
+  TratamentoAlcoolismoAracatubaRoute: TratamentoAlcoolismoAracatubaRoute,
   TratamentoAlcoolismoAraraquaraRoute: TratamentoAlcoolismoAraraquaraRoute,
+  TratamentoAlcoolismoBauruRoute: TratamentoAlcoolismoBauruRoute,
   TratamentoAlcoolismoFrancaRoute: TratamentoAlcoolismoFrancaRoute,
   TratamentoAlcoolismoMataoRoute: TratamentoAlcoolismoMataoRoute,
   TratamentoAlcoolismoRibeiraoPretoRoute:
     TratamentoAlcoolismoRibeiraoPretoRoute,
   TratamentoAlcoolismoRioClaroRoute: TratamentoAlcoolismoRioClaroRoute,
   TratamentoAlcoolismoSaoCarlosRoute: TratamentoAlcoolismoSaoCarlosRoute,
+  TratamentoAlcoolismoSorocabaRoute: TratamentoAlcoolismoSorocabaRoute,
+  TratamentoAlcoolismoVargemGrandePaulistaRoute:
+    TratamentoAlcoolismoVargemGrandePaulistaRoute,
   TratamentoCocainaCrackAmericoBrasilienseRoute:
     TratamentoCocainaCrackAmericoBrasilienseRoute,
+  TratamentoCocainaCrackAracatubaRoute: TratamentoCocainaCrackAracatubaRoute,
   TratamentoCocainaCrackAraraquaraRoute: TratamentoCocainaCrackAraraquaraRoute,
+  TratamentoCocainaCrackBauruRoute: TratamentoCocainaCrackBauruRoute,
   TratamentoCocainaCrackFrancaRoute: TratamentoCocainaCrackFrancaRoute,
   TratamentoCocainaCrackMataoRoute: TratamentoCocainaCrackMataoRoute,
   TratamentoCocainaCrackRibeiraoPretoRoute:
     TratamentoCocainaCrackRibeiraoPretoRoute,
   TratamentoCocainaCrackRioClaroRoute: TratamentoCocainaCrackRioClaroRoute,
   TratamentoCocainaCrackSaoCarlosRoute: TratamentoCocainaCrackSaoCarlosRoute,
+  TratamentoCocainaCrackSorocabaRoute: TratamentoCocainaCrackSorocabaRoute,
+  TratamentoCocainaCrackVargemGrandePaulistaRoute:
+    TratamentoCocainaCrackVargemGrandePaulistaRoute,
   TratamentoDependenciaAlcoolTrabalhadoresMataoRoute:
     TratamentoDependenciaAlcoolTrabalhadoresMataoRoute,
   TratamentoDependenciaJovensAmericoBrasilienseRoute:
     TratamentoDependenciaJovensAmericoBrasilienseRoute,
+  TratamentoDependenciaJovensAracatubaRoute:
+    TratamentoDependenciaJovensAracatubaRoute,
   TratamentoDependenciaJovensFrancaRoute:
     TratamentoDependenciaJovensFrancaRoute,
   TratamentoDependenciaJovensMataoRoute: TratamentoDependenciaJovensMataoRoute,
@@ -3792,6 +4863,10 @@ const rootRouteChildren: RootRouteChildren = {
     TratamentoDependenciaJovensRioClaroRoute,
   TratamentoDependenciaJovensSaoCarlosRoute:
     TratamentoDependenciaJovensSaoCarlosRoute,
+  TratamentoDependenciaJovensSorocabaRoute:
+    TratamentoDependenciaJovensSorocabaRoute,
+  TratamentoDependenciaJovensVargemGrandePaulistaRoute:
+    TratamentoDependenciaJovensVargemGrandePaulistaRoute,
   TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute:
     TratamentoDependenciaTrabalhadoresRibeiraoPretoRoute,
   TratamentoDependentesIdososAmericoBrasilienseRoute:
@@ -3800,6 +4875,8 @@ const rootRouteChildren: RootRouteChildren = {
     TratamentoJogosCompulsivosApostasRoute,
   TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute:
     TratamentoJogosCompulsivosApostasAmericoBrasilienseRoute,
+  TratamentoJogosCompulsivosApostasAracatubaRoute:
+    TratamentoJogosCompulsivosApostasAracatubaRoute,
   TratamentoJogosCompulsivosApostasAraraquaraRoute:
     TratamentoJogosCompulsivosApostasAraraquaraRoute,
   TratamentoJogosCompulsivosApostasFrancaRoute:
@@ -3812,6 +4889,10 @@ const rootRouteChildren: RootRouteChildren = {
     TratamentoJogosCompulsivosApostasRioClaroRoute,
   TratamentoJogosCompulsivosApostasSaoCarlosRoute:
     TratamentoJogosCompulsivosApostasSaoCarlosRoute,
+  TratamentoJogosCompulsivosApostasSorocabaRoute:
+    TratamentoJogosCompulsivosApostasSorocabaRoute,
+  TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute:
+    TratamentoJogosCompulsivosApostasVargemGrandePaulistaRoute,
   VideosRoute: VideosRoute,
   ApiChatRoute: ApiChatRoute,
 }

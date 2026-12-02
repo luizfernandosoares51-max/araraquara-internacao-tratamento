@@ -1,12 +1,9 @@
-import { createFileRoute, redirect } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
+import { ExpansionMainPage } from "@/components/expansion-city-pages";
+import { expansionMainHead } from "@/lib/expansion-cities";
 
 export const Route = createFileRoute("/clinica-de-recuperacao-em-bauru-sp")({
-  staticData: { sitemap: false },
-  beforeLoad: () => {
-    throw redirect({
-      to: "/clinica-de-recuperacao-em-araraquara",
-      statusCode: 301,
-      replace: true,
-    });
-  },
+  staticData: { sitemap: true },
+  head: () => expansionMainHead("bauru"),
+  component: () => <ExpansionMainPage slug="bauru" />,
 });

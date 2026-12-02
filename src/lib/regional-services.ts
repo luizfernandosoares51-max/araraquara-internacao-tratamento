@@ -283,7 +283,7 @@ export function cityServiceLinks(slug: RegionalServiceSlug | "araraquara") {
   ] as const;
 }
 
-/** Cities linked from the blog's "Atendimento Imediato na Sua Região" block (Bauru stays retired). */
+/** Cities linked from the blog's "Atendimento Imediato na Sua Região" block (Bauru reactivated 01/12/2026). */
 export const blogRegionalLinks = [
   { to: "/clinica-de-recuperacao-em-araraquara", label: "Araraquara" },
   { to: "/clinica-de-recuperacao-em-sao-carlos-sp", label: "São Carlos" },
@@ -291,4 +291,5 @@ export const blogRegionalLinks = [
   { to: "/clinica-de-recuperacao-em-ribeirao-preto-sp", label: "Ribeirão Preto" },
   { to: "/clinica-de-recuperacao-em-ibate-sp", label: "Ibaté" },
   { to: "/clinica-de-recuperacao-em-americo-brasiliense-sp", label: "Américo Brasiliense" },
+  { to: "/clinica-de-recuperacao-em-bauru-sp", label: "Bauru" },
 ] as const;

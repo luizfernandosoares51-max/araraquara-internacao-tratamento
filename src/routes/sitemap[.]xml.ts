@@ -5,7 +5,6 @@ import { cityDirectory } from "@/lib/city-pages";
 import { siteUrl } from "@/lib/site";
 import {
   isSitemapRouteIncluded,
-  sitemapLastmod,
   sitemapPathForLocation,
   sitemapStaticPaths,
   sitemapXML,
@@ -18,7 +17,7 @@ export const Route = createFileRoute("/sitemap.xml")({
     handlers: {
       GET: async () => {
         const router = await getRouterInstance();
-        const entries: SitemapEntry[] = sitemapStaticPaths(router).map((path) => ({ path, lastmod: sitemapLastmod }));
+        const entries: SitemapEntry[] = sitemapStaticPaths(router).map((path) => ({ path }));
         const cityRoute = router.routesById["/$citySlug"];
 
         if (isSitemapRouteIncluded(cityRoute)) {
@@ -30,7 +29,7 @@ export const Route = createFileRoute("/sitemap.xml")({
               hash: "",
             });
             const path = sitemapPathForLocation(router, location, "/$citySlug");
-            if (path) entries.push({ path, lastmod: sitemapLastmod });
+            if (path) entries.push({ path });
           }
         }
 

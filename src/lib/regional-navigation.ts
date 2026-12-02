@@ -8,6 +8,10 @@ export const regionalNavigation = [
   { to: "/clinica-de-recuperacao-em-taquaritinga-sp", label: "Taquaritinga" },
   { to: "/clinica-de-recuperacao-em-ibitinga-sp", label: "Ibitinga" },
   { to: "/clinica-de-recuperacao-em-americo-brasiliense-sp", label: "Américo Brasiliense" },
+  { to: "/clinica-de-recuperacao-em-bauru-sp", label: "Bauru" },
+  { to: "/clinica-de-recuperacao-em-aracatuba-sp", label: "Araçatuba" },
+  { to: "/clinica-de-recuperacao-em-sorocaba-sp", label: "Sorocaba" },
+  { to: "/clinica-de-recuperacao-em-vargem-grande-paulista-sp", label: "Vargem Grande Paulista" },
 ] as const;
 
 /** Central-region pages interlinked at the end of each local page; own units are marked explicitly. */
