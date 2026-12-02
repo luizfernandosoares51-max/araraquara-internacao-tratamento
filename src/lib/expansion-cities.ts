@@ -23,9 +23,9 @@ export const expansionCities = [
     slug: "aracatuba", name: "Araçatuba", mainPath: "/clinica-de-recuperacao-em-aracatuba-sp", ownUnit: true,
     paths: { involuntary: "/internacao-involuntaria-aracatuba", voluntary: "/internacao-voluntaria-aracatuba", women: "/clinica-recuperacao-feminina-aracatuba", rescue: "/resgate-remocao-aracatuba", insurance: "/clinica-recuperacao-convenio-aracatuba", elderly: "/clinica-recuperacao-idosos-aracatuba", youth: "/tratamento-dependencia-jovens-aracatuba", medication: "/dependencia-medicamentos-tarja-preta-aracatuba", alcohol: "/tratamento-alcoolismo-aracatuba", cocaine: "/tratamento-cocaina-crack-aracatuba", gambling: "/tratamento-jogos-compulsivos-apostas-aracatuba", dual: "/diagnostico-duplo-saude-mental-aracatuba" },
     region: "Araçatuba e região noroeste paulista",
-    context: "A instituição informa que conta com unidade física própria em Araçatuba, com estrutura de acolhimento, equipe médica e psiquiátrica e plantão 24h para atender a cidade e a região noroeste paulista.",
-    access: "A unidade de Araçatuba atende a cidade e municípios do noroeste paulista, com acesso pela Rodovia Marechal Rondon (SP-300). O endereço e o horário de chegada são informados pelo WhatsApp oficial antes da visita.",
-    localFaq: { question: "Onde fica a unidade de Araçatuba?", answer: "A instituição informa unidade física própria em Araçatuba. O endereço é passado pelo WhatsApp oficial (16) 99765-4579, junto com o horário de recepção." },
+    context: "A instituição informa que conta com unidade física própria em Araçatuba, para homens e mulheres em alas separadas, com estrutura de acolhimento, equipe médica e psiquiátrica e plantão 24h para atender a cidade e a região noroeste paulista.",
+    access: "Unidade em Araçatuba - SP | Atendimento e visitas mediante agendamento com nossa central 24h. A unidade atende homens e mulheres, em alas separadas, e recebe a cidade e o noroeste paulista.",
+    localFaq: { question: "Onde fica a unidade de Araçatuba?", answer: "Unidade em Araçatuba - SP | Atendimento e visitas mediante agendamento com nossa central 24h pelo (16) 99765-4579. A unidade atende homens e mulheres, em alas separadas." },
   },
   {
     slug: "sorocaba", name: "Sorocaba", mainPath: "/clinica-de-recuperacao-em-sorocaba-sp", ownUnit: false,
@@ -73,7 +73,7 @@ export function expansionPath(city: ExpansionCity, key: ExpansionServiceKey): st
 
 function unitLine(city: ExpansionCity) {
   return city.ownUnit
-    ? `A unidade própria de ${city.name}, informada pela instituição, recebe a pessoa após avaliação. Também há unidades em Araraquara (masculina), São Carlos (feminina) e Matão.`
+    ? `A unidade própria de ${city.name}, informada pela instituição, recebe homens e mulheres em alas separadas, após avaliação. Também há unidades em Araraquara (masculina), São Carlos (feminina) e Matão.`
     : `As unidades da instituição ficam em Araraquara (masculina), São Carlos (feminina), Matão e Araçatuba. O destino é definido após a avaliação.`;
 }
 
@@ -108,13 +108,13 @@ function template(city: ExpansionCity, key: ExpansionServiceKey): Template {
     case "women": return {
       desc: `Tratamento feminino especializado para mulheres de ${n}: unidade só para mulheres, segurança e acompanhamento psiquiátrico. Plantão 24h.`,
       heading: `Tratamento feminino especializado para ${n}`,
-      intro: `Mulheres de ${n} são orientadas para a unidade feminina da instituição em São Carlos, um espaço só para mulheres, com segurança e acompanhamento.`,
+      intro: city.ownUnit ? `Mulheres de ${n} contam com a unidade própria da cidade, com ala feminina separada e atendimento especializado. A unidade feminina de São Carlos também é uma opção.` : `Mulheres de ${n} são orientadas para a unidade feminina da instituição em São Carlos, um espaço só para mulheres, com segurança e acompanhamento.`,
       notice: `A unidade feminina faz acolhimento voluntário após avaliação; não é hospital. ${sos}`,
       sections: [
         { title: "Um espaço só para mulheres", paragraphs: ["A convivência entre mulheres facilita falar de maternidade, relações, violência e culpa. As regras de segurança são explicadas antes do ingresso.", "A rotina inclui apoio psicológico, 12 Passos, laborterapia e prevenção à recaída."] },
         { title: "Acompanhamento psiquiátrico", paragraphs: ["A equipe declarada pela instituição inclui médico psiquiatra e coordenação de enfermagem. Desintoxicação médica e crises seguem para unidades habilitadas.", city.access] },
       ],
-      faqs: [{ question: "Onde fica a unidade feminina?", answer: "Em São Carlos. A sede de Araraquara atende homens." }, { question: "A família pode visitar?", answer: "Sim, com agendamento e conforme o plano de cuidado." }],
+      faqs: [{ question: "Onde fica a unidade feminina?", answer: city.ownUnit ? `Em ${n}, a unidade própria tem ala feminina separada. Há também a unidade feminina de São Carlos.` : "Em São Carlos. A sede de Araraquara atende homens." }, { question: "A família pode visitar?", answer: "Sim, com agendamento e conforme o plano de cuidado." }],
     };
     case "rescue": return {
       desc: "",
