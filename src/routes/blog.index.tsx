@@ -1,3 +1,4 @@
+import { withSearchIntent } from "@/lib/search-intent-metadata";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, MessageCircle } from "lucide-react";
 
@@ -8,7 +9,7 @@ import { InteractiveTriage } from "@/components/interactive-triage";
 
 export const Route = createFileRoute("/blog/")({
   staticData: { sitemap: true },
-  head: () => ({
+  head: () => withSearchIntent("/blog", {
     meta: [
       { title: "Blog | Central de Acolhimento e Reabilitação" },
       {

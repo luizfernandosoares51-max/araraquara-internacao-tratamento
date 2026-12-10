@@ -1,3 +1,4 @@
+import { withSearchIntent } from "@/lib/search-intent-metadata";
 import { RegionalPriorityLinks } from "@/components/regional-priority-links";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, MessageCircle, Phone } from "lucide-react";
@@ -12,7 +13,7 @@ import { PublicNetworkGuidance } from "@/components/public-network-guidance";
 
 export const Route = createFileRoute("/cidades")({
   staticData: { sitemap: true },
-  head: () => ({
+  head: () => withSearchIntent("/cidades", {
     meta: [
       { title: "Cidades atendidas | Central de Acolhimento e Reabilitação" },
       {

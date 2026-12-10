@@ -45,3 +45,4 @@
 - Central-region interlinks use the local-city `afterContent` slot and `centralRegionNearby`, marking own units so links never imply other branches.
 - Regional city pages: involuntary/rescue/women for 7 central cities come from `regional-services`; Bauru, Araçatuba, Sorocaba and Vargem Grande Paulista come from `expansion-cities` with explicit literal paths; why: shared templates keep metadata, FAQs and limits consistent (female unit in São Carlos, involuntary care in habilitated units, no unsupplied Araçatuba address).
 - Omit sitemap `<lastmod>` without a page-specific timestamp; why: a site-wide date misleads crawlers.
+- Search-intent titles, descriptions, robots and WhatsApp topics for low-CTR URLs live in `search-intent-metadata.ts`, applied through `withSearchIntent` in shared head builders plus a root contact/SUS-CAPS block; why: one tested catalog keeps snippets complete and leaves high-click pages (Home, Araraquara, São Carlos) untouched.

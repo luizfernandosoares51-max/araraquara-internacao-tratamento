@@ -1,3 +1,4 @@
+import { withSearchIntent } from "@/lib/search-intent-metadata";
 import { RegionalContactActions } from "@/components/regional-contact-actions";
 import { CityStandardBlocks } from "@/components/city-standard-blocks";
 import { cityContactLabel, cityWhatsappHref, regionalCityAccess } from "@/lib/regional-city-access";
@@ -30,7 +31,7 @@ import { visualAssets } from "@/lib/visual-assets";
 
 export const Route = createFileRoute("/clinica-de-recuperacao-em-ribeirao-preto-sp")({
   staticData: { sitemap: true },
-  head: () => ({
+  head: () => withSearchIntent("/clinica-de-recuperacao-em-ribeirao-preto-sp", {
     meta: [
       { title },
       { name: "description", content: description },

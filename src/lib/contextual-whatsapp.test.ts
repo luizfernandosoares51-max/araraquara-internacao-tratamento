@@ -2,9 +2,10 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { contextualWhatsappHref, routeCityName, showConversionFaq } from "./contextual-whatsapp";
 import { regionalCityAccess } from "./regional-city-access";
+import { searchIntentFor, searchIntentWhatsappMessage } from "./search-intent-metadata";
 
 test("general page WhatsApp uses the exact requested message and unchanged number", () => {
-  for (const pathname of ["/", "/contato", "/blog"]) {
+  for (const pathname of ["/", "/transparencia"]) {
     const url = new URL(contextualWhatsappHref(pathname));
     assert.equal(url.pathname, "/5516997654579");
     assert.equal(url.searchParams.get("text"), "Olá, vim pelo site da Central de Acolhimento e Reabilitação e preciso de orientação.");
@@ -16,7 +17,10 @@ test("all fourteen cities and their treatments identify the page rather than vis
       assert.equal(routeCityName(path), city.name);
       const url = new URL(contextualWhatsappHref(path));
       assert.equal(url.pathname, "/5516997654579");
-      assert.equal(url.searchParams.get("text"), `Olá, vim pelo site (página de ${city.name}) e preciso de orientação sobre acolhimento.`);
+      const intent = searchIntentFor(path);
+      const expected = intent ? searchIntentWhatsappMessage(intent) : `Olá, vim pelo site (página de ${city.name}) e preciso de orientação sobre acolhimento.`;
+      assert.equal(url.searchParams.get("text"), expected);
+      assert.match(expected, /^Olá, vim pelo site \(/);
     }
   }
 });

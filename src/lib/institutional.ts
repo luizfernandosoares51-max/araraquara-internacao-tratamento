@@ -1,3 +1,4 @@
+import { withSearchIntent } from "./search-intent-metadata";
 import { siteUrl, phoneDisplay, emailDisplay } from "./site";
 
 export const institutionalIdentity = {
@@ -79,7 +80,7 @@ export const institutionalLinks = [
 ] as const;
 
 export function institutionalHead(path: string, title: string, description: string) {
-  return {
+  return withSearchIntent(path, {
     meta: [
       { title: `${title} | Central de Acolhimento` },
       { name: "description", content: description },
@@ -90,7 +91,7 @@ export function institutionalHead(path: string, title: string, description: stri
       { name: "twitter:card", content: "summary" },
     ],
     links: [{ rel: "canonical", href: `${siteUrl}${path}` }],
-  };
+  });
 }
 
 export const institutionalNetwork = {

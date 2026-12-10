@@ -1,3 +1,4 @@
+import { withSearchIntent } from "./search-intent-metadata";
 import type { LocalCityPage } from "@/lib/local-city-pages";
 import { siteUrl } from "@/lib/site";
 import { cityEditorialFaqs, cityEditorialMetadata } from "@/lib/city-editorial";
@@ -6,7 +7,7 @@ export function localCityHead(city: LocalCityPage) {
   const metadata = cityEditorialMetadata(city.slug);
   const faqs = [...cityEditorialFaqs(city.slug), ...city.faqs];
   const pageUrl = `${siteUrl}/clinica-de-recuperacao-em-${city.slug}`;
-  return {
+  return withSearchIntent(`/clinica-de-recuperacao-em-${city.slug}`, {
     meta: [
       { title: metadata.title },
       { name: "description", content: metadata.description },
@@ -36,5 +37,5 @@ export function localCityHead(city: LocalCityPage) {
         ],
       }),
     }],
-  };
+  });
 }

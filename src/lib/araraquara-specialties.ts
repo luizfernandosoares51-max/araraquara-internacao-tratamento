@@ -1,3 +1,4 @@
+import { withSearchIntent } from "./search-intent-metadata";
 import { careProgram } from "./care-program";
 import { institutionalIdentity, institutionalLocalBusiness, legalSources } from "./institutional";
 import { siteUrl } from "./site";
@@ -378,7 +379,7 @@ export function specialtyHead(key: AraraquaraSpecialtyKey) {
     ] },
     { "@type": "FAQPage", mainEntity: page.faqs.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
   ];
-  return {
+  return withSearchIntent(page.path, {
     meta: [
       { title: page.title }, { name: "description", content: page.description }, { name: "robots", content: "index,follow" },
       { property: "og:title", content: page.title }, { property: "og:description", content: page.description },
@@ -387,5 +388,5 @@ export function specialtyHead(key: AraraquaraSpecialtyKey) {
     ],
     links: [{ rel: "canonical", href: url }],
     scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }) }],
-  };
+  });
 }

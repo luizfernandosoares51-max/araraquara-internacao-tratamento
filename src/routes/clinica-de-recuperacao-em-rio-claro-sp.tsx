@@ -1,3 +1,4 @@
+import { withSearchIntent } from "@/lib/search-intent-metadata";
 import { RegionalContactActions } from "@/components/regional-contact-actions";
 import { CityStandardBlocks } from "@/components/city-standard-blocks";
 import { cityContactLabel, cityWhatsappHref, regionalCityAccess } from "@/lib/regional-city-access";
@@ -133,7 +134,7 @@ const faqs = [
 
 export const Route = createFileRoute("/clinica-de-recuperacao-em-rio-claro-sp")({
   staticData: { sitemap: true },
-  head: () => ({
+  head: () => withSearchIntent("/clinica-de-recuperacao-em-rio-claro-sp", {
     meta: [
       { title },
       { name: "description", content: description },

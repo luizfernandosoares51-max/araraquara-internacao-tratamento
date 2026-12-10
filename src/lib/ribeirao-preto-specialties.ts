@@ -1,3 +1,4 @@
+import { withSearchIntent } from "./search-intent-metadata";
 import { specialtyScope, specialtySources } from './araraquara-specialties';
 import { institutionalLocalBusiness } from './institutional';
 import { siteUrl } from './site';
@@ -324,10 +325,10 @@ export const ribeiraoSpecialtyList = [
     "label": "Acolhimento Feminino",
     "summary": "Orientação sobre privacidade e necessidades.",
     "title": "Acolhimento Feminino para Ribeirão Preto - SP | Orientação",
-    "description": "Orientação a mulheres e famílias de Ribeirão Preto sobre dependência, privacidade e busca de cuidado. Consulte compatibilidade; não há ala feminina confirmada.",
+    "description": "Orientação a mulheres e famílias de Ribeirão Preto sobre dependência, privacidade e a unidade feminina em São Carlos, conforme avaliação e disponibilidade.",
     "heading": "Mulheres e dependência: orientação para Ribeirão Preto",
-    "intro": "Mulheres podem enfrentar receio de julgamento, responsabilidades de cuidado e dificuldades para pedir ajuda. Esta página orienta famílias de Ribeirão Preto sem anunciar clínica feminina, ala exclusiva ou vagas para mulheres não confirmadas. A sede da Central fica em Araraquara.",
-    "notice": "Atendimento feminino e ambientes separados não foram confirmados. Consulte compatibilidade e disponibilidade; gestação, abstinência e necessidades clínicas exigem avaliação médica.",
+    "intro": "Mulheres podem enfrentar receio de julgamento, responsabilidades de cuidado e dificuldades para pedir ajuda. Esta página orienta famílias de Ribeirão Preto sobre a unidade feminina informada pela instituição em São Carlos (SP), separada da unidade masculina em Araraquara, sem garantia de vaga antes da avaliação.",
+    "notice": "A unidade feminina fica em São Carlos e o endereço é informado pelo contato oficial. Consulte compatibilidade e disponibilidade; gestação, abstinência e necessidades clínicas exigem avaliação médica.",
     "sections": [
       {
         "title": "Escuta sem julgamento e sem estereótipos",
@@ -340,7 +341,7 @@ export const ribeiraoSpecialtyList = [
         "title": "Perguntas sobre privacidade antes de escolher",
         "paragraphs": [
           "Pergunte ao serviço considerado como são organizados alojamento, convivência, participação familiar e proteção de informações pessoais. Não presuma que uma página sobre acolhimento feminino confirma ambiente exclusivo. Essas condições precisam ser verificadas antes de uma decisão ou viagem.",
-          "Na Central, não foi confirmado atendimento feminino nem separação de ambientes por gênero. A família deve consultar a compatibilidade do caso sem garantia de admissão. A sede em Araraquara reúne suporte psicológico, articulação médica e psiquiátrica com serviços parceiros credenciados e equipe multidisciplinar; necessidades hospitalares recebem encaminhamento ao serviço adequado."
+          "A instituição informa unidade feminina em São Carlos, separada da unidade masculina em Araraquara. A família deve consultar a compatibilidade do caso sem garantia de admissão. A sede em Araraquara reúne suporte psicológico, articulação médica e psiquiátrica com serviços parceiros credenciados e equipe multidisciplinar; necessidades hospitalares recebem encaminhamento ao serviço adequado."
         ]
       },
       {
@@ -368,7 +369,7 @@ export const ribeiraoSpecialtyList = [
     "faqs": [
       {
         "question": "A Central possui ala feminina exclusiva?",
-        "answer": "Não há confirmação de ala feminina, ambientes separados ou atendimento feminino disponível. Consulte diretamente compatibilidade e disponibilidade antes de qualquer decisão."
+        "answer": "Sim. A instituição informa unidade feminina em São Carlos (SP), separada da unidade masculina em Araraquara. Consulte compatibilidade e disponibilidade pelo WhatsApp oficial antes de qualquer decisão."
       },
       {
         "question": "Como esclarecer privacidade e rotina para uma mulher?",
@@ -857,7 +858,7 @@ export function ribeiraoSpecialty(key: RibeiraoSpecialtyKey) {
 export function ribeiraoSpecialtyHead(key: RibeiraoSpecialtyKey) {
   const page = ribeiraoSpecialty(key);
   const url = `${siteUrl}${page.path}`;
-  return {
+  return withSearchIntent(page.path, {
     meta: [{ title: page.title }, { name: 'description', content: page.description }, { name: 'robots', content: 'index,follow' }, { property: 'og:title', content: page.title }, { property: 'og:description', content: page.description }, { property: 'og:type', content: 'website' }, { property: 'og:url', content: url }, { name: 'twitter:card', content: 'summary_large_image' }],
     links: [{ rel: 'canonical', href: url }],
     scripts: [{ type: 'application/ld+json', children: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
@@ -871,5 +872,5 @@ export function ribeiraoSpecialtyHead(key: RibeiraoSpecialtyKey) {
       ] },
       { '@type': 'FAQPage', mainEntity: page.faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }
     ] }) }]
-  };
+  });
 }

@@ -1,6 +1,7 @@
 import { regionalCityAccess } from "./regional-city-access";
 import { whatsappHref, whatsappNumber } from "./site";
 import { psychiatricPagePath, psychiatricWhatsappMessage } from "./psychiatric-care";
+import { searchIntentFor, searchIntentWhatsappMessage } from "./search-intent-metadata";
 
 const pageMessages: Record<string, string> = { [psychiatricPagePath]: psychiatricWhatsappMessage };
 
@@ -13,7 +14,8 @@ export function routeCityName(pathname: string): string | undefined {
 }
 
 export function contextualWhatsappHref(pathname: string): string {
-  const pageMessage = pageMessages[pathname.replace(/\/$/, "")];
+  const intent = searchIntentFor(pathname);
+  const pageMessage = pageMessages[pathname.replace(/\/$/, "")] ?? (intent ? searchIntentWhatsappMessage(intent) : undefined);
   if (pageMessage) return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(pageMessage)}`;
   const city = routeCityName(pathname);
   if (!city) return whatsappHref;
@@ -21,5 +23,5 @@ export function contextualWhatsappHref(pathname: string): string {
 }
 
 export function showConversionFaq(pathname: string): boolean {
-  return pathname === "/" || Boolean(routeCityName(pathname)) || pathname === "/clinica-de-reabilitacao" || pathname === "/tratamento-jogos-compulsivos-apostas";
+  return pathname === "/" || Boolean(routeCityName(pathname)) || pathname === "/clinica-de-reabilitacao" || pathname === "/tratamento-jogos-compulsivos-apostas" || (Boolean(searchIntentFor(pathname)) && pathname !== "/blog");
 }

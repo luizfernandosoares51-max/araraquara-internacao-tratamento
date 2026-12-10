@@ -1,3 +1,4 @@
+import { withSearchIntent } from "@/lib/search-intent-metadata";
 import { SatelliteBreadcrumb } from "@/components/regional-authority-blocks";
 import { RegionalContactActions } from "@/components/regional-contact-actions";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -16,7 +17,7 @@ const pageUrl = `${siteUrl}/tratamento-jogos-compulsivos-apostas`;
 
 export const Route = createFileRoute("/tratamento-jogos-compulsivos-apostas")({
   staticData: { sitemap: true },
-  head: () => ({
+  head: () => withSearchIntent("/tratamento-jogos-compulsivos-apostas", {
     meta: [
       { title },
       { name: "description", content: description },

@@ -28,6 +28,7 @@ import { VLibrasWidget } from "../components/vlibras-widget";
 import { ScrollToTop } from "../components/scroll-to-top";
 import { ConversionFaq } from "../components/conversion-faq";
 import { ContextualWhatsApp } from "../components/contextual-whatsapp";
+import { SearchIntentContact } from "../components/search-intent-contact";
 import { showConversionFaq } from "../lib/contextual-whatsapp";
 
 function NotFoundComponent() {
@@ -168,6 +169,7 @@ function RootComponent() {
         <GlobalSiteHeader />
         <MobileTrustBar pathname={pathname} />
         <div id="conteudo-principal" tabIndex={-1}><Outlet /></div>
+        <SearchIntentContact pathname={pathname} />
         {pathname !== "/" && showConversionFaq(pathname) && <ConversionFaq pathname={pathname} />}
         <InstitutionalFooter />
         <div className="floating-contact-spacer" aria-hidden="true" />

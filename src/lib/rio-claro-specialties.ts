@@ -1,3 +1,4 @@
+import { withSearchIntent } from "./search-intent-metadata";
 import { specialtyScope, specialtySources, type SpecialtyKey as BaseSpecialtyKey } from './araraquara-specialties';
 import { institutionalLocalBusiness } from './institutional';
 import { siteUrl } from './site';
@@ -322,7 +323,7 @@ export const rioClaroSpecialtyList = Object.values(rioClaroSpecialties);
 export function rioClaroSpecialtyHead(key: SpecialtyKey) {
   const page = rioClaroSpecialties[key];
   const url = `${siteUrl}${page.path}`;
-  return {
+  return withSearchIntent(page.path, {
     meta: [{ title: page.title }, { name: 'description', content: page.description }, { name: 'robots', content: 'index,follow' }, { property: 'og:title', content: page.title }, { property: 'og:description', content: page.description }, { property: 'og:type', content: 'website' }, { property: 'og:url', content: url }, { name: 'twitter:card', content: 'summary_large_image' }],
     links: [{ rel: 'canonical', href: url }],
     scripts: [{ type: 'application/ld+json', children: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
@@ -336,5 +337,5 @@ export function rioClaroSpecialtyHead(key: SpecialtyKey) {
       ] },
       { '@type': 'FAQPage', mainEntity: page.faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) }
     ] }) }]
-  };
+  });
 }
