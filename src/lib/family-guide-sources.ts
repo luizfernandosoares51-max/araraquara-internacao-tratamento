@@ -1,6 +1,17 @@
 export const mentalHealthSource = "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt3088_23_12_2011_rep.html";
 export const gamblingSource = "https://bvsms.saude.gov.br/bvs/publicacoes/linha_cuidado_problemas_jogos_apostas.pdf";
 export const municipalGuideSources: Record<string, string> = {
+  "rincao-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "santa-lucia-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "boa-esperanca-do-sul-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "sertaozinho-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "bebedouro-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "catanduva-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "cravinhos-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "jardinopolis-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "brodowski-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "batatais-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
+  "barretos-sp": "https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps",
   araraquara: "https://araraquara.sp.gov.br/atencao-especializada",
   "americo-brasiliense-sp": "https://americobrasiliense.sp.gov.br/site/saude/",
   "descalvado-sp": "https://www.descalvado.sp.gov.br/novoportal/prefeitura/index.php/portal/secretarias/45c48cce2e2d7fbdea1afc51c7c6ad26",

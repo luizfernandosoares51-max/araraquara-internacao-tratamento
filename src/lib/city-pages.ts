@@ -442,6 +442,48 @@ export const cityPages: CityPageData[] = [
   },
 ];
 
+/** Regional-orientation pages: no own unit in these cities; units are Araraquara (male), São Carlos (female) and Matão. */
+function regionalOrientationCity(slug: string, name: string, region: string, relatedSlugs: string[]): CityPageData {
+  return {
+    slug, name, preposition: "de",
+    intro: `Se alguém da sua família em ${name} está sofrendo com álcool ou outras drogas, você não precisa decidir tudo sozinho. Uma conversa sigilosa e sem julgamento ajuda a organizar os próximos passos.`,
+    localHeading: `Orientação regional para famílias de ${name}`,
+    localContext: `A Central não mantém unidade física em ${name}. Famílias da cidade recebem orientação regional pelo WhatsApp e telefone 24h, com informações sobre as unidades informadas pela instituição — masculina em Araraquara, feminina em São Carlos e unidade em Matão — e sobre o caminho mais adequado a partir da região de ${region}.`,
+    welcomeHeading: "Sigilo e escuta desde o primeiro contato",
+    welcomeText: "O primeiro contato serve para ouvir a situação, esclarecer dúvidas e explicar como funciona o acolhimento voluntário. Nenhuma decisão é tomada sem que a família entenda as etapas, os limites e as condições.",
+    dependencyHeading: "Quando o uso de drogas muda a rotina da casa",
+    dependencyText: `Sumiços, dívidas, conflitos e dificuldade de parar são sinais que mobilizam muitas famílias de ${name}. A avaliação individual ajuda a entender necessidades e possibilidades de cuidado, sem fórmulas prontas nem promessa de resultado.`,
+    alcoholHeading: "Quando o álcool passa a preocupar",
+    alcoholText: "O consumo frequente de álcool pode afetar saúde, trabalho e relações. Sintomas de abstinência exigem avaliação médica; a Central orienta a família e encaminha para serviços habilitados quando necessário.",
+    familyHeading: "SUS, CAPS e acolhimento: qual caminho procurar",
+    familyText: `O SUS e o CAPS de ${name} ou da região são a porta de entrada gratuita para saúde mental, álcool e drogas e podem ser procurados diretamente. A Central atua de forma complementar, orientando sobre acolhimento particular ou por reembolso, conforme avaliação e disponibilidade.`,
+    contactHeading: `Fale com a Central a partir de ${name}`,
+    contactText: "O atendimento começa pelo WhatsApp ou pelo telefone (16) 99765-4579, 24 horas. Em risco à vida, ligue para o SAMU 192; em sofrimento emocional, o CVV atende pelo 188.",
+    seoDescription: `Orientação regional 24h para famílias de ${name}: sigilo, escuta sem julgamento e clareza sobre SUS, CAPS e acolhimento. Fale pelo WhatsApp.`,
+    relatedSlugs,
+    faqs: [
+      { question: `A Central tem unidade em ${name}?`, answer: `Não. Para ${name}, a Central oferece orientação regional. As unidades informadas pela instituição ficam em Araraquara (masculina), São Carlos (feminina) e Matão.` },
+      { question: `Qual a diferença entre o CAPS de ${name} e o acolhimento da Central?`, answer: "O CAPS e a rede SUS oferecem atendimento público e gratuito e devem ser procurados diretamente. O acolhimento da Central é voluntário, particular ou por reembolso, e depende de avaliação e disponibilidade." },
+      { question: "A conversa pelo WhatsApp é sigilosa?", answer: "Sim. O contato é tratado com sigilo, e a família compartilha apenas o necessário para a orientação inicial." },
+      { question: "Existe vaga garantida ou prazo de chegada?", answer: "Não. Vagas, visitas e eventual remoção dependem de avaliação, trajeto e disponibilidade confirmados pelo plantão. Em risco imediato, procure o SAMU 192." },
+    ],
+  };
+}
+
+cityPages.push(
+  regionalOrientationCity("rincao-sp", "Rincão", "Araraquara", ["santa-lucia-sp", "boa-esperanca-do-sul-sp"]),
+  regionalOrientationCity("santa-lucia-sp", "Santa Lúcia", "Araraquara", ["rincao-sp", "boa-esperanca-do-sul-sp"]),
+  regionalOrientationCity("boa-esperanca-do-sul-sp", "Boa Esperança do Sul", "Araraquara", ["rincao-sp", "santa-lucia-sp"]),
+  regionalOrientationCity("sertaozinho-sp", "Sertãozinho", "Ribeirão Preto", ["cravinhos-sp", "jardinopolis-sp"]),
+  regionalOrientationCity("bebedouro-sp", "Bebedouro", "Araraquara", ["rincao-sp", "santa-lucia-sp"]),
+  regionalOrientationCity("catanduva-sp", "Catanduva", "Araraquara", ["rincao-sp", "santa-lucia-sp"]),
+  regionalOrientationCity("cravinhos-sp", "Cravinhos", "Ribeirão Preto", ["sertaozinho-sp", "jardinopolis-sp"]),
+  regionalOrientationCity("jardinopolis-sp", "Jardinópolis", "Ribeirão Preto", ["sertaozinho-sp", "cravinhos-sp"]),
+  regionalOrientationCity("brodowski-sp", "Brodowski", "Ribeirão Preto", ["sertaozinho-sp", "cravinhos-sp"]),
+  regionalOrientationCity("batatais-sp", "Batatais", "Ribeirão Preto", ["sertaozinho-sp", "cravinhos-sp"]),
+  regionalOrientationCity("barretos-sp", "Barretos", "Araraquara", ["rincao-sp", "santa-lucia-sp"]),
+);
+
 const dedicatedCitySlugs = new Set([
   "sao-carlos-sp",
   "rio-claro-sp",

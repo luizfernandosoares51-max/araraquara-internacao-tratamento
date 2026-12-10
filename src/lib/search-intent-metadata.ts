@@ -34,6 +34,61 @@ const rc = "/clinica-de-recuperacao-em-rio-claro-sp" as const;
 const rp = "/clinica-de-recuperacao-em-ribeirao-preto-sp" as const;
 
 export const searchIntentPages: Record<string, SearchIntent> = {
+  "/clinica-de-recuperacao-em-rincao-sp": {
+    title: "Clínica de Recuperação em Rincão SP | Orientação 24h",
+    description: "Famílias de Rincão recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Rincão",
+  },
+  "/clinica-de-recuperacao-em-santa-lucia-sp": {
+    title: "Clínica de Recuperação em Santa Lúcia SP | Orientação 24h",
+    description: "Famílias de Santa Lúcia recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Santa Lúcia",
+  },
+  "/clinica-de-recuperacao-em-boa-esperanca-do-sul-sp": {
+    title: "Clínica de Recuperação em Boa Esperança do Sul | Apoio 24h",
+    description: "Famílias de Boa Esperança do Sul têm orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Boa Esperança do Sul",
+  },
+  "/clinica-de-recuperacao-em-sertaozinho-sp": {
+    title: "Clínica de Recuperação em Sertãozinho SP | Orientação 24h",
+    description: "Famílias de Sertãozinho recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Sertãozinho",
+  },
+  "/clinica-de-recuperacao-em-bebedouro-sp": {
+    title: "Clínica de Recuperação em Bebedouro SP | Orientação 24h",
+    description: "Famílias de Bebedouro recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Bebedouro",
+  },
+  "/clinica-de-recuperacao-em-catanduva-sp": {
+    title: "Clínica de Recuperação em Catanduva SP | Orientação 24h",
+    description: "Famílias de Catanduva recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Catanduva",
+  },
+  "/clinica-de-recuperacao-em-cravinhos-sp": {
+    title: "Clínica de Recuperação em Cravinhos SP | Orientação 24h",
+    description: "Famílias de Cravinhos recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Cravinhos",
+  },
+  "/clinica-de-recuperacao-em-jardinopolis-sp": {
+    title: "Clínica de Recuperação em Jardinópolis SP | Orientação 24h",
+    description: "Famílias de Jardinópolis recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Jardinópolis",
+  },
+  "/clinica-de-recuperacao-em-brodowski-sp": {
+    title: "Clínica de Recuperação em Brodowski SP | Orientação 24h",
+    description: "Famílias de Brodowski recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Brodowski",
+  },
+  "/clinica-de-recuperacao-em-batatais-sp": {
+    title: "Clínica de Recuperação em Batatais SP | Orientação 24h",
+    description: "Famílias de Batatais recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Batatais",
+  },
+  "/clinica-de-recuperacao-em-barretos-sp": {
+    title: "Clínica de Recuperação em Barretos SP | Orientação 24h",
+    description: "Famílias de Barretos recebem orientação regional 24h, sigilo e escuta sem julgamento, com clareza sobre SUS, CAPS e acolhimento. Fale no WhatsApp.",
+    topic: "orientação regional em Barretos",
+  },
   "/contato": {
     title: "Contato 24h pelo WhatsApp | Central de Acolhimento",
     description: "Fale com a Central pelo WhatsApp ou pelo telefone (16) 99765-4579. Escuta sem julgamento, sigilo e orientação 24h para a família dar o próximo passo.",

@@ -1,3 +1,4 @@
+import { withSearchIntent } from "@/lib/search-intent-metadata";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 
 import { CityPageTemplate } from "@/components/city-page-template";
@@ -26,7 +27,7 @@ export const Route = createFileRoute("/$citySlug")({
     const pageUrl = `${siteUrl}/clinica-de-recuperacao-em-${loaderData.slug}`;
     const title = `Clínica de Recuperação em ${loaderData.name} | Central`;
 
-    return {
+    return withSearchIntent(`/clinica-de-recuperacao-em-${loaderData.slug}`, {
       meta: [
         { title },
         { name: "description", content: loaderData.seoDescription },
@@ -78,7 +79,7 @@ export const Route = createFileRoute("/$citySlug")({
           }),
         },
       ],
-    };
+    });
   },
   component: CityRoutePage,
 });
