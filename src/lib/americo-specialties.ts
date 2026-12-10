@@ -280,7 +280,7 @@ export const americoSpecialtyList = [
     "faqs": [
       {
         "question": "Existe unidade feminina da Central em Américo?",
-        "answer": "Não. A sede fica em Araraquara e não há confirmação de ala feminina exclusiva. Esta página oferece orientação."
+        "answer": "Não em Américo Brasiliense. A instituição informa unidade feminina em São Carlos (SP), separada da unidade masculina em Araraquara. Consulte disponibilidade pelo WhatsApp oficial."
       },
       {
         "question": "A privacidade é absoluta?",
