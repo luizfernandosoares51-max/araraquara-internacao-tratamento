@@ -1,1 +1,1 @@
-export const mobileTrustSeals = ["Atendimento 24h", "Equipe Médica", "Sigilo Absoluto"] as const;
+export const mobileTrustSeals = ["Orientação 24h", "Equipe Multidisciplinar", "Atendimento Sigiloso"] as const;

@@ -7,7 +7,7 @@ export type SaoCarlosSpecialtyKey = SpecialtyKey | 'women' | 'gambling' | 'insur
 type SpecialtyPath = '/clinica-recuperacao-feminina-sao-carlos' | '/tratamento-jogos-compulsivos-apostas-sao-carlos' | '/clinica-recuperacao-convenio-sao-carlos' | '/tratamento-dependencia-jovens-sao-carlos' | '/dependencia-medicamentos-tarja-preta-sao-carlos' | '/tratamento-alcoolismo-sao-carlos' | '/tratamento-cocaina-crack-sao-carlos' | '/internacao-involuntaria-sao-carlos' | '/internacao-voluntaria-sao-carlos' | '/resgate-remocao-sao-carlos';
 type Specialty = {
   key: SaoCarlosSpecialtyKey; path: SpecialtyPath; label: string; summary: string; title: string; description: string;
-  heading: string; intro: string; notice: string; condition?: string;
+  h1?: string; heading: string; intro: string; notice: string; condition?: string;
   sections: { title: string; paragraphs: string[] }[];
   steps: { title: string; text: string }[];
   faqs: { question: string; answer: string }[];
@@ -178,11 +178,43 @@ export const saoCarlosSpecialties: Record<SaoCarlosSpecialtyKey, Specialty> = {
   },
   women: {
     key: 'women', path: '/clinica-recuperacao-feminina-sao-carlos', label: "Clínica de Recuperação Feminina", summary: "Privacidade, individualidade e suporte psicossocial.",
-    title: "Clínica de Recuperação Feminina para São Carlos - SP | Acolhimento em Araraquara", description: "Orientação reservada para mulheres de São Carlos e suas famílias: suporte psicossocial, equipe multidisciplinar e acolhimento voluntário na sede em Araraquara.",
-    heading: "Cuidado que respeita a privacidade e a individualidade feminina", intro: "Mulheres de São Carlos que enfrentam o uso de álcool ou outras drogas muitas vezes carregam também culpa, responsabilidades familiares e medo de exposição. A Central oferece escuta reservada e orientação sobre acolhimento voluntário na sede própria, em Araraquara; não há unidade da Central em São Carlos.", notice: "A Central não possui equipe médica ou de enfermagem própria. Avaliações médicas e psiquiátricas ocorrem com profissionais e serviços parceiros credenciados. Em risco imediato, ligue para o SAMU 192.", condition: "Dependência química em mulheres",
-    sections: [{"title": "Escuta reservada desde o primeiro contato", "paragraphs": ["A conversa inicial pode ser feita pela própria mulher ou por alguém de confiança, com o cuidado de compartilhar apenas o necessário. Questões como maternidade, trabalho e relacionamentos são acolhidas sem julgamento.", "As informações da triagem não são armazenadas pelo site; o envio do resumo ao WhatsApp é sempre uma escolha de quem preenche."]}, {"title": "Suporte psicossocial e equipe multidisciplinar", "paragraphs": ["A proposta informada pela Central inclui suporte psicológico com Margareth C. V. Moraes, CRP 06/130268, 12 Passos, laborterapia, convivência terapêutica e prevenção à recaída, com supervisão diária da equipe multidisciplinar.", "Necessidades médicas, ginecológicas ou psiquiátricas são articuladas com profissionais parceiros credenciados, conforme cada caso."]}, {"title": "Amparo legal e direitos", "paragraphs": ["O acolhimento voluntário depende da adesão da pessoa. As Leis Federais 10.216/2001 e 13.840/2019 protegem os direitos de quem busca tratamento; a internação involuntária é excepcional e ocorre somente em unidade médica habilitada, mediante avaliação médica."]}],
-    steps: [{ title: 'Verificar a urgência', text: 'Em risco imediato à vida, ligue para o SAMU 192 antes de qualquer contato com a Central.' }, { title: 'Conversar com o plantão', text: 'Informe São Carlos como cidade de origem e descreva a situação pelo WhatsApp ou telefone (16) 99765-4579.' }, { title: 'Avaliar o caminho', text: 'A coordenação explica condições, documentos e encaminhamentos, sem garantia de vaga.' }],
-    faqs: [{"question": "O atendimento feminino acontece em São Carlos?", "answer": "Sim. A instituição informa a unidade feminina em São Carlos, vinculada ao Centro de Reabilitação Terapêutico Morada do Sol. Endereço, perfil de acolhimento e disponibilidade são confirmados pelo WhatsApp oficial (16) 99765-4579 antes de qualquer deslocamento."}, {"question": "Há médico próprio para mulheres na Central?", "answer": "Não. A articulação médica e psiquiátrica é feita com profissionais e serviços parceiros credenciados; a Central conta com equipe multidisciplinar e suporte psicológico."}, {"question": "Qual o papel do CAPS de São Carlos e do SAMU 192?", "answer": "O CAPS de São Carlos segue como porta pública de cuidado em saúde mental e pode acompanhar o caso. Em risco imediato à vida, ligue para o SAMU 192. A Central oferece orientação particular complementar, sem substituir a rede pública."}]
+    title: "Clínica de Recuperação em São Carlos SP | Unidade Feminina 24h",
+    description: "Acolhimento especializado e discreto para mulheres em São Carlos SP. Orientação familiar 24h via WhatsApp, equipe multidisciplinar e acompanhamento seguro. Fale agora.",
+    h1: "Clínica de Recuperação em São Carlos – Unidade Feminina",
+    heading: "Acolhimento especializado e discreto para mulheres em São Carlos",
+    intro: "A unidade feminina em São Carlos é vinculada ao Centro de Reabilitação Terapêutico Morada do Sol (CNPJ 40.241.645/0001-30) e oferece acolhimento voluntário para mulheres, com ambiente reservado, suporte psicossocial individualizado e rotina terapêutica. Ela é separada da unidade masculina de Araraquara e da unidade de Matão; o endereço de São Carlos é informado pelo contato oficial.",
+    notice: "O acolhimento voluntário depende de avaliação e consentimento. Quando há indicação de internação involuntária, a Central orienta a família e encaminha para unidade médica habilitada, conforme as Leis Federais 10.216/2001 e 13.840/2019. Em risco imediato, ligue para o SAMU 192.",
+    condition: "Dependência química em mulheres",
+    sections: [
+      { title: "Acolhimento especializado para mulheres em São Carlos", paragraphs: [
+        "A clínica de recuperação feminina em São Carlos recebe mulheres que buscam tratamento para dependência química em um ambiente reservado, com privacidade, segurança e respeito à individualidade. A rotina considera a história de cada pessoa, sem julgamento nem promessa de cura ou resultado.",
+        "O suporte psicossocial individualizado e a convivência terapêutica ajudam a organizar o cuidado, os vínculos e a prevenção à recaída. A admissão é precedida de avaliação de compatibilidade e consulta de disponibilidade pelo canal oficial."
+      ] },
+      { title: "Orientação familiar 24h e atendimento sigiloso", paragraphs: [
+        "A própria mulher ou um familiar pode conversar com o plantão de orientação 24h pelo WhatsApp ou telefone (16) 99765-4579. O primeiro contato esclarece o acolhimento, as visitas e os próximos passos, sem compromisso de internação ou garantia de vaga.",
+        "As conversas são tratadas com discrição e os dados devem se limitar ao necessário para a orientação. As respostas da triagem no site ficam apenas na sessão do navegador; compartilhar o resumo pelo WhatsApp é uma escolha explícita de quem preenche."
+      ] },
+      { title: "Como funciona o tratamento e a equipe multidisciplinar", paragraphs: [
+        "A proposta inclui suporte psicológico com Margareth C. V. Moraes, CRP 06/130268, conscientização em 12 Passos, laborterapia, convivência terapêutica e plano de prevenção à recaída. A equipe multidisciplinar oferece supervisão diária e cuidados contínuos conforme o plano individual.",
+        "A articulação médica e psiquiátrica acontece com profissionais e serviços parceiros credenciados, conforme cada caso. Necessidades hospitalares, desintoxicação médica e outras intervenções clínicas são encaminhadas ao serviço habilitado adequado.",
+        "O acolhimento na unidade feminina é voluntário. A internação involuntária é excepcional, exige avaliação e autorização médica e ocorre somente em unidade médica habilitada; a Central orienta a família sobre os trâmites da Lei Federal 13.840/2019 sem atribuir essa internação à unidade de acolhimento."
+      ] },
+      { title: "Acesso regional e logística para famílias de São Carlos e região", paragraphs: [
+        "Famílias de São Carlos e região podem agendar visitas e consultar condições de deslocamento pelo plantão. Remoção e translado dependem de avaliação, agendamento e disponibilidade; a orientação 24h não significa saída imediata de transporte.",
+        "Antes de viajar, confirme o endereço e o horário de recepção da unidade feminina pelo contato oficial. O endereço da unidade masculina em Araraquara e a localização da unidade de Matão não devem ser usados como destino do acolhimento feminino em São Carlos."
+      ] }
+    ],
+    steps: [
+      { title: 'Conversar com privacidade', text: 'Fale com o plantão 24h pelo WhatsApp ou telefone (16) 99765-4579.' },
+      { title: 'Avaliar o acolhimento', text: 'A equipe esclarece compatibilidade, documentos e disponibilidade, sem garantia de vaga.' },
+      { title: 'Confirmar antes de sair', text: 'Receba o endereço de São Carlos e combine visita ou deslocamento pelo canal oficial.' }
+    ],
+    faqs: [
+      { question: "O atendimento feminino acontece em São Carlos?", answer: "Sim. A unidade feminina em São Carlos é vinculada ao Centro de Reabilitação Terapêutico Morada do Sol (CNPJ 40.241.645/0001-30). O endereço, o perfil de acolhimento e a disponibilidade são confirmados pelo WhatsApp oficial (16) 99765-4579 antes de qualquer deslocamento." },
+      { question: "Como funciona a orientação familiar 24h?", answer: "O plantão de orientação funciona 24 horas pelo WhatsApp e telefone para esclarecer dúvidas e organizar os próximos passos. A disponibilidade de acolhimento e a execução de transporte são confirmadas separadamente, mediante avaliação e agendamento." },
+      { question: "A unidade feminina realiza internação involuntária?", answer: "Não. A unidade feminina realiza acolhimento voluntário. A internação involuntária exige avaliação e autorização médica e ocorre em unidade médica habilitada, conforme as Leis Federais 10.216/2001 e 13.840/2019; a Central orienta a família sobre o encaminhamento." },
+      { question: "Qual o papel do CAPS de São Carlos e do SAMU 192?", answer: "O CAPS de São Carlos segue como porta pública de cuidado em saúde mental e pode acompanhar o caso. Em risco imediato à vida, ligue para o SAMU 192. A Central oferece orientação particular complementar, sem substituir a rede pública." }
+    ]
   },
   gambling: {
     key: 'gambling', path: '/tratamento-jogos-compulsivos-apostas-sao-carlos', label: "Tratamento de Jogos Compulsivos e Apostas", summary: "Apostas esportivas, jogos online e apoio à família.",

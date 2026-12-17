@@ -1,12 +1,18 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { RegionalSeoGrid } from "@/components/regional-seo-grid";
-import { Mail, Phone } from "lucide-react";
+import { Mail, MessageCircle, Phone } from "lucide-react";
 import { institutionalAffiliation, institutionalIdentity, institutionalLinks } from "@/lib/institutional";
 import { TechnicalResponsibility } from "@/components/technical-responsibility";
 import { InstitutionalLocation } from "@/components/institutional-location";
 import { emailDisplay, emailHref, phoneDisplay, phoneHref, instagramHref, facebookHref } from "@/lib/site";
+import { cityWhatsappHref } from "@/lib/regional-city-access";
+
+const saoCarlosWomenPath = "/clinica-recuperacao-feminina-sao-carlos";
 
 export function InstitutionalFooter() {
+  const pathname = useLocation({ select: location => location.pathname });
+  const isSaoCarlosWomen = pathname === saoCarlosWomenPath;
+
   return (
     <footer className="home-serene border-t border-border bg-background px-5 py-12 text-foreground sm:px-8" aria-label="Informações institucionais">
       <div className="mx-auto max-w-6xl">
@@ -37,6 +43,13 @@ export function InstitutionalFooter() {
             </nav>
           </section>
         </div>
+        {isSaoCarlosWomen ? <section className="mt-8 border-t border-border pt-6" aria-label="Contato da unidade feminina de São Carlos">
+          <p className="text-sm font-semibold">Unidade feminina em São Carlos · orientação familiar 24h</p>
+          <div className="mt-4 flex flex-col gap-2 sm:flex-row">
+            <a href={cityWhatsappHref("São Carlos")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-whatsapp px-4 py-3 text-sm font-semibold text-whatsapp-foreground hover:bg-whatsapp/90"><MessageCircle className="size-4 shrink-0" aria-hidden="true" />Falar no WhatsApp Agora – Plantão 24h</a>
+            <a href={phoneHref} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-border px-4 py-3 text-sm font-semibold text-primary"><Phone className="size-4 shrink-0" aria-hidden="true" />Ligar com Sigilo · {phoneDisplay}</a>
+          </div>
+        </section> : null}
         <div className="mt-9"><RegionalSeoGrid /></div>
         <div className="mt-9 flex flex-wrap gap-x-6 gap-y-2 border-t border-border pt-5 text-sm text-muted-foreground">
           <Link to="/">Início</Link><Link to="/cidades">Cidades</Link><Link to="/blog">Blog</Link><Link to="/videos">Vídeos</Link>
