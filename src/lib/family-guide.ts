@@ -1,12 +1,12 @@
 export type GuidePath = "self" | "family" | "welcome" | "substances" | "gambling" | "public";
 export type SafetyAnswer = "no" | "yes" | "unsure";
-export type GuideLink = { title: string; to: "/familia" | "/acolhimento" | "/clinica-de-reabilitacao" | "/blog/alcoolismo-quando-o-consumo-se-torna-um-problema" | "/blog/dependencia-quimica-sinais-consequencias-tratamento" | "/blog/como-escolher-uma-clinica-de-reabilitacao" };
+export type GuideLink = { title: string; to: "/clinica-de-recuperacao-em-araraquara" | "/clinica-de-recuperacao-em-araraquara" | "/clinica-de-reabilitacao" | "/blog/alcoolismo-quando-o-consumo-se-torna-um-problema" | "/blog/dependencia-quimica-sinais-consequencias-tratamento" | "/blog/como-escolher-uma-clinica-de-reabilitacao" };
 type GuideChoice = { id: string; label: string; title: string; steps: readonly string[]; links: readonly GuideLink[] };
 export type GuideJourney = { id: GuidePath; label: string; question: string; summary: string; choices: readonly GuideChoice[] };
 
-const familyLink: GuideLink = { title: "Orientação para a família", to: "/familia" };
+const familyLink: GuideLink = { title: "Orientação para a família", to: "/clinica-de-recuperacao-em-araraquara" };
 const clinicLink: GuideLink = { title: "Entenda as possibilidades de cuidado", to: "/clinica-de-reabilitacao" };
-const welcomeLink: GuideLink = { title: "Como funciona o acolhimento", to: "/acolhimento" };
+const welcomeLink: GuideLink = { title: "Como funciona o acolhimento", to: "/clinica-de-recuperacao-em-araraquara" };
 
 export const guideJourneys: readonly GuideJourney[] = [
   { id: "self", label: "Estou procurando ajuda para mim.", question: "O que você gostaria de fazer primeiro?", summary: "Você pode começar por uma conversa reservada com um profissional e participar das decisões sobre seu cuidado.", choices: [

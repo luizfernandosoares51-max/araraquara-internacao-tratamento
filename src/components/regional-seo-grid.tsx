@@ -6,7 +6,7 @@ import { institutionalNetwork } from "@/lib/institutional";
 
 const featuredCityLinks = [
   { to: "/clinica-de-recuperacao-em-araraquara", label: "Clínica de Recuperação em Araraquara SP" },
-  { to: "/clinica-de-recuperacao-em-sao-carlos-sp", label: "Unidade Feminina São Carlos SP" },
+  { to: "/clinica-recuperacao-feminina-sao-carlos", label: "Unidade Feminina São Carlos SP" },
   { to: "/clinica-de-recuperacao-em-matao-sp", label: "Unidade Matão SP" },
   { to: "/resgate-remocao-araraquara", label: "Remoção: Plantão de Orientação 24h" },
   { to: "/internacao-psiquiatrica-araraquara", label: "Internação Psiquiátrica em Araraquara" },
@@ -27,6 +27,7 @@ export function RegionalSeoGrid() {
           {institutionalNetwork.regionalStatement}
         </p>
       </div>
+      <details className="regional-disclosure mt-5"><summary className="min-h-12 cursor-pointer py-3 font-semibold text-primary">Explorar cidades e especialidades da região</summary><div>
       <nav aria-label="Cidades vizinhas em destaque" className="mt-6">
         <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {featuredCityLinks.map((item) => (
@@ -44,8 +45,9 @@ export function RegionalSeoGrid() {
         ))}
       </nav>
       <Button asChild className="mt-6 min-h-12 whitespace-normal px-5 py-3 text-center">
-        <Link to="/cidades">Ver todas as 19 cidades atendidas<ArrowRight className="size-4" aria-hidden="true" /></Link>
+        <Link to="/cidades">Ver todas as cidades atendidas<ArrowRight className="size-4" aria-hidden="true" /></Link>
       </Button>
+      </div></details>
     </section>
   );
 }

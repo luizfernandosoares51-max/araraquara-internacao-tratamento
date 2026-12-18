@@ -634,3 +634,13 @@ html.high-contrast {
   --team-surface: var(--a11y-black);
   --team-copy: var(--a11y-white);
 }
+
+/* Native disclosures preserve initial-HTML links and shorten phone reading. */
+@media (min-width: 768px) {
+  .regional-disclosure:not([open]) > div { display: block; }
+  .regional-disclosure > summary { display: none; }
+}
+@media (max-width: 767px) {
+  .regional-seo-grid { padding-block: 1.25rem; }
+  .regional-disclosure > summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+}

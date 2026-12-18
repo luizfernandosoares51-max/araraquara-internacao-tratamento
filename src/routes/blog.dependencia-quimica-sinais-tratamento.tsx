@@ -233,8 +233,8 @@ function ArticlePage() {
             {[
               { to: "/clinica-de-reabilitacao" as const, label: "Guia sobre clínica de reabilitação", text: "Entenda como avaliação, tratamento e continuidade do cuidado se relacionam." },
               { to: "/blog/dependencia-quimica-sinais-consequencias-tratamento" as const, label: "Consequências e caminhos de tratamento", text: "Aprofunde os impactos da dependência e as diferentes possibilidades de cuidado." },
-              { to: "/acolhimento" as const, label: "Como funciona o acolhimento", text: "Conheça o início da escuta e da orientação para cada situação." },
-              { to: "/familia" as const, label: "Orientação para a família", text: "Veja formas responsáveis de oferecer apoio e estabelecer limites." },
+              { to: "/clinica-de-recuperacao-em-araraquara" as const, label: "Como funciona o acolhimento", text: "Conheça o início da escuta e da orientação para cada situação." },
+              { to: "/clinica-de-recuperacao-em-araraquara" as const, label: "Orientação para a família", text: "Veja formas responsáveis de oferecer apoio e estabelecer limites." },
             ].map((item) => (
               <Link key={item.to} to={item.to} className="glass-panel rounded-xl p-5">
                 <span className="font-semibold text-foreground">{item.label}</span>

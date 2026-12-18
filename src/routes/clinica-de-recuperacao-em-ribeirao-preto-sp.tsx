@@ -267,7 +267,7 @@ function OfficialRibeiraoPretoPage() {
               <p>Uma família costuma começar a procurar ajuda quando percebe que o consumo deixou de ser um episódio isolado e passou a interferir em escolhas, vínculos, trabalho, finanças ou segurança. A dificuldade de controlar o uso e as tentativas anteriores de parar também podem indicar a necessidade de avaliação.</p>
               <p>O tratamento para dependência química em Ribeirão Preto não deve partir de um diagnóstico feito pela internet nem de uma solução igual para todos. Histórico de uso, condições de saúde, riscos atuais, apoio familiar e necessidades de acompanhamento precisam ser compreendidos individualmente.</p>
               <p>A participação da família pode contribuir com fatos importantes e apoio ao longo do processo. Procurar orientação é diferente de decidir por uma internação: esse contato inicial ajuda a conhecer caminhos e limites antes de qualquer escolha.</p>
-              <Link to="/tratamento" className="inline-flex items-center gap-2 font-semibold text-brand underline underline-offset-4">
+              <Link to="/clinica-de-recuperacao-em-araraquara" className="inline-flex items-center gap-2 font-semibold text-brand underline underline-offset-4">
                 Entenda como funciona o tratamento <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </div>
@@ -360,7 +360,7 @@ function OfficialRibeiraoPretoPage() {
               <p className="text-xs font-bold uppercase text-brand">Escuta e orientação</p>
               <h2 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">Como a Central pode ajudar uma família de Ribeirão Preto</h2>
               <p className="mt-5 leading-8 text-deep/70">Sua família conta com escuta e orientação para organizar os próximos passos a partir de Ribeirão Preto. A equipe apresenta a proposta de acolhimento voluntário na sede em Araraquara, combina a avaliação e ajuda a planejar o deslocamento e as visitas.</p>
-              <Link to="/familia" className="mt-6 inline-flex items-center gap-2 font-semibold text-brand underline underline-offset-4">
+              <Link to="/clinica-de-recuperacao-em-araraquara" className="mt-6 inline-flex items-center gap-2 font-semibold text-brand underline underline-offset-4">
                 Veja orientações para famílias <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </div>
@@ -385,7 +385,7 @@ function OfficialRibeiraoPretoPage() {
               <div className="space-y-5 text-base leading-8 text-deep/70">
                 <p>O primeiro contato busca compreender o perfil da pessoa, o histórico de uso, as necessidades atuais, a situação familiar e o tipo de acompanhamento que pode ser necessário. Esses pontos ajudam a avaliar quais modalidades de tratamento fazem sentido.</p>
                 <p>Quando uma forma de acolhimento é considerada, a família precisa conhecer proposta, condições, localização, disponibilidade e preparativos. Cada caso é individual, e o contato inicial não representa indicação automática de internação.</p>
-                <Link to="/acolhimento" className="inline-flex items-center gap-2 font-semibold text-brand underline underline-offset-4">
+                <Link to="/clinica-de-recuperacao-em-araraquara" className="inline-flex items-center gap-2 font-semibold text-brand underline underline-offset-4">
                   Saiba mais sobre acolhimento <ArrowRight className="size-4" aria-hidden="true" />
                 </Link>
               </div>

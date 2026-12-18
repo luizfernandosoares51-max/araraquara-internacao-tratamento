@@ -26,6 +26,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { AccessibilityMenu } from "../components/AccessibilityMenu";
 import { VLibrasWidget } from "../components/vlibras-widget";
 import { ScrollToTop } from "../components/scroll-to-top";
+import { SpecialtyDiscovery } from "../components/specialty-discovery";
 import { ConversionFaq } from "../components/conversion-faq";
 import { ContextualWhatsApp } from "../components/contextual-whatsapp";
 import { SearchIntentContact } from "../components/search-intent-contact";
@@ -171,6 +172,7 @@ function RootComponent() {
         <div id="conteudo-principal" tabIndex={-1}><Outlet /></div>
         <SearchIntentContact pathname={pathname} />
         {pathname !== "/" && showConversionFaq(pathname) && <ConversionFaq pathname={pathname} />}
+        <SpecialtyDiscovery pathname={pathname} />
         <InstitutionalFooter />
         <div className="floating-contact-spacer" aria-hidden="true" />
       </div>

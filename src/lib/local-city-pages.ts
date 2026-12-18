@@ -42,7 +42,7 @@ export type LocalCityPage = {
   familyHeading: string;
   familyText: string[];
   faqs: { question: string; answer: string }[];
-  relatedLinks: { to: "/clinica-de-reabilitacao" | "/blog" | "/acolhimento" | "/familia" | "/tratamento" | "/cidades"; label: string; description: string }[];
+  relatedLinks: { to: "/clinica-de-reabilitacao" | "/blog" | "/clinica-de-recuperacao-em-araraquara" | "/clinica-de-recuperacao-em-araraquara" | "/clinica-de-recuperacao-em-araraquara" | "/cidades"; label: string; description: string }[];
 };
 
 export const localCityPages = {
@@ -102,8 +102,8 @@ export const localCityPages = {
       { question: "A proximidade entre Matão e Araraquara garante acolhimento?", answer: "Não. Qualquer possibilidade na Central depende de conversa, avaliação individual, disponibilidade e condições aplicáveis." },
     ],
     relatedLinks: [
-      { to: "/familia", label: "Orientação para a família", description: "Organize a conversa e os próximos passos sem culpabilização." },
-      { to: "/tratamento", label: "Entender o tratamento", description: "Conheça princípios e limites de um plano individual." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Orientação para a família", description: "Organize a conversa e os próximos passos sem culpabilização." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Entender o tratamento", description: "Conheça princípios e limites de um plano individual." },
       { to: "/blog", label: "Conteúdos de apoio", description: "Leia guias sobre sinais, álcool, cuidado e recuperação." },
     ],
   },
@@ -161,8 +161,8 @@ export const localCityPages = {
       { question: "É preciso viajar para conversar com a Central?", answer: "Não. A conversa inicial pode ser feita por telefone ou WhatsApp antes de qualquer deslocamento." },
     ],
     relatedLinks: [
-      { to: "/acolhimento", label: "O que significa acolhimento", description: "Entenda como informação e escuta antecedem decisões." },
-      { to: "/familia", label: "Como a família pode participar", description: "Veja formas responsáveis de organizar o primeiro contato." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "O que significa acolhimento", description: "Entenda como informação e escuta antecedem decisões." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Como a família pode participar", description: "Veja formas responsáveis de organizar o primeiro contato." },
       { to: "/cidades", label: "Atendimento por cidade", description: "Consulte a relação de páginas regionais disponíveis." },
     ],
   },
@@ -222,8 +222,8 @@ export const localCityPages = {
     ],
     relatedLinks: [
       { to: "/clinica-de-reabilitacao", label: "Guia sobre clínica de reabilitação", description: "Compare modalidades e critérios antes de decidir." },
-      { to: "/tratamento", label: "Tratamento individualizado", description: "Entenda por que não existe resposta única para todos os casos." },
-      { to: "/familia", label: "Orientação familiar", description: "Prepare perguntas e uma conversa mais segura." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Tratamento individualizado", description: "Entenda por que não existe resposta única para todos os casos." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Orientação familiar", description: "Prepare perguntas e uma conversa mais segura." },
     ],
   },
   "ibitinga-sp": {
@@ -282,8 +282,8 @@ export const localCityPages = {
     ],
     relatedLinks: [
       { to: "/blog", label: "Leituras sobre dependência química", description: "Aprofunde sinais, consequências e caminhos de cuidado." },
-      { to: "/acolhimento", label: "Como começa o acolhimento", description: "Veja o papel da escuta e da avaliação inicial." },
-      { to: "/tratamento", label: "Tratamento e continuidade", description: "Entenda por que acompanhamento não termina numa decisão isolada." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Como começa o acolhimento", description: "Veja o papel da escuta e da avaliação inicial." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Tratamento e continuidade", description: "Entenda por que acompanhamento não termina numa decisão isolada." },
     ],
   },
   "itapolis-sp": {
@@ -342,8 +342,8 @@ export const localCityPages = {
     ],
     relatedLinks: [
       { to: "/clinica-de-reabilitacao", label: "Como avaliar uma clínica", description: "Conheça critérios, limites e perguntas importantes." },
-      { to: "/familia", label: "Família e busca de ajuda", description: "Prepare o contato sem transformar culpa em resposta." },
-      { to: "/tratamento", label: "Modalidades de tratamento", description: "Entenda por que a indicação deve ser individual." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Família e busca de ajuda", description: "Prepare o contato sem transformar culpa em resposta." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Modalidades de tratamento", description: "Entenda por que a indicação deve ser individual." },
     ],
   },
   "ibate-sp": {
@@ -401,7 +401,7 @@ export const localCityPages = {
       { question: "Posso ir à Central sem falar antes?", answer: "Não é recomendado. A avaliação inicial, a disponibilidade e as condições devem ser confirmadas antes de qualquer deslocamento." },
     ],
     relatedLinks: [
-      { to: "/acolhimento", label: "Acolhimento com avaliação", description: "Entenda o que precisa ser esclarecido antes de avançar." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Acolhimento com avaliação", description: "Entenda o que precisa ser esclarecido antes de avançar." },
       { to: "/blog", label: "Informação para reconhecer riscos", description: "Leia conteúdos responsáveis sobre sinais e consequências." },
       { to: "/cidades", label: "Outras páginas locais", description: "Consulte somente cidades com conteúdo publicado." },
     ],
@@ -460,9 +460,9 @@ export const localCityPages = {
       { question: "O CAPS e a Central trabalham juntos?", answer: "Não há parceria declarada. O CAPS pertence à rede pública municipal e a Central é uma instituição independente." },
     ],
     relatedLinks: [
-      { to: "/familia", label: "Preparar a família", description: "Organize limites, fatos e perguntas para o primeiro contato." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Preparar a família", description: "Organize limites, fatos e perguntas para o primeiro contato." },
       { to: "/clinica-de-reabilitacao", label: "Avaliar uma clínica", description: "Saiba o que verificar antes de considerar acolhimento." },
-      { to: "/acolhimento", label: "Acolhimento responsável", description: "Entenda avaliação, disponibilidade e condições." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Acolhimento responsável", description: "Entenda avaliação, disponibilidade e condições." },
     ],
   },
   "porto-ferreira-sp": {
@@ -520,7 +520,7 @@ export const localCityPages = {
       { question: "Existe garantia de acolhimento em Araraquara?", answer: "Não. A possibilidade depende de avaliação, disponibilidade e condições aplicáveis, sem promessa de resultado." },
     ],
     relatedLinks: [
-      { to: "/tratamento", label: "Tratamento e continuidade", description: "Entenda acompanhamento, revisão e participação da família." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Tratamento e continuidade", description: "Entenda acompanhamento, revisão e participação da família." },
       { to: "/blog", label: "Guia sobre alcoolismo", description: "Leia quando o consumo pode estar causando prejuízos." },
       { to: "/clinica-de-reabilitacao", label: "Critérios para avaliar acolhimento", description: "Compare possibilidades sem procurar uma resposta automática." },
     ],
@@ -580,9 +580,9 @@ export const localCityPages = {
       { question: "O CAPS II pode garantir que uma clínica privada seja indicada?", answer: "Não cabe a esta página presumir indicação. A rede pública e a Central são independentes, e cada possibilidade deve ser avaliada pelos responsáveis." },
     ],
     relatedLinks: [
-      { to: "/familia", label: "Participação da família", description: "Saiba como compartilhar informações sem estigmatizar." },
-      { to: "/tratamento", label: "Plano de tratamento", description: "Conheça a importância de objetivos e revisões individuais." },
-      { to: "/acolhimento", label: "Avaliação para acolhimento", description: "Entenda etapas, limites e disponibilidade." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Participação da família", description: "Saiba como compartilhar informações sem estigmatizar." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Plano de tratamento", description: "Conheça a importância de objetivos e revisões individuais." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Avaliação para acolhimento", description: "Entenda etapas, limites e disponibilidade." },
     ],
   },
   "franca-sp": {
@@ -642,7 +642,7 @@ export const localCityPages = {
     relatedLinks: [
       { to: "/clinica-de-reabilitacao", label: "Entender clínica de reabilitação", description: "Compare acolhimento, tratamento e rede territorial." },
       { to: "/blog", label: "Dependência química em profundidade", description: "Leia sobre consequências e continuidade da recuperação." },
-      { to: "/familia", label: "Suporte para familiares", description: "Organize limites, comunicação e busca de ajuda." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Suporte para familiares", description: "Organize limites, comunicação e busca de ajuda." },
     ],
   },
 } satisfies Record<string, LocalCityPage>;

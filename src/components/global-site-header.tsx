@@ -7,6 +7,8 @@ import { navigationDirectLinks, navigationGroups } from "@/lib/global-navigation
 import { phoneDisplay, phoneHref } from "@/lib/site";
 
 export function GlobalSiteHeader() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const headerRef = useRef<HTMLElement>(null);
@@ -34,7 +36,7 @@ export function GlobalSiteHeader() {
             <img src={logoAsset.url} width={44} height={44} alt="Logo da Central" className="size-11 shrink-0 object-contain" />
             <span className="max-w-sm font-display text-sm font-semibold leading-snug sm:text-base">Central de Acolhimento e Reabilitação</span>
           </Link>
-          <Button variant="ghost" size="icon" className="global-mobile-toggle size-12 shrink-0" aria-label={mobileOpen ? "Fechar menu" : "Abrir menu"}
+          <Button disabled={!ready} variant="ghost" size="icon" className="global-mobile-toggle size-12 shrink-0" aria-label={mobileOpen ? "Fechar menu" : "Abrir menu"}
             aria-expanded={mobileOpen} aria-controls={`${id}-nav`} onClick={() => { setMobileOpen(!mobileOpen); setOpenGroup(null); }}>
             {mobileOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
           </Button>

@@ -246,7 +246,7 @@ function RioClaroPage() {
             <div className="space-y-5 text-[15px] leading-relaxed text-deep/70">
               <p>Quando a família percebe que o álcool ou outras drogas começaram a dominar escolhas, compromissos e relacionamentos, buscar ajuda pode parecer difícil. Ainda assim, uma conversa orientada permite sair da dúvida e compreender o que precisa ser observado.</p>
               <p>O tratamento para dependência química em Rio Claro deve partir de uma análise individual. O padrão de uso, os prejuízos acumulados, as condições de saúde, os riscos atuais e a rede de apoio influenciam a definição do cuidado. Entre as possibilidades podem estar acompanhamento na rede de saúde, apoio psicossocial, participação familiar e, em casos avaliados, acolhimento ou internação.</p>
-              <p>Não existe promessa de cura nem uma solução idêntica para todas as pessoas. A família pode iniciar reunindo fatos sobre o que vem acontecendo e procurando <Link to="/tratamento" className="font-semibold text-brand underline underline-offset-4">orientação sobre tratamento para dependência química</Link> antes de tomar uma decisão.</p>
+              <p>Não existe promessa de cura nem uma solução idêntica para todas as pessoas. A família pode iniciar reunindo fatos sobre o que vem acontecendo e procurando <Link to="/clinica-de-recuperacao-em-araraquara" className="font-semibold text-brand underline underline-offset-4">orientação sobre tratamento para dependência química</Link> antes de tomar uma decisão.</p>
             </div>
           </div>
         </section>
@@ -322,7 +322,7 @@ function RioClaroPage() {
               <p className="text-xs font-semibold uppercase text-brand">Escuta e clareza</p>
               <h2 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">Como a Central pode ajudar famílias de Rio Claro</h2>
               <p className="mt-5 text-[15px] leading-relaxed text-deep/70">A orientação começa pela situação real, não por uma resposta pronta. A Central ajuda a família a entender possibilidades, limites e informações necessárias, sem afirmar que toda pessoa precisa de internação.</p>
-              <p className="mt-4 text-[15px] leading-relaxed text-deep/70">Na página de <Link to="/familia" className="font-semibold text-brand underline underline-offset-4">orientação para famílias</Link>, você encontra informações complementares para organizar essa conversa.</p>
+              <p className="mt-4 text-[15px] leading-relaxed text-deep/70">Na página de <Link to="/clinica-de-recuperacao-em-araraquara" className="font-semibold text-brand underline underline-offset-4">orientação para famílias</Link>, você encontra informações complementares para organizar essa conversa.</p>
             </div>
             <ul className="grid grid-cols-2 gap-3 sm:gap-4 sm:grid-cols-2">
               {supportSteps.map((step) => (
@@ -351,7 +351,7 @@ function RioClaroPage() {
               ))}
             </ol>
             <Button asChild variant="link" className="mt-6 h-auto px-0 text-brand">
-              <Link to="/acolhimento">Saiba mais sobre acolhimento <ArrowRight aria-hidden="true" /></Link>
+              <Link to="/clinica-de-recuperacao-em-araraquara">Saiba mais sobre acolhimento <ArrowRight aria-hidden="true" /></Link>
             </Button>
           </div>
         </section>

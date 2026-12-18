@@ -14,7 +14,7 @@ export function TreatmentNavigationItem() {
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start" className="home-serene w-72 max-w-[calc(100vw-2rem)]">
           <DropdownMenuItem asChild className="min-h-12 whitespace-normal">
-            <Link to="/tratamento">Dependência química e alcoolismo</Link>
+            <Link to="/clinica-de-recuperacao-em-araraquara">Dependência química e alcoolismo</Link>
           </DropdownMenuItem>
           <DropdownMenuItem asChild className="min-h-12 whitespace-normal">
             <Link to="/tratamento-jogos-compulsivos-apostas">Orientação sobre jogos e apostas</Link>

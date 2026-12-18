@@ -69,7 +69,7 @@ export function ExpansionServicePage({ slug, service }: { slug: ExpansionSlug; s
     <div className="mx-auto max-w-6xl px-5 pt-4 sm:px-8 sm:py-6"><SatelliteBreadcrumb cityName={city.name} cityPath={city.mainPath} label={page.label} /></div>
     <section className="border-b border-border">
       <div className="mx-auto max-w-6xl px-5 pb-10 pt-4 sm:px-8 sm:pt-10">
-        <h1 className="max-w-4xl font-display text-2xl font-semibold leading-tight sm:text-5xl">{page.label} em {city.name} - SP | Plantão 24h</h1>
+        <h1 className="max-w-4xl font-display text-2xl font-semibold leading-tight sm:text-5xl">{page.label} em {city.name} - SP</h1>
         <RegionalContactActions cityName={city.name} />
         <p className="mt-4 max-w-3xl font-display text-xl font-semibold leading-snug sm:text-2xl">{page.heading}</p>
         <p className="mt-6 max-w-3xl leading-relaxed text-muted-foreground sm:text-lg">{page.intro}</p>

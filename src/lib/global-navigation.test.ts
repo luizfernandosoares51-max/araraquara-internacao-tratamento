@@ -19,11 +19,11 @@ it("video navigation opens the dedicated video page", () => {
     to: "/videos",
   });
 });
-it("regional navigation preserves the requested six cities and catalog", () => {
+it("regional navigation includes own units and the catalog", () => {
   assert.deepEqual(navigationGroups[3].items.map(item => item.to), [
-    "/clinica-de-recuperacao-em-araraquara", "/clinica-de-recuperacao-em-sao-carlos-sp",
+    "/clinica-de-recuperacao-em-araraquara", "/clinica-recuperacao-feminina-sao-carlos",
     "/clinica-de-recuperacao-em-ribeirao-preto-sp", "/clinica-de-recuperacao-em-rio-claro-sp",
-    "/clinica-de-recuperacao-em-franca-sp", "/clinica-de-recuperacao-em-matao-sp", "/cidades",
+    "/clinica-de-recuperacao-em-franca-sp", "/clinica-de-recuperacao-em-matao-sp", "/clinica-de-recuperacao-em-aracatuba-sp", "/cidades",
   ]);
 });
 it("every navigation destination is an existing explicit page", () => {

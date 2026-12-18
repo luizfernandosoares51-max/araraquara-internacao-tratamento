@@ -15,7 +15,7 @@ export function firstWithin(max: number, candidates: string[]): string {
 
 export const homeCtrMetadata: SearchText = {
   title: "Centro de Reabilitação Morada do Sol | Internação 24h SP",
-  description: "Unidades Masculina e Feminina em Araraquara, São Carlos e Matão. Psiquiatra, enfermagem 24h e plantão de remoção. Atendimento humanizado no WhatsApp.",
+  description: "Central vinculada à Morada do Sol: unidade masculina em Araraquara, feminina em São Carlos e unidade em Matão. Orientação familiar 24h no WhatsApp.",
 };
 
 export function cityCtrMetadata(cityName: string): SearchText {
@@ -28,9 +28,9 @@ export function cityCtrMetadata(cityName: string): SearchText {
       `Clínica de Recuperação em ${cityName} SP`,
     ]),
     description: firstWithin(descriptionMax, [
-      `Tratamento especializado para dependência química e alcoolismo atendendo ${cityName} e região. Unidades Masculina e Feminina com médico psiquiatra. Chame no WhatsApp.`,
-      `Tratamento para dependência química e alcoolismo atendendo ${cityName} e região. Unidades Masculina e Feminina com médico psiquiatra. Chame no WhatsApp.`,
-      `Tratamento para dependência química e alcoolismo em ${cityName} e região. Unidades Masculina e Feminina com psiquiatra. Chame no WhatsApp.`,
+      `Orientação para famílias de ${cityName}. Unidade masculina em Araraquara, feminina em São Carlos e unidade em Matão. Consulte o plantão 24h.`,
+      `Orientação para famílias de ${cityName}: acolhimento voluntário e encaminhamento médico conforme avaliação. Consulte o plantão 24h no WhatsApp.`,
+      `Orientação e acolhimento para ${cityName} e região. Consulte condições e disponibilidade pelo WhatsApp do plantão 24h.`,
     ]),
   };
 }

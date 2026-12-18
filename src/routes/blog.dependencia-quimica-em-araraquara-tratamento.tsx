@@ -414,7 +414,7 @@ function AraraquaraArticlePage() {
           <p>
             Por isso, procurar informação e orientação para família pode ajudar a compreender melhor o
             problema, estabelecer limites e buscar caminhos de cuidado. A página de{" "}
-            <Link to="/familia" className="font-semibold text-secondary hover:underline">
+            <Link to="/clinica-de-recuperacao-em-araraquara" className="font-semibold text-secondary hover:underline">
               orientações para a família
             </Link>{" "}
             reúne informações institucionais sobre esse apoio, sem substituir avaliação profissional.

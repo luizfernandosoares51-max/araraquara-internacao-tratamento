@@ -37,7 +37,7 @@ export function LocalCityPageView({ city, beforeFaq, afterContent, facilityLink 
             <div className="mt-5 grid gap-10 sm:mt-10 lg:grid-cols-[1.05fr_.95fr] lg:items-center lg:gap-16">
               <div>
                 <p className="font-display text-[11px] font-semibold uppercase tracking-[0.18em] text-secondary">Orientação local · {city.name}/SP</p>
-                <h1 className="mt-3 max-w-3xl font-display text-2xl font-bold leading-tight sm:mt-4 sm:text-5xl lg:text-6xl">Clínica de Recuperação e Reabilitação em {city.name} - SP | Acolhimento e Consulta de Vagas 24h</h1>
+                <h1 className="mt-3 max-w-3xl font-display text-2xl font-bold leading-tight sm:mt-4 sm:text-5xl lg:text-6xl">Clínica de Recuperação e Reabilitação em {city.name} - SP</h1>
                 <RegionalContactActions cityName={city.name} />
                 {facilityLink ? <FacilityGalleryLink className="mt-2 w-full sm:w-auto" /> : null}
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">{city.lead}</p>
@@ -94,7 +94,7 @@ export function LocalCityPageView({ city, beforeFaq, afterContent, facilityLink 
               <p className="font-display text-[11px] font-semibold uppercase tracking-[0.18em] text-secondary">Orientação familiar</p>
               <h2 className="mt-3 max-w-3xl font-display text-2xl font-semibold leading-tight sm:text-4xl">{city.familyHeading}</h2>
               <div className="mt-5 max-w-4xl space-y-4 text-[15px] leading-relaxed text-primary-foreground/75">{city.familyText.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
-              <Button asChild variant="outline" className="mt-7 min-h-11 border-primary-foreground/30 bg-transparent text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"><Link to="/familia">Conhecer a página para famílias <ArrowRight aria-hidden="true" /></Link></Button>
+              <Button asChild variant="outline" className="mt-7 min-h-11 border-primary-foreground/30 bg-transparent text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"><Link to="/clinica-de-recuperacao-em-araraquara">Conhecer a página para famílias <ArrowRight aria-hidden="true" /></Link></Button>
             </div>
           </section>
 

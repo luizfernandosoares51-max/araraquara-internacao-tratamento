@@ -1,10 +1,7 @@
-import { createFileRoute } from '@tanstack/react-router';
-import { AmericoSpecialtyPage } from '@/components/americo-specialty-page';
-import { americoSpecialtyHead } from '@/lib/americo-specialties';
-import { americoElderlyOrientation } from '@/lib/americo-elderly-orientation';
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
-export const Route = createFileRoute('/tratamento-dependentes-idosos-americo-brasiliense')({
-  staticData: { sitemap: true },
-  head: () => americoSpecialtyHead('elderly', americoElderlyOrientation),
-  component: () => <AmericoSpecialtyPage specialty="elderly" content={americoElderlyOrientation} />,
+export const Route = createFileRoute("/tratamento-dependentes-idosos-americo-brasiliense")({
+  staticData: { sitemap: false },
+  beforeLoad: () => { throw redirect({ to: "/clinica-recuperacao-idosos-americo-brasiliense", statusCode: 301 }); },
+  component: () => null,
 });

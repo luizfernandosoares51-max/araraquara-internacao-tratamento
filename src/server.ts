@@ -1,4 +1,5 @@
 import "./lib/error-capture";
+import { permanentPublicPath } from "./lib/public-head";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
@@ -70,6 +71,8 @@ function withSecurityHeaders(request: Request, response: Response): Response {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const path = permanentPublicPath(new URL(request.url), request.method);
+      if (path) return new Response(null, { status: 301, headers: { Location: path } });
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return withSecurityHeaders(request, await normalizeCatastrophicSsrResponse(response));

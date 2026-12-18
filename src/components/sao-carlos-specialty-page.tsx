@@ -27,7 +27,7 @@ export function SaoCarlosSpecialtyPage({ specialty }: { specialty: SpecialtyKey 
       </div>
       <section className="border-b border-border">
         <div className="mx-auto max-w-6xl px-5 pb-10 pt-4 sm:px-8 sm:pt-10">
-          <div className="hidden items-center gap-3 sm:flex"><SpecialtyIcon name={page.key} /><p className="text-xs font-semibold uppercase text-secondary">{isWomen ? "São Carlos · Unidade Feminina" : "São Carlos · Sede em Araraquara"}</p></div>
+          <div className="hidden items-center gap-3 sm:flex"><SpecialtyIcon name={page.key} /><p className="text-xs font-semibold uppercase text-secondary">{isWomen ? "São Carlos · Unidade Feminina" : "São Carlos · Orientação regional"}</p></div>
           <h1 className="mt-5 max-w-4xl font-display text-2xl font-semibold leading-tight sm:text-5xl">{page.h1 ?? treatmentHeading(page.label, "São Carlos")}</h1>
           <RegionalContactActions cityName="São Carlos" {...womenContact} />
           <p className="mt-4 max-w-3xl font-display text-xl font-semibold leading-snug sm:text-2xl">{page.heading}</p>

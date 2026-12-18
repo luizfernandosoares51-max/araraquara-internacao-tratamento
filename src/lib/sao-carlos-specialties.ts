@@ -52,7 +52,7 @@ export const saoCarlosSpecialties: Record<SaoCarlosSpecialtyKey, Specialty> = {
     title: 'Dependência de Cocaína e Crack em São Carlos - SP | Orientação e Acolhimento',
     description: 'Apoio a famílias de São Carlos sobre cocaína e crack, fissura e prevenção à recaída. Acolhimento voluntário na sede em Araraquara, com avaliação individual.',
     heading: 'Cuidado para dependência de cocaína e crack em São Carlos',
-    intro: 'O uso de estimulantes pode comprometer sono, vínculos e responsabilidades. A orientação para famílias de São Carlos considera a pessoa e sua história, não apenas a substância. Quando compatível com a avaliação, o acolhimento voluntário da Central ocorre em Araraquara, sem filial em São Carlos.',
+    intro: 'O uso de estimulantes pode comprometer sono, vínculos e responsabilidades. A orientação para famílias de São Carlos considera a pessoa e sua história, não apenas a substância. Quando compatível com a avaliação, o acolhimento voluntário da Central ocorre em Araraquara, com unidade masculina em Araraquara e unidade feminina em São Carlos.',
     notice: 'Dor no peito, convulsões, alteração de consciência ou risco imediato após o uso exigem urgência. Ligue 192; não aguarde transporte particular agendado.',
     condition: 'Dependência de cocaína',
     sections: [
@@ -114,10 +114,10 @@ export const saoCarlosSpecialties: Record<SaoCarlosSpecialtyKey, Specialty> = {
   },
   voluntary: {
     key: 'voluntary', path: '/internacao-voluntaria-sao-carlos', label: 'Tratamento Voluntário', summary: 'Autonomia, rotina e continuidade do cuidado.',
-    title: 'Tratamento Voluntário para São Carlos - SP | Sede em Araraquara',
+    title: 'Acolhimento Voluntário em São Carlos SP | Orientação 24h',
     description: 'Acolhimento voluntário para pessoas de São Carlos na sede em Araraquara. Apoio psicológico, 12 Passos, convivência e plano individual, sem promessa de cura.',
     heading: 'Acolhimento voluntário para pessoas de São Carlos',
-    intro: 'Buscar ajuda pode envolver dúvidas sobre afastar-se temporariamente de estudos, trabalho e família. A Central acolhe essa conversa e oferece acolhimento voluntário psicossocial na sede própria em Araraquara, com participação da pessoa e avaliação individual; não possui unidade em São Carlos.',
+    intro: 'Buscar ajuda pode envolver dúvidas sobre afastar-se temporariamente de estudos, trabalho e família. A Central acolhe essa conversa e oferece acolhimento voluntário psicossocial na sede própria em Araraquara, com participação da pessoa e avaliação individual; mantém unidade masculina em Araraquara e unidade feminina em São Carlos.',
     notice: 'Acolhimento voluntário não é internação médica. Necessidades hospitalares ou de desintoxicação são encaminhadas a serviços habilitados; consentimento e avaliação orientam a admissão.',
     sections: [
       { title: 'Escolher o cuidado com informação e participação', paragraphs: [

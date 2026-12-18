@@ -49,8 +49,8 @@ function Page() {
     ]}
     related={[
       { to: "/clinica-de-reabilitacao", label: "Clínica de reabilitação", description: "Entenda modalidades, tratamento e continuidade do cuidado." },
-      { to: "/acolhimento", label: "Como funciona o acolhimento", description: "Conheça o início do processo e os critérios de avaliação." },
-      { to: "/familia", label: "Orientação para a família", description: "Veja como buscar apoio e participar com limites saudáveis." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Como funciona o acolhimento", description: "Conheça o início do processo e os critérios de avaliação." },
+      { to: "/clinica-de-recuperacao-em-araraquara", label: "Orientação para a família", description: "Veja como buscar apoio e participar com limites saudáveis." },
       { to: "/blog/dependencia-quimica-sinais-consequencias-tratamento", label: "Sinais e consequências", description: "Aprofunde a compreensão sobre dependência química." },
     ]}
   />;
