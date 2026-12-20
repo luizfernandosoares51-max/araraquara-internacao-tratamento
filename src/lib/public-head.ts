@@ -15,6 +15,9 @@ export function boundedSearchText(text: string, limit: number): string {
   return `${prefix.slice(0, prefix.lastIndexOf(" ")) || prefix}…`;
 }
 
+/** Paths whose title and description were dictated word for word by the institution; never shortened. */
+export const exactSearchCopyPaths = new Set(["/clinica-recuperacao-feminina-sao-carlos"]);
+
 /** One FAQ graph per leaf, preserving other schemas and all visible answers. */
 export function normalizePublicHead<T extends Head>(head: T, path: string): T {
   const questions: unknown[] = [];
@@ -38,7 +41,7 @@ export function normalizePublicHead<T extends Head>(head: T, path: string): T {
   if (path !== "/" && showConversionFaq(path)) questions.push(...conversionFaqSchema.mainEntity);
   const unique = [...new Map(questions.map(q => [JSON.stringify(q), q])).values()];
   if (unique.length) scripts.push({ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", "@id": `${siteUrl}${path}#faq`, mainEntity: unique }) });
-  const meta = (head.meta ?? []).map(entry => {
+  const meta = exactSearchCopyPaths.has(path) ? (head.meta ?? []) : (head.meta ?? []).map(entry => {
     if (typeof entry["title"] === "string") return { ...entry, title: boundedSearchText(entry["title"], 60) };
     const key = entry["name"] ?? entry["property"];
     if (typeof entry["content"] !== "string") return entry;

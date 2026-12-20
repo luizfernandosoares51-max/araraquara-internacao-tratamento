@@ -26,3 +26,12 @@ test("permanent slash redirect preserves query and excludes write/API requests",
   for (const path of ["/", "/api/public/test/", "/_serverFn/x/"]) assert.equal(permanentPublicPath(new URL(`https://example.org${path}`), "GET"), undefined);
   assert.equal(permanentPublicPath(new URL("https://example.org/cidades/"), "POST"), undefined);
 });
+
+test("preserva título e descrição exatos da unidade feminina de São Carlos", () => {
+  const title = "Clínica de Recuperação em São Carlos SP | Unidade Feminina 24h";
+  const description = "Acolhimento especializado e discreto para mulheres em São Carlos SP. Orientação familiar 24h via WhatsApp, equipe multidisciplinar e acompanhamento seguro. Fale agora.";
+  const head = normalizePublicHead({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }] }, "/clinica-recuperacao-feminina-sao-carlos");
+  assert.deepEqual(head.meta, [{ title }, { name: "description", content: description }, { property: "og:title", content: title }]);
+  const other = normalizePublicHead({ meta: [{ title }] }, "/outra-pagina");
+  assert.equal(other.meta?.[0]?.["title"], "Clínica de Recuperação em São Carlos SP");
+});

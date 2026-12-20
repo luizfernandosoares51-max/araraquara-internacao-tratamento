@@ -208,7 +208,7 @@ function RioClaroPage() {
                   <MapPin className="size-4" aria-hidden="true" /> Rio Claro, São Paulo
                 </div>
                 <h1 className="mt-5 max-w-4xl font-display text-2xl font-bold leading-[1.08] sm:text-5xl lg:text-6xl">
-                  Clínica de Recuperação e Reabilitação em Rio Claro - SP | Acolhimento e Consulta de Vagas 24h
+                  Clínica de Recuperação e Reabilitação em Rio Claro - SP
                 </h1>
                 <RegionalContactActions cityName="Rio Claro" />
                 <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">

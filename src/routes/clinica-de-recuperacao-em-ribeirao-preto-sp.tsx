@@ -227,7 +227,7 @@ function OfficialRibeiraoPretoPage() {
                   <MapPin className="size-4" aria-hidden="true" /> Orientação para Ribeirão Preto e região
                 </p>
                 <h1 className="mt-5 max-w-4xl font-display text-2xl font-bold leading-[1.08] sm:text-5xl lg:text-6xl">
-                  Clínica de Recuperação e Reabilitação em Ribeirão Preto - SP | Acolhimento e Consulta de Vagas 24h
+                  Clínica de Recuperação e Reabilitação em Ribeirão Preto - SP
                 </h1>
                 <RegionalContactActions cityName="Ribeirão Preto" />
                 <p className="mt-6 max-w-3xl text-base leading-8 text-muted-foreground sm:text-lg">
