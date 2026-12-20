@@ -46,6 +46,11 @@
   --color-readable-border: var(--readable-border);
   --color-team-surface: var(--team-surface);
   --color-team-copy: var(--team-copy);
+  --color-discovery-surface: var(--discovery-surface);
+  --color-discovery-heading: var(--discovery-heading);
+  --color-discovery-link: var(--discovery-link);
+  --color-discovery-link-foreground: var(--discovery-link-foreground);
+  --color-discovery-border: var(--discovery-border);
 }
 
 :root {
@@ -57,6 +62,11 @@
   --readable-shadow: 0 2px 8px rgb(15 23 42 / 0.08);
   --team-surface: #0F2942;
   --team-copy: #FFFFFF;
+  --discovery-surface: #0F2942;
+  --discovery-heading: #FFFFFF;
+  --discovery-link: #FFFFFF;
+  --discovery-link-foreground: #0F172A;
+  --discovery-border: #CBD5E1;
   --background: oklch(0.18 0.07 271);
   --foreground: oklch(0.98 0.01 250);
   --card: oklch(0.29 0.07 266 / 0.65);
@@ -633,6 +643,11 @@ html.high-contrast {
   --readable-shadow: none;
   --team-surface: var(--a11y-black);
   --team-copy: var(--a11y-white);
+  --discovery-surface: var(--a11y-black);
+  --discovery-heading: var(--a11y-white);
+  --discovery-link: var(--a11y-black);
+  --discovery-link-foreground: var(--a11y-white);
+  --discovery-border: var(--a11y-yellow);
 }
 
 /* Native disclosures preserve initial-HTML links and shorten phone reading. */
@@ -643,4 +658,5 @@ html.high-contrast {
 @media (max-width: 767px) {
   .regional-seo-grid { padding-block: 1.25rem; }
   .regional-disclosure > summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+  .specialty-discovery .regional-disclosure > summary:focus-visible { outline-color: var(--discovery-heading); }
 }
