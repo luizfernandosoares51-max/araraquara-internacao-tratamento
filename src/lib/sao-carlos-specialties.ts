@@ -83,7 +83,7 @@ export const saoCarlosSpecialties: Record<SaoCarlosSpecialtyKey, Specialty> = {
   involuntary: {
     key: 'involuntary', path: '/internacao-involuntaria-sao-carlos', label: 'Internação Involuntária', summary: 'Direitos, critérios e encaminhamento médico.',
     title: 'Internação Involuntária em São Carlos - SP | Orientação Legal à Família',
-    description: 'Orientação para famílias de São Carlos sobre as Leis 10.216/2001 e 13.840/2019. Avaliação e internação médica externas; a Central não interna sem consentimento.',
+    description: 'São Carlos: Leis 10.216/2001 e 13.840/2019; internação só em unidade médica habilitada, não na Central. Plantão 24h: (16) 99765-4579.',
     heading: 'Internação involuntária em São Carlos: avaliação e direitos',
     intro: 'Diante de recusa de ajuda ou agravamento da situação, famílias de São Carlos precisam distinguir preocupação familiar de indicação médica. A Central orienta os trâmites e encaminhamentos, mas sua sede em Araraquara realiza acolhimento voluntário, não internação involuntária clínica.',
     notice: 'Recusa, uso de drogas ou conflito familiar não autorizam automaticamente internação. A decisão depende de avaliação médica e requisitos legais; risco imediato exige urgência ou SAMU 192.',
@@ -115,7 +115,7 @@ export const saoCarlosSpecialties: Record<SaoCarlosSpecialtyKey, Specialty> = {
   voluntary: {
     key: 'voluntary', path: '/internacao-voluntaria-sao-carlos', label: 'Tratamento Voluntário', summary: 'Autonomia, rotina e continuidade do cuidado.',
     title: 'Acolhimento Voluntário em São Carlos SP | Orientação 24h',
-    description: 'Acolhimento voluntário para pessoas de São Carlos na sede em Araraquara. Apoio psicológico, 12 Passos, convivência e plano individual, sem promessa de cura.',
+    description: 'São Carlos: acolhimento voluntário em Araraquara, apoio psicológico e 12 Passos, sem promessa de cura. Plantão 24h: (16) 99765-4579.',
     heading: 'Acolhimento voluntário para pessoas de São Carlos',
     intro: 'Buscar ajuda pode envolver dúvidas sobre afastar-se temporariamente de estudos, trabalho e família. A Central acolhe essa conversa e oferece acolhimento voluntário psicossocial na sede própria em Araraquara, com participação da pessoa e avaliação individual; mantém unidade masculina em Araraquara e unidade feminina em São Carlos.',
     notice: 'Acolhimento voluntário não é internação médica. Necessidades hospitalares ou de desintoxicação são encaminhadas a serviços habilitados; consentimento e avaliação orientam a admissão.',
@@ -226,7 +226,7 @@ export const saoCarlosSpecialties: Record<SaoCarlosSpecialtyKey, Specialty> = {
   },
   insurance: {
     key: 'insurance', path: '/clinica-recuperacao-convenio-sao-carlos', label: "Clínica de Recuperação por Convênio", summary: "Atendimento particular e orientação sobre reembolso.",
-    title: "Clínica de Recuperação por Convênio em São Carlos - SP | Orientação Transparente", description: "Famílias de São Carlos recebem orientação sobre atendimento particular e possibilidades de reembolso ou autorização pelo plano, mediante laudo médico externo, sem promessa de cobertura.",
+    title: "Clínica de Recuperação por Convênio em São Carlos - SP | Orientação Transparente", description: "São Carlos: atendimento particular e consulta ao plano com laudo médico externo, sem promessa de cobertura. Plantão 24h: (16) 99765-4579.",
     heading: "Transparência sobre planos de saúde e reembolso", intro: "Muitas famílias de São Carlos perguntam se o plano de saúde cobre o acolhimento. O atendimento da Central é particular; a Central orienta sobre a documentação para solicitar reembolso ou autorização diretamente à operadora, sem garantir o resultado.", notice: "A Central não é credenciada como convênio nem garante cobertura. A decisão é exclusiva da operadora. Laudos são emitidos por médicos externos responsáveis.",
     sections: [{"title": "Atendimento particular com orientação documental", "paragraphs": ["A família recebe explicações sobre valores, condições e documentos antes de qualquer decisão. Operadoras como Unimed, Bradesco Saúde, SulAmérica, Amil, Porto Seguro Saúde e NotreDame Intermédica podem ser consultadas diretamente, apenas como exemplos."]}, {"title": "Laudo médico externo", "paragraphs": ["Pedidos de reembolso ou autorização normalmente exigem relatório de médico assistente. Esse documento é emitido por profissional externo, nunca pela Central."]}, {"title": "Direitos e amparo legal", "paragraphs": ["As Leis Federais 10.216/2001 e 13.840/2019 orientam os direitos da pessoa em tratamento. A internação involuntária ocorre apenas em unidade médica habilitada."]}],
     steps: [{ title: 'Verificar a urgência', text: 'Em risco imediato à vida, ligue para o SAMU 192 antes de qualquer contato com a Central.' }, { title: 'Conversar com o plantão', text: 'Informe São Carlos como cidade de origem e descreva a situação pelo WhatsApp ou telefone (16) 99765-4579.' }, { title: 'Avaliar o caminho', text: 'A coordenação explica condições, documentos e encaminhamentos, sem garantia de vaga.' }],

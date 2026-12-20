@@ -82,7 +82,7 @@ export const francaSpecialties: Record<SpecialtyKey, Specialty> = {
   involuntary: {
     key: 'involuntary', path: '/internacao-involuntaria-franca', label: 'Internação Involuntária', summary: 'Pedido, avaliação médica e fiscalização.',
     title: 'Internação Involuntária em Franca - SP | Orientação e Direitos',
-    description: 'Informação para famílias de Franca sobre pedido, avaliação e fiscalização da internação involuntária. Leis 10.216/2001 e 13.840/2019; cuidado médico externo.',
+    description: 'Franca: internação médica externa conforme Leis 10.216/2001 e 13.840/2019; depende de avaliação médica. Plantão 24h: (16) 99765-4579.',
     heading: 'Internação involuntária em Franca: orientação à família',
     intro: 'Quando a família está diante de uma crise, precisa de informação e avaliação, não de uma promessa de internação. A Central orienta famílias de Franca sobre trâmites e encaminhamentos médicos externos; a sede própria em Araraquara recebe acolhimento voluntário psicossocial e não interna sem consentimento.',
     notice: 'Não se presume que internação seja o único recurso. A decisão exige avaliação médica e critérios legais; risco imediato pede urgência ou SAMU 192, não remoção coercitiva informal.',
@@ -114,7 +114,7 @@ export const francaSpecialties: Record<SpecialtyKey, Specialty> = {
   voluntary: {
     key: 'voluntary', path: '/internacao-voluntaria-franca', label: 'Tratamento Voluntário', summary: 'Escolha consciente, metas e comunicação.',
     title: 'Tratamento Voluntário para Franca - SP | Acolhimento em Araraquara',
-    description: 'Acolhimento voluntário para famílias de Franca na sede em Araraquara. Metas individuais, suporte psicológico, 12 Passos e convivência, sem garantia de resultados.',
+    description: 'Franca: acolhimento voluntário em Araraquara, suporte psicológico e 12 Passos, sem garantia de resultados. Plantão 24h: (16) 99765-4579.',
     heading: 'Acolhimento voluntário para famílias de Franca',
     intro: 'Aceitar ajuda pode começar com uma pergunta sobre o que mudará na rotina e como manter vínculos. Pessoas e famílias de Franca podem conhecer a proposta da Central antes de decidir: acolhimento voluntário psicossocial na sede em Araraquara, com avaliação e participação da pessoa.',
     notice: 'Consentimento e avaliação individual orientam o acolhimento. Internação médica e desintoxicação não são realizadas na sede; necessidades clínicas recebem encaminhamento externo.',
@@ -178,7 +178,7 @@ export const francaSpecialties: Record<SpecialtyKey, Specialty> = {
   women: {
     key: 'women', path: '/clinica-recuperacao-feminina-franca', label: 'Clínica de Recuperação Feminina', summary: 'Privacidade, escuta qualificada e cuidado atento.',
     title: 'Clínica de Recuperação Feminina em Franca - SP | Orientação 24h',
-    description: 'Orientação para mulheres de Franca e suas famílias: escuta qualificada, privacidade, suporte psicossocial e articulação com serviços médicos parceiros, a partir da sede em Araraquara.',
+    description: 'Mulheres de Franca: orientação e suporte psicossocial a partir de Araraquara, com articulação médica parceira. Plantão 24h: (16) 99765-4579.',
     heading: 'Acolhimento com escuta e privacidade para mulheres de Franca',
     intro: 'Mulheres que enfrentam dependência química costumam carregar culpa, medo de julgamento e responsabilidades com filhos e trabalho. A Central orienta mulheres de Franca e suas famílias a partir da sede própria em Araraquara, com escuta qualificada, suporte psicossocial e articulação com serviços médicos parceiros quando necessário.',
     notice: 'A compatibilidade do acolhimento com cada mulher é avaliada individualmente. Gestação, violência doméstica ou sintomas clínicos graves exigem atendimento de saúde ou proteção específico; em risco imediato, ligue 190 ou SAMU 192.',
@@ -235,7 +235,7 @@ export const francaSpecialties: Record<SpecialtyKey, Specialty> = {
   insurance: {
     key: 'insurance', path: '/clinica-recuperacao-convenio-franca', label: 'Clínica de Recuperação por Convênio', summary: 'Atendimento particular e orientação sobre reembolso.',
     title: 'Clínica de Recuperação por Convênio em Franca - SP | Reembolso',
-    description: 'Atendimento particular para famílias de Franca com orientação transparente sobre reembolso ou autorização do plano de saúde mediante laudo de médico externo, sem cobertura garantida.',
+    description: 'Franca: atendimento particular, laudo médico externo e consulta ao plano, sem cobertura garantida. Plantão 24h: (16) 99765-4579.',
     heading: 'Plano de saúde e reembolso: orientação transparente para Franca',
     intro: 'Muitas famílias de Franca perguntam se o plano de saúde cobre o acolhimento. O atendimento da Central é particular. A equipe orienta sobre documentos que podem apoiar um pedido de reembolso ou autorização, mas a decisão cabe exclusivamente à operadora.',
     notice: 'Não há convênio direto nem garantia de cobertura ou reembolso. Laudos são emitidos por médicos externos responsáveis pelo caso; a Central não emite laudos médicos.',
@@ -263,7 +263,7 @@ export const francaSpecialties: Record<SpecialtyKey, Specialty> = {
   medication: {
     key: 'medication', path: '/dependencia-medicamentos-tarja-preta-franca', label: 'Tratamento de Dependência de Medicamentos Tarja Preta', summary: 'Ansiolíticos, hipnóticos e desmame supervisionado.',
     title: 'Dependência de Medicamentos Tarja Preta em Franca - SP | Orientação',
-    description: 'Orientação para famílias de Franca diante do uso abusivo de ansiolíticos, calmantes, benzodiazepínicos e zolpidem: desmame gradual supervisionado por médico e acompanhamento em rede credenciada.',
+    description: 'Franca: orientação sobre medicamentos controlados; desmame supervisionado por médico em rede credenciada. Plantão 24h: (16) 99765-4579.',
     heading: 'Uso abusivo de calmantes e remédios para dormir em Franca',
     intro: 'Ansiolíticos, calmantes e hipnóticos, como benzodiazepínicos e zolpidem, podem gerar dependência quando usados por longos períodos ou acima da prescrição. A Central orienta famílias de Franca sobre caminhos seguros, com desmame supervisionado por médico e suporte psicossocial.',
     notice: 'Nunca interrompa medicamentos controlados de forma abrupta: a retirada pode causar convulsões e outros riscos. O desmame é definido e supervisionado por médico. A sede da Central não realiza desintoxicação medicamentosa.',
