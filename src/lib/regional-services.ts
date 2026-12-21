@@ -1,6 +1,7 @@
 import { siteUrl, whatsappNumber } from "./site";
 import { regionalCityAccess } from "./regional-city-access";
 import { descriptionMax, firstWithin, rescueCtrMetadata, titleMax } from "./search-ctr-metadata";
+import { regionalServiceGuidance } from "./city-service-guidance";
 
 /**
  * Involuntary, rescue and women's pages for priority regional cities.
@@ -148,6 +149,9 @@ export function regionalServicePage(city: RegionalServiceCity, key: RegionalServ
   const name = city.name;
   const route = regionalCityAccess[city.accessKey]?.route ?? "";
   const localFaq = city.faqs[key];
+  const guidance = regionalServiceGuidance[city.slug][key];
+  if (!guidance) throw new Error(`Orientação local indisponível para ${city.slug}/${key}`);
+  const guidanceSection = { title: `${name}: ${guidance.focus}`, paragraphs: [...guidance.paragraphs] };
   if (key === "involuntary") return {
     label: regionalServiceLabels.involuntary,
     heading: `Internação involuntária para famílias de ${name}: o que diz a lei`,
@@ -166,6 +170,7 @@ export function regionalServicePage(city: RegionalServiceCity, key: RegionalServ
         "A equipe declarada pela instituição inclui médico psiquiatra e coordenação de enfermagem, que apoiam a avaliação e o acompanhamento. A internação em si acontece no estabelecimento habilitado indicado, que responde pelas condutas.",
         "Depois da fase médica, a família pode discutir a continuidade do cuidado, como o acolhimento voluntário em Araraquara ou na unidade feminina de São Carlos, sempre com consentimento.",
       ] },
+      guidanceSection,
     ],
     faqs: [
       { question: "A Central interna pessoas contra a vontade na própria sede?", answer: "Não. A sede faz acolhimento voluntário. A internação involuntária acontece em unidade de saúde habilitada, com autorização médica e as comunicações exigidas por lei." },
@@ -193,6 +198,7 @@ export function regionalServicePage(city: RegionalServiceCity, key: RegionalServ
         "Homens podem seguir para a sede de Araraquara e mulheres para a unidade feminina de São Carlos, quando o acolhimento voluntário é indicado. Necessidades médicas seguem para unidades habilitadas.",
         "Valores, horário e veículo são confirmados antes. Não há prazo de chegada garantido nem cobertura automática de plano de saúde.",
       ] },
+      guidanceSection,
     ],
     faqs: [
       { question: "A remoção usa ambulância de UTI?", answer: "Não se promete ambulância de UTI. O transporte é feito em veículo adequado ao caso, com equipe especializada. Situações de risco à vida exigem SAMU 192." },
@@ -217,6 +223,7 @@ export function regionalServicePage(city: RegionalServiceCity, key: RegionalServ
         "A família pode participar com visitas agendadas e conversas com a equipe, sem assumir sozinha as decisões.",
       ] },
       { title: `Como chegar desde ${name}`, paragraphs: [city.saoCarlosAccess, city.context] },
+      guidanceSection,
     ],
     faqs: [
       { question: "A unidade feminina fica em Araraquara?", answer: "Não. A unidade feminina fica em São Carlos. A sede de Araraquara atende homens." },

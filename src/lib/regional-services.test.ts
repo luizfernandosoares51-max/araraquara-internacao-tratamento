@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { regionalServiceCities, regionalServiceHead, regionalServicePage, regionalServiceScope, regionalServiceText, cityServiceLinks, blogRegionalLinks, type RegionalServiceKey } from "./regional-services";
 import { descriptionMax, titleMax } from "./search-ctr-metadata";
+import { regionalServiceGuidance } from "./city-service-guidance";
 
 const keys: RegionalServiceKey[] = ["involuntary", "rescue", "women"];
 
@@ -51,4 +52,16 @@ test("each page emits FAQPage schema matching its visible FAQs and a self canoni
 test("city service section links all six specialties", () => {
   assert.equal(cityServiceLinks("araraquara").length, 6);
   for (const city of regionalServiceCities) assert.equal(cityServiceLinks(city.slug).length, 6);
+});
+
+test("all 21 regional services render their city-specific guidance", () => {
+  const headings = new Set<string>();
+  for (const city of regionalServiceCities) for (const key of keys) {
+    const guidance = regionalServiceGuidance[city.slug][key];
+    const page = regionalServicePage(city, key);
+    const title = `${city.name}: ${guidance.focus}`;
+    assert.ok(page.sections.some(section => section.title === title && section.paragraphs.length === 2));
+    headings.add(title);
+  }
+  assert.equal(headings.size, 21);
 });

@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, MessageCircle, ShieldCheck } from "lucide-react";
 import { SatelliteBreadcrumb } from "@/components/regional-authority-blocks";
 import { RegionalContactActions } from "@/components/regional-contact-actions";
+import { RegionalCareLinks } from "@/components/regional-care-links";
 import { InteractiveTriage } from "@/components/interactive-triage";
 import { FacilityGallerySection } from "@/components/facility-gallery";
 import { Button } from "@/components/ui/button";
@@ -81,6 +82,7 @@ export function ExpansionServicePage({ slug, service }: { slug: ExpansionSlug; s
     <article className="mx-auto max-w-6xl space-y-12 px-5 py-14 sm:px-8" data-specialty-content>
       {page.sections.map(section => <section key={section.title}><h2 className="font-display text-2xl font-semibold leading-tight sm:text-3xl">{section.title}</h2><div className="mt-5 max-w-3xl space-y-4 leading-relaxed text-muted-foreground">{section.paragraphs.map(text => <p key={text}>{text}</p>)}</div></section>)}
     </article>
+    <RegionalCareLinks />
     <Faqs title={`Perguntas de famílias de ${city.name}`} faqs={page.faqs} />
     <ExpansionSpecialtyLinks city={city} />
     <Sources />

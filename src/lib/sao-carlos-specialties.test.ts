@@ -10,9 +10,11 @@ test('São Carlos has the ten requested stable specialty URLs', () => {
     '/tratamento-dependencia-jovens-sao-carlos', '/dependencia-medicamentos-tarja-preta-sao-carlos'
   ]);
 });
-test('female unit uses the requested search title and description', () => {
-  assert.equal(saoCarlosSpecialties.women.title, 'Clínica de Recuperação em São Carlos SP | Unidade Feminina 24h');
-  assert.equal(saoCarlosSpecialties.women.description, 'Acolhimento especializado e discreto para mulheres em São Carlos SP. Orientação familiar 24h via WhatsApp, equipe multidisciplinar e acompanhamento seguro. Fale agora.');
+test('female unit uses complete search copy within the public limits', () => {
+  assert.equal(saoCarlosSpecialties.women.title, 'Clínica de Recuperação em São Carlos | Feminina 24h');
+  assert.equal(saoCarlosSpecialties.women.description, 'Acolhimento discreto para mulheres em São Carlos SP, com equipe multidisciplinar e orientação familiar 24h pelo WhatsApp. Fale agora.');
+  assert.ok(saoCarlosSpecialties.women.title.length <= 60);
+  assert.ok(saoCarlosSpecialties.women.description.length <= 155);
 });
 test('female unit uses the requested H1 and four strategic H2 headings', () => {
   assert.equal(saoCarlosSpecialties.women.h1, 'Clínica de Recuperação em São Carlos – Unidade Feminina');

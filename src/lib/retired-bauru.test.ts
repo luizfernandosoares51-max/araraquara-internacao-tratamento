@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { expansionCities, expansionServiceKeys, expansionServicePage, expansionServiceText, expansionMainText } from "./expansion-cities";
 import { descriptionMax, titleMax } from "./search-ctr-metadata";
+import { getExpansionServiceGuidance } from "./city-service-guidance";
 
 const origin = "http://localhost:8080";
 
@@ -34,4 +35,18 @@ test("titles and descriptions fit Google limits", () => {
       assert.ok(text.description.length <= descriptionMax, text.description);
     }
   }
+});
+
+test("every expansion service has distinct local guidance and a matching FAQ", () => {
+  const localQuestions: string[] = [];
+  for (const city of expansionCities) for (const key of expansionServiceKeys(city)) {
+    const guidance = getExpansionServiceGuidance(city.slug, key);
+    const page = expansionServicePage(city, key);
+    assert.ok(page.sections.some(section => section.title === `${city.name}: ${guidance.focus}` && section.paragraphs.length === 2));
+    assert.ok(page.faqs.some(faq => faq.question === guidance.faq.question));
+    assert.equal(page.faqs.length, 4);
+    localQuestions.push(guidance.faq.question);
+  }
+  assert.equal(localQuestions.length, 45);
+  assert.equal(new Set(localQuestions).size, localQuestions.length);
 });

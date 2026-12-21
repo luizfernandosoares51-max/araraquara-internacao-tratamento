@@ -104,6 +104,7 @@ import { Route as InternacaoInvoluntariaRioClaroRouteImport } from './routes/int
 import { Route as InternacaoInvoluntariaSaoCarlosRouteImport } from './routes/internacao-involuntaria-sao-carlos'
 import { Route as InternacaoInvoluntariaSorocabaRouteImport } from './routes/internacao-involuntaria-sorocaba'
 import { Route as InternacaoInvoluntariaTaquaritingaRouteImport } from './routes/internacao-involuntaria-taquaritinga'
+import { Route as InternacaoInvoluntariaTaquaritiningaRouteImport } from './routes/internacao-involuntaria-taquaritininga'
 import { Route as InternacaoInvoluntariaVargemGrandePaulistaRouteImport } from './routes/internacao-involuntaria-vargem-grande-paulista'
 import { Route as InternacaoPsiquiatricaAraraquaraRouteImport } from './routes/internacao-psiquiatrica-araraquara'
 import { Route as InternacaoPsiquiatricaCriseSaudeMentalMataoRouteImport } from './routes/internacao-psiquiatrica-crise-saude-mental-matao'
@@ -160,6 +161,7 @@ import { Route as ResgateRemocaoRioClaroRouteImport } from './routes/resgate-rem
 import { Route as ResgateRemocaoSaoCarlosRouteImport } from './routes/resgate-remocao-sao-carlos'
 import { Route as ResgateRemocaoSorocabaRouteImport } from './routes/resgate-remocao-sorocaba'
 import { Route as ResgateRemocaoTaquaritingaRouteImport } from './routes/resgate-remocao-taquaritinga'
+import { Route as ResgateRemocaoTaquaritiningaRouteImport } from './routes/resgate-remocao-taquaritininga'
 import { Route as ResgateRemocaoVargemGrandePaulistaRouteImport } from './routes/resgate-remocao-vargem-grande-paulista'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TermosDeAcolhimentoRouteImport } from './routes/termos-de-acolhimento'
@@ -790,6 +792,12 @@ const InternacaoInvoluntariaTaquaritingaRoute =
     path: '/internacao-involuntaria-taquaritinga',
     getParentRoute: () => rootRouteImport,
   } as any)
+const InternacaoInvoluntariaTaquaritiningaRoute =
+  InternacaoInvoluntariaTaquaritiningaRouteImport.update({
+    id: '/internacao-involuntaria-taquaritininga',
+    path: '/internacao-involuntaria-taquaritininga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const InternacaoInvoluntariaVargemGrandePaulistaRoute =
   InternacaoInvoluntariaVargemGrandePaulistaRouteImport.update({
     id: '/internacao-involuntaria-vargem-grande-paulista',
@@ -1091,6 +1099,12 @@ const ResgateRemocaoTaquaritingaRoute =
   ResgateRemocaoTaquaritingaRouteImport.update({
     id: '/resgate-remocao-taquaritinga',
     path: '/resgate-remocao-taquaritinga',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ResgateRemocaoTaquaritiningaRoute =
+  ResgateRemocaoTaquaritiningaRouteImport.update({
+    id: '/resgate-remocao-taquaritininga',
+    path: '/resgate-remocao-taquaritininga',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ResgateRemocaoVargemGrandePaulistaRoute =
@@ -1585,6 +1599,7 @@ export interface FileRoutesByFullPath {
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
   '/internacao-involuntaria-sorocaba': typeof InternacaoInvoluntariaSorocabaRoute
   '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
+  '/internacao-involuntaria-taquaritininga': typeof InternacaoInvoluntariaTaquaritiningaRoute
   '/internacao-involuntaria-vargem-grande-paulista': typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
@@ -1641,6 +1656,7 @@ export interface FileRoutesByFullPath {
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
   '/resgate-remocao-sorocaba': typeof ResgateRemocaoSorocabaRoute
   '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
+  '/resgate-remocao-taquaritininga': typeof ResgateRemocaoTaquaritiningaRoute
   '/resgate-remocao-vargem-grande-paulista': typeof ResgateRemocaoVargemGrandePaulistaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
@@ -1804,6 +1820,7 @@ export interface FileRoutesByTo {
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
   '/internacao-involuntaria-sorocaba': typeof InternacaoInvoluntariaSorocabaRoute
   '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
+  '/internacao-involuntaria-taquaritininga': typeof InternacaoInvoluntariaTaquaritiningaRoute
   '/internacao-involuntaria-vargem-grande-paulista': typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
@@ -1860,6 +1877,7 @@ export interface FileRoutesByTo {
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
   '/resgate-remocao-sorocaba': typeof ResgateRemocaoSorocabaRoute
   '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
+  '/resgate-remocao-taquaritininga': typeof ResgateRemocaoTaquaritiningaRoute
   '/resgate-remocao-vargem-grande-paulista': typeof ResgateRemocaoVargemGrandePaulistaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
@@ -2025,6 +2043,7 @@ export interface FileRoutesById {
   '/internacao-involuntaria-sao-carlos': typeof InternacaoInvoluntariaSaoCarlosRoute
   '/internacao-involuntaria-sorocaba': typeof InternacaoInvoluntariaSorocabaRoute
   '/internacao-involuntaria-taquaritinga': typeof InternacaoInvoluntariaTaquaritingaRoute
+  '/internacao-involuntaria-taquaritininga': typeof InternacaoInvoluntariaTaquaritiningaRoute
   '/internacao-involuntaria-vargem-grande-paulista': typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   '/internacao-psiquiatrica-araraquara': typeof InternacaoPsiquiatricaAraraquaraRoute
   '/internacao-psiquiatrica-crise-saude-mental-matao': typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
@@ -2081,6 +2100,7 @@ export interface FileRoutesById {
   '/resgate-remocao-sao-carlos': typeof ResgateRemocaoSaoCarlosRoute
   '/resgate-remocao-sorocaba': typeof ResgateRemocaoSorocabaRoute
   '/resgate-remocao-taquaritinga': typeof ResgateRemocaoTaquaritingaRoute
+  '/resgate-remocao-taquaritininga': typeof ResgateRemocaoTaquaritiningaRoute
   '/resgate-remocao-vargem-grande-paulista': typeof ResgateRemocaoVargemGrandePaulistaRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/termos-de-acolhimento': typeof TermosDeAcolhimentoRoute
@@ -2247,6 +2267,7 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-sao-carlos'
     | '/internacao-involuntaria-sorocaba'
     | '/internacao-involuntaria-taquaritinga'
+    | '/internacao-involuntaria-taquaritininga'
     | '/internacao-involuntaria-vargem-grande-paulista'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
@@ -2303,6 +2324,7 @@ export interface FileRouteTypes {
     | '/resgate-remocao-sao-carlos'
     | '/resgate-remocao-sorocaba'
     | '/resgate-remocao-taquaritinga'
+    | '/resgate-remocao-taquaritininga'
     | '/resgate-remocao-vargem-grande-paulista'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
@@ -2466,6 +2488,7 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-sao-carlos'
     | '/internacao-involuntaria-sorocaba'
     | '/internacao-involuntaria-taquaritinga'
+    | '/internacao-involuntaria-taquaritininga'
     | '/internacao-involuntaria-vargem-grande-paulista'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
@@ -2522,6 +2545,7 @@ export interface FileRouteTypes {
     | '/resgate-remocao-sao-carlos'
     | '/resgate-remocao-sorocaba'
     | '/resgate-remocao-taquaritinga'
+    | '/resgate-remocao-taquaritininga'
     | '/resgate-remocao-vargem-grande-paulista'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
@@ -2686,6 +2710,7 @@ export interface FileRouteTypes {
     | '/internacao-involuntaria-sao-carlos'
     | '/internacao-involuntaria-sorocaba'
     | '/internacao-involuntaria-taquaritinga'
+    | '/internacao-involuntaria-taquaritininga'
     | '/internacao-involuntaria-vargem-grande-paulista'
     | '/internacao-psiquiatrica-araraquara'
     | '/internacao-psiquiatrica-crise-saude-mental-matao'
@@ -2742,6 +2767,7 @@ export interface FileRouteTypes {
     | '/resgate-remocao-sao-carlos'
     | '/resgate-remocao-sorocaba'
     | '/resgate-remocao-taquaritinga'
+    | '/resgate-remocao-taquaritininga'
     | '/resgate-remocao-vargem-grande-paulista'
     | '/sitemap.xml'
     | '/termos-de-acolhimento'
@@ -2907,6 +2933,7 @@ export interface RootRouteChildren {
   InternacaoInvoluntariaSaoCarlosRoute: typeof InternacaoInvoluntariaSaoCarlosRoute
   InternacaoInvoluntariaSorocabaRoute: typeof InternacaoInvoluntariaSorocabaRoute
   InternacaoInvoluntariaTaquaritingaRoute: typeof InternacaoInvoluntariaTaquaritingaRoute
+  InternacaoInvoluntariaTaquaritiningaRoute: typeof InternacaoInvoluntariaTaquaritiningaRoute
   InternacaoInvoluntariaVargemGrandePaulistaRoute: typeof InternacaoInvoluntariaVargemGrandePaulistaRoute
   InternacaoPsiquiatricaAraraquaraRoute: typeof InternacaoPsiquiatricaAraraquaraRoute
   InternacaoPsiquiatricaCriseSaudeMentalMataoRoute: typeof InternacaoPsiquiatricaCriseSaudeMentalMataoRoute
@@ -2963,6 +2990,7 @@ export interface RootRouteChildren {
   ResgateRemocaoSaoCarlosRoute: typeof ResgateRemocaoSaoCarlosRoute
   ResgateRemocaoSorocabaRoute: typeof ResgateRemocaoSorocabaRoute
   ResgateRemocaoTaquaritingaRoute: typeof ResgateRemocaoTaquaritingaRoute
+  ResgateRemocaoTaquaritiningaRoute: typeof ResgateRemocaoTaquaritiningaRoute
   ResgateRemocaoVargemGrandePaulistaRoute: typeof ResgateRemocaoVargemGrandePaulistaRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TermosDeAcolhimentoRoute: typeof TermosDeAcolhimentoRoute
@@ -3684,6 +3712,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternacaoInvoluntariaTaquaritingaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/internacao-involuntaria-taquaritininga': {
+      id: '/internacao-involuntaria-taquaritininga'
+      path: '/internacao-involuntaria-taquaritininga'
+      fullPath: '/internacao-involuntaria-taquaritininga'
+      preLoaderRoute: typeof InternacaoInvoluntariaTaquaritiningaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/internacao-involuntaria-vargem-grande-paulista': {
       id: '/internacao-involuntaria-vargem-grande-paulista'
       path: '/internacao-involuntaria-vargem-grande-paulista'
@@ -4074,6 +4109,13 @@ declare module '@tanstack/react-router' {
       path: '/resgate-remocao-taquaritinga'
       fullPath: '/resgate-remocao-taquaritinga'
       preLoaderRoute: typeof ResgateRemocaoTaquaritingaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resgate-remocao-taquaritininga': {
+      id: '/resgate-remocao-taquaritininga'
+      path: '/resgate-remocao-taquaritininga'
+      fullPath: '/resgate-remocao-taquaritininga'
+      preLoaderRoute: typeof ResgateRemocaoTaquaritiningaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/resgate-remocao-vargem-grande-paulista': {
@@ -4752,6 +4794,8 @@ const rootRouteChildren: RootRouteChildren = {
   InternacaoInvoluntariaSorocabaRoute: InternacaoInvoluntariaSorocabaRoute,
   InternacaoInvoluntariaTaquaritingaRoute:
     InternacaoInvoluntariaTaquaritingaRoute,
+  InternacaoInvoluntariaTaquaritiningaRoute:
+    InternacaoInvoluntariaTaquaritiningaRoute,
   InternacaoInvoluntariaVargemGrandePaulistaRoute:
     InternacaoInvoluntariaVargemGrandePaulistaRoute,
   InternacaoPsiquiatricaAraraquaraRoute: InternacaoPsiquiatricaAraraquaraRoute,
@@ -4814,6 +4858,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResgateRemocaoSaoCarlosRoute: ResgateRemocaoSaoCarlosRoute,
   ResgateRemocaoSorocabaRoute: ResgateRemocaoSorocabaRoute,
   ResgateRemocaoTaquaritingaRoute: ResgateRemocaoTaquaritingaRoute,
+  ResgateRemocaoTaquaritiningaRoute: ResgateRemocaoTaquaritiningaRoute,
   ResgateRemocaoVargemGrandePaulistaRoute:
     ResgateRemocaoVargemGrandePaulistaRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,

@@ -178,8 +178,8 @@ export const saoCarlosSpecialties: Record<SaoCarlosSpecialtyKey, Specialty> = {
   },
   women: {
     key: 'women', path: '/clinica-recuperacao-feminina-sao-carlos', label: "Clínica de Recuperação Feminina", summary: "Privacidade, individualidade e suporte psicossocial.",
-    title: "Clínica de Recuperação em São Carlos SP | Unidade Feminina 24h",
-    description: "Acolhimento especializado e discreto para mulheres em São Carlos SP. Orientação familiar 24h via WhatsApp, equipe multidisciplinar e acompanhamento seguro. Fale agora.",
+    title: "Clínica de Recuperação em São Carlos | Feminina 24h",
+    description: "Acolhimento discreto para mulheres em São Carlos SP, com equipe multidisciplinar e orientação familiar 24h pelo WhatsApp. Fale agora.",
     h1: "Clínica de Recuperação em São Carlos – Unidade Feminina",
     heading: "Acolhimento especializado e discreto para mulheres em São Carlos",
     intro: "A unidade feminina em São Carlos é vinculada ao Centro de Reabilitação Terapêutico Morada do Sol (CNPJ 40.241.645/0001-30) e oferece acolhimento voluntário para mulheres, com ambiente reservado, suporte psicossocial individualizado e rotina terapêutica. Ela é separada da unidade masculina de Araraquara e da unidade de Matão; o endereço de São Carlos é informado pelo contato oficial.",

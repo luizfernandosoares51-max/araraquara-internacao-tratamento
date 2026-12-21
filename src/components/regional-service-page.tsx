@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, MapPin, MessageCircle, ShieldCheck } from "lucide-react";
 import { SatelliteBreadcrumb } from "@/components/regional-authority-blocks";
 import { RegionalContactActions } from "@/components/regional-contact-actions";
+import { RegionalCareLinks } from "@/components/regional-care-links";
 import { TreatmentStandardBlocks, treatmentHeading } from "@/components/treatment-standard-blocks";
 import { InteractiveTriage } from "@/components/interactive-triage";
 import { CityServicesSection } from "@/components/city-services-section";
@@ -48,6 +49,7 @@ export function RegionalServicePageView({ slug, service }: { slug: RegionalServi
         <div className="mt-8 border-t border-border pt-6"><MapPin className="size-5 text-secondary" aria-hidden="true" /><p className="mt-3 text-sm font-semibold">Sede em Araraquara</p><address className="mt-2 text-sm not-italic leading-relaxed text-muted-foreground">{institutionalIdentity.fullAddress}</address><Button asChild variant="link" className="mt-3 h-auto min-h-12 max-w-full whitespace-normal px-0 text-left text-secondary"><a href={institutionalIdentity.mapsHref} target="_blank" rel="noopener noreferrer">Como chegar <ArrowRight aria-hidden="true" /></a></Button></div>
       </aside>
     </div>
+    <RegionalCareLinks />
     <section className="border-y border-border bg-glass px-5 py-14 sm:px-8"><div className="mx-auto max-w-6xl">
       <h2 className="font-display text-2xl font-semibold sm:text-3xl">Perguntas de famílias de {city.name}</h2>
       <div className="mt-7 divide-y divide-border border-y border-border">{page.faqs.map(faq => <details key={faq.question} className="group py-5"><summary className="flex cursor-pointer list-none items-start justify-between gap-5 font-semibold marker:content-none">{faq.question}<span className="grid size-8 shrink-0 place-items-center rounded-full border border-border text-secondary group-open:rotate-45" aria-hidden="true">+</span></summary><p className="max-w-3xl pt-4 text-sm leading-relaxed text-muted-foreground">{faq.answer}</p></details>)}</div>

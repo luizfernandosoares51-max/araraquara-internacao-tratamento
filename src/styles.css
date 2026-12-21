@@ -653,6 +653,7 @@ html.high-contrast {
 /* Native disclosures preserve initial-HTML links and shorten phone reading. */
 @media (min-width: 768px) {
   .regional-disclosure:not([open]) > div { display: block; }
+  .regional-disclosure::details-content { content-visibility: visible; }
   .regional-disclosure > summary { display: none; }
 }
 @media (max-width: 767px) {

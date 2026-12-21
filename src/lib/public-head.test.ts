@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { boundedSearchText, normalizePublicHead, permanentPublicPath } from "./public-head";
+import { saoCarlosSpecialties } from "./sao-carlos-specialties";
 
 test("titles and descriptions are bounded while preserving short copy", () => {
   assert.equal(boundedSearchText("São Carlos", 60), "São Carlos");
@@ -27,11 +28,11 @@ test("permanent slash redirect preserves query and excludes write/API requests",
   assert.equal(permanentPublicPath(new URL("https://example.org/cidades/"), "POST"), undefined);
 });
 
-test("preserva título e descrição exatos da unidade feminina de São Carlos", () => {
-  const title = "Clínica de Recuperação em São Carlos SP | Unidade Feminina 24h";
-  const description = "Acolhimento especializado e discreto para mulheres em São Carlos SP. Orientação familiar 24h via WhatsApp, equipe multidisciplinar e acompanhamento seguro. Fale agora.";
-  const head = normalizePublicHead({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }] }, "/clinica-recuperacao-feminina-sao-carlos");
-  assert.deepEqual(head.meta, [{ title }, { name: "description", content: description }, { property: "og:title", content: title }]);
-  const other = normalizePublicHead({ meta: [{ title }] }, "/outra-pagina");
-  assert.equal(other.meta?.[0]?.["title"], "Clínica de Recuperação em São Carlos SP");
+test("São Carlos feminina mantém título e descrição completos dentro dos limites", () => {
+  const { title, description } = saoCarlosSpecialties.women;
+  const meta = [{ title }, { name: "description", content: description }, { property: "og:title", content: title }];
+  const head = normalizePublicHead({ meta }, "/clinica-recuperacao-feminina-sao-carlos");
+  assert.deepEqual(head.meta, meta);
+  assert.ok(title.length <= 60);
+  assert.ok(description.length <= 155);
 });

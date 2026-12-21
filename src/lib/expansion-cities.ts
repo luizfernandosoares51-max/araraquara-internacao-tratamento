@@ -1,5 +1,6 @@
 import { siteUrl, whatsappNumber } from "./site";
 import { cityCtrMetadata, descriptionMax, firstWithin, rescueCtrMetadata, titleMax } from "./search-ctr-metadata";
+import { getExpansionServiceGuidance } from "./city-service-guidance";
 
 /**
  * Bauru (reactivated 01/12/2026), Araçatuba, Sorocaba and Vargem Grande Paulista.
@@ -220,7 +221,12 @@ function template(city: ExpansionCity, key: ExpansionServiceKey): Template {
 
 export function expansionServicePage(city: ExpansionCity, key: ExpansionServiceKey) {
   const t = template(city, key);
-  return { label: expansionLabels[key], heading: t.heading, intro: t.intro, notice: t.notice, sections: t.sections, faqs: [...t.faqs, city.localFaq] as Faq[] };
+  const local = getExpansionServiceGuidance(city.slug, key);
+  return {
+    label: expansionLabels[key], heading: t.heading, intro: t.intro, notice: t.notice,
+    sections: [...t.sections, { title: `${city.name}: ${local.focus}`, paragraphs: [...local.paragraphs] }],
+    faqs: [...t.faqs, local.faq, city.localFaq] as Faq[],
+  };
 }
 
 export function expansionServiceText(city: ExpansionCity, key: ExpansionServiceKey) {
