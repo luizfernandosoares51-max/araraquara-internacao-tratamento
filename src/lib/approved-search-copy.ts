@@ -6,7 +6,7 @@ export const approvedSearchCopy: Readonly<Record<string, SearchCopy>> = {
     "title": "Como Ajudar um Filho Dependente Químico: Guia para Famílias"
   },
   "/blog/como-funciona-uma-clinica-de-reabilitacao": {
-    "title": "Como Funciona uma Clínica de Reabilitação? Guia de Cuidados",
+    "title": "Clínica de Reabilitação: Como Funciona o Tratamento",
     "description": "Entenda avaliação, acolhimento, cuidados com a abstinência e participação familiar. Conheça critérios para escolher uma clínica de reabilitação."
   },
   "/blog/como-internar-dependente-quimico": {
@@ -19,7 +19,7 @@ export const approvedSearchCopy: Readonly<Record<string, SearchCopy>> = {
     "description": "Dependência química em Araraquara: conheça opções de cuidado, CAPS AD e orientação familiar, com critérios para escolher uma instituição segura."
   },
   "/blog/dependencia-quimica-sinais-consequencias-tratamento": {
-    "title": "Dependência Química: Consequências e Caminhos de Cuidado"
+    "title": "Dependência Química: Sinais, Consequências e Tratamento"
   },
   "/blog/dependencia-quimica-sinais-tratamento": {
     "title": "Dependência Química: Sinais e Quando Buscar Tratamento"
@@ -65,7 +65,7 @@ export const approvedSearchCopy: Readonly<Record<string, SearchCopy>> = {
     "description": "Orientação para jovens de Franca e suas famílias: suporte psicossocial, prevenção à recaída e planejamento da retomada dos estudos e da vida social."
   },
   "/tratamento-dependencia-trabalhadores-ribeirao-preto": {
-    "title": "Dependência e Trabalho em Ribeirão Preto: Apoio e Cuidado",
+    "title": "Tratamento de Dependência em Ribeirão Preto: Trabalhadores",
     "description": "Ribeirão Preto: dependência e estresse no trabalho, com orientação e acolhimento voluntário em Araraquara. A Central não emite laudos trabalhistas."
   },
   "/tratamento-jogos-compulsivos-apostas-americo-brasiliense": {
@@ -75,7 +75,7 @@ export const approvedSearchCopy: Readonly<Record<string, SearchCopy>> = {
     "description": "Franca: orientação sobre apostas esportivas e jogos online, com triagem reservada, apoio familiar e reorganização da rotina. Converse com a Central."
   },
   "/tratamento-jogos-compulsivos-apostas-ribeirao-preto": {
-    "title": "Jogos e Apostas em Ribeirão Preto: Orientação Familiar",
+    "title": "Tratamento de Jogos Compulsivos e Apostas em Ribeirão Preto",
     "description": "Ribeirão Preto: orientação sobre apostas e jogos online, com apoio familiar e acolhimento voluntário em Araraquara. Consulte avaliação e condições."
   }
 };
