@@ -1,6 +1,7 @@
 import { conversionFaqSchema } from "./conversion-faq";
 import { showConversionFaq } from "./contextual-whatsapp";
 import { siteUrl } from "./site";
+import { approvedSearchCopy } from "./approved-search-copy";
 
 type Json = Record<string, unknown>;
 type Head = { meta?: Json[]; scripts?: Json[] };
@@ -38,12 +39,13 @@ export function normalizePublicHead<T extends Head>(head: T, path: string): T {
   if (path !== "/" && showConversionFaq(path)) questions.push(...conversionFaqSchema.mainEntity);
   const unique = [...new Map(questions.map(q => [JSON.stringify(q), q])).values()];
   if (unique.length) scripts.push({ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", "@id": `${siteUrl}${path}#faq`, mainEntity: unique }) });
+  const searchCopy = approvedSearchCopy[path];
   const meta = (head.meta ?? []).map(entry => {
-    if (typeof entry["title"] === "string") return { ...entry, title: boundedSearchText(entry["title"], 60) };
+    if (typeof entry["title"] === "string") return { ...entry, title: searchCopy?.title ?? boundedSearchText(entry["title"], 60) };
     const key = entry["name"] ?? entry["property"];
     if (typeof entry["content"] !== "string") return entry;
-    if (["description", "og:description", "twitter:description"].includes(String(key))) return { ...entry, content: boundedSearchText(entry["content"], 155) };
-    if (["og:title", "twitter:title"].includes(String(key))) return { ...entry, content: boundedSearchText(entry["content"], 60) };
+    if (["description", "og:description", "twitter:description"].includes(String(key))) return { ...entry, content: searchCopy?.description ?? boundedSearchText(entry["content"], 155) };
+    if (["og:title", "twitter:title"].includes(String(key))) return { ...entry, content: searchCopy?.title ?? boundedSearchText(entry["content"], 60) };
     return entry;
   });
   return { ...head, meta, scripts };
