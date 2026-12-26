@@ -65,7 +65,7 @@ export const approvedSearchCopy: Readonly<Record<string, SearchCopy>> = {
     "description": "Orientação para jovens de Franca e suas famílias: suporte psicossocial, prevenção à recaída e planejamento da retomada dos estudos e da vida social."
   },
   "/tratamento-dependencia-trabalhadores-ribeirao-preto": {
-    "title": "Tratamento de Dependência em Ribeirão Preto: Trabalhadores",
+    "title": "Tratamento para Dependência Química em Ribeirão Preto",
     "description": "Ribeirão Preto: dependência e estresse no trabalho, com orientação e acolhimento voluntário em Araraquara. A Central não emite laudos trabalhistas."
   },
   "/tratamento-jogos-compulsivos-apostas-americo-brasiliense": {
